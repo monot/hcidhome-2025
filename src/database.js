@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { randomBytes } from 'node:crypto'
 import { join } from 'node:path'
 import { defaultAddress } from './site.js'
-import { defaults } from './content.js'
+import { defaults, legacyPortrait } from './content.js'
 
 export function openDatabase(directory) {
   mkdirSync(directory, { recursive: true, mode: 0o700 })
@@ -84,6 +84,14 @@ export function openDatabase(directory) {
     } finally {
       db.exec('PRAGMA foreign_keys=ON')
     }
+  }
+  if (db.prepare('PRAGMA user_version').get().user_version === 5) {
+    transaction(()=>{
+      // Use the shared default for profiles that explicitly stored the old placeholder.
+      db.prepare(`UPDATE content SET fields=json_remove(fields,'$.image'), version=version+1
+        WHERE kind='people' AND json_extract(fields,'$.image') IN (?,?)`).run(legacyPortrait,'/'+legacyPortrait)
+      db.exec('PRAGMA user_version=6')
+    })
   }
   const setupFile = join(directory,'initial-admin-setup.txt')
   const needsSetup = () => !db.prepare('SELECT 1 FROM users LIMIT 1').get()

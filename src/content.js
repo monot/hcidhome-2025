@@ -12,7 +12,8 @@ const heading = (label, id) => `<div class="fancy-title title-border mt-5"><h3${
 const link = (id, label) => `<li><a href="#${id}"><div>${label}</div></a></li>`
 const lines = text => text.replaceAll('\n','<br>')
 
-export const defaultPortrait = 'images/people/people_temp.jpg'
+export const legacyPortrait = 'images/people/people_temp.jpg'
+export const defaultPortrait = 'images/people/people_temp_f.jpg'
 
 function person({name,role,bio,image,email,url,prof}) {
   image ||= defaultPortrait

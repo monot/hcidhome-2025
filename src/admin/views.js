@@ -1,7 +1,7 @@
 import { roles } from './auth.js'
 import { memberKinds, memberGroups } from './groups.js'
 import { grouped, memberKey, orderedRows } from './order.js'
-import { defaultPortrait, esc } from '../content.js'
+import { defaultPortrait, legacyPortrait, esc } from '../content.js'
 import { sections, labels, longFields, required, imageFields, layoutKeys, imagePaths } from './model.js'
 
 const nav = { dashboard:'대시보드', ...Object.fromEntries(Object.entries(sections).map(([k,v])=>[k,v[0]])),settings:'사이트 설정',accounts:'계정 관리' }
@@ -181,7 +181,7 @@ function field(db,key,value='',locked=false,kind) {
     const choices=[...imagePaths,...db.prepare('SELECT id FROM images ORDER BY created_at DESC').all().map(r=>'media/'+r.id)]
     const portrait=value || (kind==='people' && defaultPortrait)
     control=`${portrait?`<img class="preview" src="${preview(portrait)}" alt="">`:''}<select ${attrs}><option value="">기본값 사용</option>
-      ${choices.map(path=>`<option ${path===value?'selected':''}>${esc(path)}</option>`).join('')}</select></label>
+      ${choices.filter(path=>kind!=='people' || path!==legacyPortrait).map(path=>`<option ${path===value?'selected':''}>${esc(path)}</option>`).join('')}</select></label>
       <label>새 이미지 업로드 (JPEG, PNG · 최대 5MB)<input type="file" name="${key}File" accept="image/jpeg,image/png">`
   }
   return `<label>${labels[key]}${required.includes(key)?' *':''}${control}</label>`

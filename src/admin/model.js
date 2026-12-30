@@ -1,3 +1,4 @@
+import { legacyPortrait } from '../content.js'
 import { assets } from '../assets.js'
 import { randomUUID } from 'node:crypto'
 
@@ -43,6 +44,7 @@ export async function fieldsFrom(form,kind,db,previous) {
   for (const key of kind==='settings' ? layoutKeys : sections[kind][1].split(' ')) {
     if (key==='memberships') continue
     let value = text(form,key)
+    if (kind==='people' && key==='image' && [legacyPortrait,'/'+legacyPortrait].includes(value)) value=''
     if (imageFields.includes(key)) {
       const file = form.get(key+'File')
       if (file?.size) {

@@ -135,7 +135,11 @@ test('admin setup, publishing, uploads, access control and persistence', async t
   const editMember='/admin/people/'+idNew
   const visibility=editMember+'/visibility'
   assert.equal((await run(visibility,{csrf,scope:'alumni',version:1})).status,400)
-  const portrait=readFileSync('public/images/people/people_temp.jpg')
+  const preview=(await run(editMember)).body
+  assert.ok(preview.includes('src="/images/people/people_temp_f.jpg"'))
+  assert.ok(!preview.includes('images/people/people_temp.jpg'))
+  assert.ok((await run('/people')).body.includes('src="images/people/people_temp_f.jpg" alt="Example Graduate"'))
+  const portrait=readFileSync('public/images/people/people_temp_f.jpg')
   const membership=[member.membership,'1:'+masters.id]
   assert.equal((await run(editMember,{...member,membership,profileBio:'M.A. 2025',version:1,imageFile:new Blob([portrait])})).status,303)
   const src=JSON.parse(store.db.prepare('SELECT fields FROM content WHERE id=?').get(idNew).fields).image
@@ -369,9 +373,22 @@ test('v4 account migration preserves existing references and remembered sessions
     PRAGMA user_version=4;
   `)
   const next=await restart()
-  assert.equal(next.db.prepare('PRAGMA user_version').get().user_version,5)
+  assert.equal(next.db.prepare('PRAGMA user_version').get().user_version,6)
   assert.equal(next.db.prepare('PRAGMA foreign_keys').get().foreign_keys,1)
   assert.deepEqual(next.db.prepare('PRAGMA foreign_key_check').all(),[])
   assert.ok((await request('',remembered.cookie)).csrf)
   assert.equal((await request('/account/register','',{...account,email:'new@example.test',confirmPassword:account.password})).status,303)
+})
+
+test('old default portraits migrate without replacing custom images',t=>{
+  const dir=mkdtempSync(join(tmpdir(),'hcid-portraits-'))
+  let store=openDatabase(dir)
+  t.after(()=>{store.close();rmSync(dir,{recursive:true,force:true})})
+  store.db.exec('PRAGMA user_version=5')
+  const images=['images/people/people_temp.jpg','/images/people/people_temp.jpg','images/people/people_temp_m.jpg','media/photo']
+  const ids=images.map(image=>store.db.prepare("INSERT INTO content(kind,fields,position) VALUES ('people',?,1)").run(JSON.stringify({image})).lastInsertRowid)
+  store.close()
+  store=openDatabase(dir)
+  const result=ids.map(id=>JSON.parse(store.db.prepare('SELECT fields FROM content WHERE id=?').get(id).fields).image)
+  assert.deepEqual(result,[undefined,undefined,images[2],images[3]])
 })
