@@ -51,11 +51,30 @@ HTTPS 프록시는 요청의 Host를 유지하고 X-Forwarded-Proto를 https로 
 
 deploy/hcid-home.service는 Linux systemd 예시입니다. 전용 계정 hcid-home과 코드 경로 /srv/hcid-home/app, Node 경로 /usr/bin/node를 가정합니다. 서버에 맞게 확인한 뒤 사용하세요. systemd가 /var/lib/hcid-home을 생성하고 HCID_DATA_DIR로 지정합니다. 이 서비스 환경 변수가 .env보다 우선합니다. 프록시에서 홈페이지 도메인의 모든 경로를 127.0.0.1:4200으로 전달합니다. 기존 서비스와 다른 포트와 데이터 디렉터리를 사용하세요.
 
-업데이트 전 서비스를 중지하고 데이터 디렉터리 전체와 .env를 백업합니다. 새 코드에서 npm ci와 npm test를 실행한 후 서비스를 시작하고 다음 명령으로 확인합니다.
+### 운영 서버 업데이트
 
-```sh
-curl -fsS http://127.0.0.1:4200/api/health
+deploy/update.sh는 실제 운영 구성인 /srv/hcid-home/app, **/srv/hcid-home/data**, hcid-home.service, 127.0.0.1:4200을 사용합니다. 위 예시 서비스와 데이터 경로가 다릅니다. systemd의 WorkingDirectory와 Environment에 지정된 HCID_DATA_DIR가 일치해야 합니다. Git 저장소에 쓰기 권한과 sudo 권한이 있는 일반 계정으로 실행하세요. Git, Bash, flock, curl, Node.js 24.14 이상과 npm이 필요합니다.
+
+스크립트가 아직 없는 서버에서 첫 업데이트를 실행합니다.
+
+```bash
+cd /srv/hcid-home/app &&
+git fetch origin 2026-admin &&
+git show FETCH_HEAD:deploy/update.sh | bash -s --
 ```
+
+이후에는 아래 두 명령 중 하나를 사용합니다.
+
+```bash
+cd /srv/hcid-home/app
+bash deploy/update.sh --check   # 새 커밋을 임시 폴더에서 설치하고 테스트만 실행
+bash deploy/update.sh           # 점검 후 배포
+```
+
+- 2026-admin 브랜치가 깨끗하고 fast-forward가 가능한 경우만 진행합니다. 이미 최신이면 재시작하지 않습니다.
+- npm ci와 npm test 성공 후 서비스를 잠시 중지하고 /srv/hcid-home/backups 아래에 시각과 커밋별로 데이터 디렉터리 전체, .env(있는 경우), 기존 커밋 ID를 보관합니다. 백업은 자동 삭제하지 않으므로 디스크 용량을 확인하세요.
+- 코드와 의존성을 교체하고 서비스를 시작합니다. /api/health 확인 실패 시 이전 코드와 의존성, 데이터를 복원하고 재시작합니다. 새 버전에서 발생한 쓰기는 백업 폴더의 failed-data에 남으며 복원한 DB에 자동 병합되지 않습니다. 업데이트 중 편집을 피하세요.
+- 복구 실패 시 출력된 백업과 작업 폴더를 보존하고 `sudo journalctl -u hcid-home -n 80 --no-pager`로 확인하세요. Apache 설정은 변경하지 않습니다.
 
 ## GitHub Pages
 
