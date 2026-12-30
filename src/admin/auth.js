@@ -7,14 +7,28 @@ const derive = promisify(scrypt)
 const token = () => randomBytes(32).toString('hex')
 const key = (password,salt) => derive(password,salt,64,{ N: 32768, r:8, p:3, maxmem:64*1024*1024 })
 
+function validatePassword(password) {
+  check(typeof password==='string' && password.length>=12 && password.length<=256,'비밀번호는 12~256자로 입력해 주세요.')
+}
+
+async function hashPassword(password) {
+  const salt=token()
+  return salt+':'+(await key(password,salt)).toString('hex')
+}
+
+async function matches(password,user) {
+  const [salt,hash]=user?.password_hash.split(':') || [token(), '00'.repeat(64)]
+  check(typeof password==='string' && password.length<=256)
+  return timingSafeEqual(await key(password,salt),Buffer.from(hash,'hex')) && Boolean(user)
+}
+
 export async function createUser(store,form,first=false) {
   const email=text(form,'email').toLowerCase()
   const password=form.get('password')
   check(validEmail(email),'이메일 주소를 확인해 주세요.')
-  check(typeof password==='string' && password.length>=12 && password.length<=256,'비밀번호는 12~256자로 입력해 주세요.')
+  validatePassword(password)
   if (first) check(store.needsSetup() && text(form,'code')===readFileSync(store.setupFile,'utf8').trim(),'초기 설정 코드를 확인해 주세요.')
-  const salt=token()
-  const hash=salt+':'+(await key(password,salt)).toString('hex')
+  const hash=await hashPassword(password)
   const role=first || text(form,'role')==='admin' ? 'admin' : 'editor'
   store.transaction(()=>{
     if(first) check(store.needsSetup())
@@ -51,10 +65,10 @@ export function authentication(store) {
     },
     async login(form,secure){
       const user=store.db.prepare('SELECT * FROM users WHERE email=? AND enabled=1').get(text(form,'email'))
-      const [salt,hash]=user?.password_hash.split(':') || [token(), '00'.repeat(64)]
-      const password=form.get('password')
-      check(typeof password==='string' && password.length<=256)
-      check(timingSafeEqual(await key(password,salt),Buffer.from(hash,'hex')) && user,'이메일 또는 비밀번호를 확인해 주세요.')
+      const valid=await matches(form.get('password'),user)
+      // A password change may have completed while scrypt was running.
+      check(valid && store.db.prepare('SELECT 1 FROM users WHERE id=? AND enabled=1 AND password_hash=?')
+        .get(user.id,user.password_hash),'이메일 또는 비밀번호를 확인해 주세요.')
       for(const [id,s] of sessions) if(s.expires<=Date.now()) sessions.delete(id)
       const id=token()
       const remember=form.get('remember')==='on'
@@ -69,6 +83,24 @@ export function authentication(store) {
         sessions.set(id,{user:user.id,csrf,expires})
       }
       return cookie(id,secure,lifetime)
+    },
+    async changePassword(req,user,form,secure){
+      const currentPassword=form.get('currentPassword')
+      const password=form.get('newPassword')
+      validatePassword(password)
+      check(password===form.get('confirmPassword'),'새 비밀번호와 확인 입력이 일치하지 않습니다.')
+      check(password!==currentPassword,'현재 비밀번호와 다른 비밀번호를 입력해 주세요.')
+      const account=store.db.prepare('SELECT password_hash FROM users WHERE id=? AND enabled=1').get(user.id)
+      check(await matches(currentPassword,account),'현재 비밀번호가 올바르지 않습니다.')
+      const hash=await hashPassword(password)
+      store.transaction(()=>{
+        check(current(req)?.id===user.id,'다시 로그인해 주세요.')
+        const result=store.db.prepare('UPDATE users SET password_hash=? WHERE id=? AND enabled=1 AND password_hash=?')
+          .run(hash,user.id,account.password_hash)
+        check(result.changes===1,'다시 로그인해 주세요.')
+        this.revoke(user.id)
+      })
+      return cookie('',secure)
     },
     logout(user,secure){
       sessions.delete(user.session)

@@ -208,7 +208,7 @@ test('admin setup, publishing, uploads, access control and persistence', async t
   assert.equal(store.address()[0],'New address')
 })
 
-test('remembered login survives restart and ends on logout, expiry or account suspension', async t=>{
+async function setupLogin(t){
   const dir=mkdtempSync(join(tmpdir(),'hcid-login-'))
   let store,server,base
   async function start(){
@@ -226,11 +226,48 @@ test('remembered login survives restart and ends on logout, expiry or account su
       method:fields?'POST':'GET',body:fields?new URLSearchParams(fields):undefined})
     const body=await res.text()
     const header=res.headers.get('set-cookie')||''
-    return {body,header,cookie:header.split(';')[0],status:res.status,csrf:body.match(/name="csrf" value="(\w+)"/)?.[1]}
+    return {body,header,location:res.headers.get('location'),cookie:header.split(';')[0],status:res.status,csrf:body.match(/name="csrf" value="(\w+)"/)?.[1]}
   }
   const account={email:'demo@example.test',password:'test-account-only'}
   const code=readFileSync(store.setupFile,'utf8').trim()
   const normal=await request('/setup','',{...account,code})
+  return {request,account,normal,restart:async()=>{stop();await start();return store},store}
+}
+
+test('password change requires current credentials and revokes only this account’s sessions', async t=>{
+  const {request,account,normal,restart}=await setupLogin(t)
+  const page=await request('/password',normal.cookie)
+  assert.match(page.body,/name="currentPassword"/)
+  const remembered=await request('/login','',{...account,remember:'on'})
+  const editor={...account,email:'editor@example.test',role:'editor'}
+  assert.equal((await request('/accounts',normal.cookie,{...editor,csrf:page.csrf})).status,303)
+  const other=await request('/login','',editor)
+  const password='new test password  '
+  const form={csrf:page.csrf,currentPassword:account.password,newPassword:password,confirmPassword:password,email:editor.email}
+  const change=overrides=>request('/password',normal.cookie,{...form,...overrides})
+  assert.equal((await request('/password','',form)).status,403)
+  assert.equal((await change({csrf:''})).status,403)
+  for(const invalid of [{currentPassword:'wrong'},{confirmPassword:'different'},
+    {newPassword:'short',confirmPassword:'short'},{newPassword:account.password,confirmPassword:account.password}]){
+    const failed=await change(invalid)
+    assert.equal(failed.status,400)
+    assert.ok(!failed.body.includes(password) && !failed.body.includes(account.password))
+  }
+  const saved=await change({})
+  assert.equal(saved.status,303)
+  assert.match(saved.header,/Max-Age=0/)
+  assert.match((await request(saved.location.slice('/admin'.length))).body,/새 비밀번호로 로그인/)
+  for(const session of [normal,remembered]) assert.equal((await request('',session.cookie)).csrf,undefined)
+  assert.ok((await request('',other.cookie)).csrf)
+  await restart()
+  assert.equal((await request('/login','',account)).status,400)
+  assert.equal((await request('/login','',{...account,password})).status,303)
+})
+
+test('remembered login survives restart and ends on logout, expiry or account suspension', async t=>{
+  const fixture=await setupLogin(t)
+  const {request,account,normal}=fixture
+  let store=fixture.store
   assert.match(normal.header,/Max-Age=28800$/)
   assert.ok((await request('',normal.cookie)).csrf)
   const login=await request('')
@@ -241,8 +278,7 @@ test('remembered login survives restart and ends on logout, expiry or account su
   assert.match(first.header,/HttpOnly; SameSite=Strict; Path=\/admin; Max-Age=2592000/)
   const hash=store.db.prepare('SELECT token_hash FROM remembered_sessions').get().token_hash
   assert.notEqual(hash,first.cookie.split('=')[1])
-  stop()
-  await start()
+  store=await fixture.restart()
   assert.equal((await request('',normal.cookie)).csrf,undefined)
   const {csrf}=await request('',first.cookie)
   assert.ok(csrf)

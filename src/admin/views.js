@@ -18,14 +18,28 @@ export function screen(user,section,body,action='',saved=false) {
       ${Object.entries(nav).filter(([k])=>user.role==='admin'||!['settings','accounts'].includes(k)).map(([key,label])=>
         `<a class="${key===section?'active':''}" href="/admin/${key}">${label}</a>`).join('')}
       <a href="/" target="_blank" rel="noopener">홈페이지 보기 ↗</a><small>${esc(user.email)}</small>
+      <a class="${section==='비밀번호 변경'?'active':''}" href="/admin/password">비밀번호 변경</a>
       <form method="post" action="/admin/logout">${csrf(user)}<button>로그아웃</button></form></aside>`:''}
     <main><header><div><b class="kicker">HCI+D LAB &nbsp; / &nbsp; ADMIN</b><h1>${esc(title)}</h1></div>${action}</header>
     ${saved?'<p class="notice">저장했습니다.</p>':''}${body}</main></body></html>`
 }
 
-export function login(setup) {
+export function passwordForm(user,error='') {
+  return screen(user,'비밀번호 변경',`<form class="panel password" method="post" action="/admin/password">
+    ${csrf(user)}<input type="hidden" name="email" autocomplete="username" value="${esc(user.email)}">
+    <p>${esc(user.email)}</p>
+    ${error?`<p role="alert">${esc(error)}</p>`:''}
+    <label>현재 비밀번호<input type="password" name="currentPassword" autocomplete="current-password" required maxlength="256"></label>
+    <label>새 비밀번호 (12~256자)<input type="password" name="newPassword" autocomplete="new-password" required minlength="12" maxlength="256"></label>
+    <label>새 비밀번호 확인<input type="password" name="confirmPassword" autocomplete="new-password" required minlength="12" maxlength="256"></label>
+    <p>변경하면 이 기기를 포함한 모든 기기에서 로그아웃됩니다.</p>
+    ${button('비밀번호 변경')} <a href="/admin">취소</a></form>`)
+}
+
+export function login(setup,changed=false) {
   return screen(null,setup?'첫 관리자 등록':'관리자 로그인',`<form class="panel" method="post" action="/admin/${setup?'setup':'login'}">
     ${setup?'<label>일회용 설정 코드<input required name="code" autocomplete="off"></label><p class="muted">서버 데이터 폴더의 initial-admin-setup.txt에서 확인하세요.</p><br>':''}
+    ${changed&&!setup?'<p class="notice" role="status">비밀번호를 변경했습니다. 새 비밀번호로 로그인해 주세요.</p>':''}
     ${credentials(setup)}
     <label class="remember"><input type="checkbox" name="remember" aria-describedby="remember-help"> 로그인 상태 유지 (30일)</label>
     <p id="remember-help" class="muted">개인 기기에서만 선택하세요.</p>

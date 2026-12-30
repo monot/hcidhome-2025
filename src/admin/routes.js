@@ -4,7 +4,7 @@ import { reorder } from './order.js'
 import { readFileSync } from 'node:fs'
 import { authentication, createUser } from './auth.js'
 import { sections, check, text, fieldsFrom, FormError } from './model.js'
-import { screen, login, dashboard, listing, edit, accounts, groupEditor } from './views.js'
+import { screen, login, dashboard, passwordForm, listing, edit, accounts, groupEditor } from './views.js'
 
 const bibtexForm = readFileSync(new URL('./bibtex-form.js',import.meta.url))
 const sorting = readFileSync(new URL('./sort.js', import.meta.url))
@@ -77,7 +77,7 @@ export function adminHandler(store) {
     try {
       if(!user){
         const first=store.needsSetup()
-        if(!post) return html(login(first))
+        if(!post) return html(login(first,path==='/admin/login' && query.has('changed')))
         if(path!==(first?'/admin/setup':'/admin/login')) return send(403,'Login required')
         auth.throttle(req)
         const form=await readForm(req)
@@ -98,6 +98,12 @@ export function adminHandler(store) {
           if (!(error instanceof FormError)) throw error
           return send(400,JSON.stringify({error:error.message}),'application/json')
         }
+      }
+      if(path==='/admin/password'){
+        if(!post) return html(passwordForm(user))
+        auth.throttle(req)
+        res.setHeader('Set-Cookie',await auth.changePassword(req,user,form,secure))
+        return redirect('/admin/login?changed=1')
       }
       if(path==='/admin/logout' && post){
         res.setHeader('Set-Cookie',auth.logout(user,secure))
@@ -159,6 +165,7 @@ export function adminHandler(store) {
       return redirect('/admin/'+kind+'?saved=1')
     } catch(error) {
       if(!(error instanceof FormError)) throw error
+      if(user && path==='/admin/password') return html(passwordForm(user,error.message),400)
       html(screen(user,'입력을 확인해 주세요',`<p>${error.message}</p><p>브라우저의 뒤로 가기로 돌아가 수정해 주세요.</p><a href="/admin">관리 페이지</a>`),400)
     }
   }
