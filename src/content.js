@@ -88,8 +88,8 @@ export function fill(template, id, rows = defaults, settings = {}) {
     slots.members = [...groups].map(([group,items])=>heading(group)+
       `<div class="row col-mb-50 mb-0">${items.map(person).join('')}</div>`).join('')
     if (featured.length) {
-      slots.members += heading('Alumni') + [...Map.groupBy(featured,p=>p.group)].map(([group,items])=>
-        `<h4>${group}</h4><div class="row col-mb-25 mb-0">${items.map(profile).join('')}</div>`).join('')
+      slots.members += heading('Alumni') + [...Map.groupBy(featured,p=>p.group)].map(([group,items],index)=>
+        `<h4${index ? ' class="mt-4"' : ''}>${group}</h4><div class="row col-mb-25 mb-0">${items.map(profile).join('')}</div>`).join('')
     }
   } else if (id === 'publications') {
     const groups = Map.groupBy(rows.filter(r=>r.kind===id),r=>r.fields.year)
