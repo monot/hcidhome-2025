@@ -53,22 +53,23 @@ deploy/hcid-home.service는 Linux systemd 예시입니다. 전용 계정 hcid-ho
 
 ### 운영 서버 업데이트
 
-deploy/update.sh는 실제 운영 구성인 /srv/hcid-home/app, **/srv/hcid-home/data**, hcid-home.service, 127.0.0.1:4200을 사용합니다. 위 예시 서비스와 데이터 경로가 다릅니다. systemd의 WorkingDirectory와 Environment에 지정된 HCID_DATA_DIR가 일치해야 합니다. Git 저장소에 쓰기 권한과 sudo 권한이 있는 일반 계정으로 실행하세요. Git, Bash, flock, curl, Node.js 24.14 이상과 npm이 필요합니다.
+systemd의 hcid-home.service에서 WorkingDirectory와 User를 읽습니다. 운영 데이터 경로는 /srv/hcid-home/data, 상태 확인 주소는 127.0.0.1:4200입니다. 위 예시 서비스와 데이터 경로가 다르므로 Environment의 HCID_DATA_DIR를 확인하세요. Git과 npm은 .git 소유 계정으로 실행합니다. 해당 계정에 GitHub 접근 권한이 필요합니다.
 
-스크립트가 아직 없는 서버에서 첫 업데이트를 실행합니다.
+서버에 명령을 처음 설치하거나 스크립트 자체를 갱신할 때만 실행합니다.
 
 ```bash
-cd /srv/hcid-home/app &&
-git fetch origin 2026-admin &&
-git show FETCH_HEAD:deploy/update.sh | bash -s --
+file=$(mktemp) &&
+curl -fsSL https://raw.githubusercontent.com/monot/hcidhome-2025/2026-admin/deploy/update.sh -o "$file" &&
+bash -n "$file" &&
+sudo install -o root -g root -m 0755 "$file" /usr/local/sbin/update-hcid-home &&
+rm -f "$file"
 ```
 
-이후에는 아래 두 명령 중 하나를 사용합니다.
+이후 어느 디렉터리에서든 실행할 수 있습니다.
 
 ```bash
-cd /srv/hcid-home/app
-bash deploy/update.sh --check   # 새 커밋을 임시 폴더에서 설치하고 테스트만 실행
-bash deploy/update.sh           # 점검 후 배포
+sudo update-hcid-home --check   # 사전 점검만 실행
+sudo update-hcid-home           # 점검 후 배포
 ```
 
 - 2026-admin 브랜치가 깨끗하고 fast-forward가 가능한 경우만 진행합니다. 이미 최신이면 재시작하지 않습니다.
