@@ -1,0 +1,18 @@
+[Unit]
+Description=HCI+D Lab website
+After=network.target
+
+[Service]
+User=hcid-home
+WorkingDirectory=/srv/hcid-home/app
+Environment=NODE_ENV=production
+Environment=HCID_DATA_DIR=/var/lib/hcid-home
+StateDirectory=hcid-home
+ExecStart=/usr/bin/node --env-file-if-exists=.env src/server.js
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

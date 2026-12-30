@@ -1,0 +1,70 @@
+<section id="slider" class="slider-element slider-parallax swiper_wrapper vh-75">
+	<div class="slider-inner">
+
+		<div class="swiper swiper-parent">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<img class="home-hero" src="{{hero}}" alt="" width="1920" height="1280" fetchpriority="high">
+					<div class="container">
+						<div class="slider-caption">
+							<h2 data-animate="fadeInUp">Human-Computer Interaction+Design Lab.</h2>
+							<p class="d-none d-sm-block" data-animate="fadeInUp" data-delay="200"><span>Seoul National University</span></p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="slider-arrow-left"><i class="uil uil-angle-left-b"></i></div>
+			<div class="slider-arrow-right"><i class="uil uil-angle-right-b"></i></div>
+			<!-- <div class="slide-number"><div class="slide-number-current"></div><span>/</span><div class="slide-number-total"></div></div> -->
+		</div>
+
+	</div>
+</section>
+
+<!-- Content
+		============================================= -->
+<section id="content">
+	<div class="content-wrap">
+		<div class="container">
+			<div class="heading-block text-center">
+				<h3>What we do at hci+d lab.</h3>
+				<span>The hci+d lab. conducts research on the following topics.</span>
+			</div>
+
+			<div class="row col-mb-50">{{topics}}</div>
+
+		</div>
+
+		<div class="promo promo-light mt-6 promo-border mb-6 promo-full p-5">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-12 col-lg">
+						<h3>Recent Publications</h3>
+						<br>
+							<ul style="padding-left: 20px; font-size: 14px; line-height: 1.8;">
+								{{recent}}</ul>
+					</div>
+					<div class="col-12 mt-4">
+						<a href="/publications" class="button button-large button-circle m-0">Go Publications</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="container">
+
+			<div class="heading-block text-center">
+				<h3>Research Showcase</h3>
+				<span>Introduction to the research recently presented at the conference.</span>
+			</div>
+
+			<div id="oc-portfolio" class="owl-carousel portfolio-carousel carousel-widget" data-margin="1"
+				data-pagi="false" data-autoplay="5000" data-items-xs="1" data-items-sm="2" data-items-md="3"
+				data-items-xl="4">
+
+				{{videos}}
+			</div>
+		</div>
+
+	</div>
+</section><!-- #content end -->

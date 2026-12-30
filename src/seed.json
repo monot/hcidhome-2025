@@ -1,0 +1,2416 @@
+[
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Professors",
+      "name": "Joonhwan Lee",
+      "role": "Ph.D. | Professor",
+      "bio": "Affiliation:\nDepartment of Communication\nInformation Science and Culture Studies\nInterdisciplinary Program in Artificial Intelligence\nInterdisciplinary Program in Cognitive Science\n\nResearch Interest:\nHuman-Computer Interaction, Human-AI Interaction, AI Journalism, Social Computing\n\nEducation:\nPh.D. in Computer Science(HCI), Carnegie Mellon University",
+      "image": "images/people/joonhwan.jpg",
+      "email": "joonhwan@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Professors",
+      "name": "Hajin Lim",
+      "role": "Ph.D. | Assistant Professor",
+      "bio": "Affiliation:\nInformation Science and Culture Studies, Department of Communication\n\nResearch Interest:\nHCI, Human-AI Interaction, Multilingual Communication\n\nEducation:\nPh.D. in Information Science, Cornell University",
+      "image": "images/people/hajin.jpg",
+      "email": "hajin@snu.ac.kr",
+      "url": "https://www.hajinlim.com/"
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Jinsu Eun",
+      "role": "Convergence Science and Technology",
+      "bio": "Human-Computer Interaction, Social Computing, Data Visualization, AI for HCI, Robot Journalism, Chatbot",
+      "image": "images/people/jinsu.jpg",
+      "email": "eunjs9071@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "So Yun Jeon",
+      "role": "Communication",
+      "bio": "Human-Computer Interaction, Human-AI Interaction, Health Communication, Assistive Technology for Health",
+      "image": "images/people/soyun.jpg",
+      "email": "sjeon914@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Sora Kang",
+      "role": "Cognitive Science",
+      "bio": "Human-Computer Interaction, Human-AI collaboration, Design Heuristics, Creativity support tools",
+      "image": "images/people/sora.jpg",
+      "email": "sorakang@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Hayeon Jeon",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, AI-Mediated Communication, AI-based Self-Representation, AI for Self-Reflection & Psychological Well-being",
+      "image": "images/people/전하연.jpg",
+      "email": "jhy94520@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Esther Hehsun Kim",
+      "role": "Communication",
+      "bio": "technology for promoting health and well-being",
+      "image": "images/people/hehsun.jpg",
+      "email": "ehk@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Hye Ryeong Nang",
+      "role": "Cognitive Science",
+      "bio": "Human-AI Interaction, XAI, Generative AI",
+      "image": "images/people/hyeryeong.jpg",
+      "email": "hrnang@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Kwang Won Lee",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, Sensemaking with AI, Interaction Design",
+      "image": "images/people/이광원.jpeg",
+      "email": "ryanleek@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Inyoung Park",
+      "role": "Cognitive Science",
+      "bio": "Human-AI Interaction, Generative AI, Generative AI at work, AI & R&D application, Generative AI & UGC(User-generated content), AI education",
+      "image": "images/people/inyoung.jpg",
+      "email": "inyoung606@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Sierra Sieun Jeong",
+      "role": "Communication",
+      "bio": "Human-AI Interaction, AI-Mediated Multicultural Interaction, Digital Experience Design, AI for Psychological Well-being",
+      "image": "images/people/정시은.jpeg",
+      "email": "sierrajeong@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Minhwa Koo",
+      "role": "Communication",
+      "bio": "Human-computer interaction, Algorithm governance, AI platform influence, Human-AI interaction, Technology driven social influence(on generation, economical and cultural)",
+      "image": "images/people/minhwa.jpg",
+      "email": "mhkoo1240@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Hyun Ju Kim",
+      "role": "Communication",
+      "bio": "Human Robot Interaction, Human-AI Interaction, Media Art",
+      "image": "images/people/people_temp_f.jpg",
+      "email": "air.in.space@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Jaerock Park",
+      "role": "Communication",
+      "bio": "Human-AI Interaction, Audio & Music",
+      "image": "images/people/people_temp_m.jpg",
+      "email": "pjrock00@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Seonghye Cho",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI interaction, AI ethics, XAI, AI Journalism",
+      "image": "images/people/seonghye.jpg",
+      "email": "sky4172@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Jinwook Hong",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, XAI, AI Education",
+      "image": "images/people/jinwook.jpg",
+      "email": "hongjinuk@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Hyewon Cho",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, Health Communication, Technology for Mental Well-Being",
+      "image": "images/people/hyewon.jpg",
+      "email": "cocohw@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Ji Hwan Shin",
+      "role": "Communication",
+      "bio": "Human-AI Journalism, Designing AI Systems for Journalistic Work, AI Ethics & Policy in Journalism",
+      "image": "images/people/신지환.jpg",
+      "email": "jhshin1493@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "So Hyeong Lee",
+      "role": "Communication",
+      "bio": "Leave of Absence",
+      "image": "images/people/people_temp_f.jpg",
+      "email": "",
+      "url": ""
+    },
+    "position": 200
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Wookjae Maeng",
+      "role": "Communication",
+      "bio": "Leave of Absence (Google)",
+      "image": "images/people/people_temp_m.jpg",
+      "email": "",
+      "url": ""
+    },
+    "position": 210
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Hyunah Park",
+      "role": "Communication",
+      "bio": "Leave of Absence (Startup)",
+      "image": "images/people/people_temp_f.jpg",
+      "email": "",
+      "url": ""
+    },
+    "position": 220
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Jonghwan Oh",
+      "role": "Convergence Science and Technology",
+      "bio": "Leave of Absence (Startup)",
+      "image": "images/people/people_temp_m.jpg",
+      "email": "",
+      "url": ""
+    },
+    "position": 230
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Yilin Zhang",
+      "role": "Communication",
+      "bio": "Leave of Absence",
+      "image": "images/people/people_temp_f.jpg",
+      "email": "",
+      "url": ""
+    },
+    "position": 240
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Huiyeon Yang",
+      "role": "Cognitive Science",
+      "bio": "Human-Computer Interaction, Human-AI Interaction, UX Methodology, Design Thinking, Enterprise UX",
+      "image": "images/people/양희연.jpg",
+      "email": "qisksk@snu.ac.kr",
+      "url": ""
+    },
+    "position": 250
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Kieun Lee",
+      "role": "Communication",
+      "bio": "human-ai interaction, ai for better communication, data storytelling, computational social science",
+      "image": "images/people/kieun.jpg",
+      "email": "kieunp@snu.ac.kr",
+      "url": "",
+      "profileBio": "Masters in Communication (2025)"
+    },
+    "position": 885
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Veronica Suhwoo Yoon",
+      "role": "Communication",
+      "bio": "Computer-Mediated Communication, Digital Ecology, Social Connection",
+      "image": "images/people/suhwoo.png",
+      "email": "veronica.suhwoo.yoon@gmail.com",
+      "url": "https://sites.google.com/view/suhwoo-yoon"
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Sunyu Pang",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, Human-AI Collaboration",
+      "image": "images/people/sunyu.jpg",
+      "email": "sunyu.pang@snu.ac.kr",
+      "url": ""
+    },
+    "position": 280
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Hanwool Kim",
+      "role": "Communication",
+      "bio": "",
+      "image": "images/people/people_temp_m.jpg",
+      "email": "hanwool95@snu.ac.kr",
+      "url": ""
+    },
+    "position": 290
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Dakyeom Ahn",
+      "role": "Communication",
+      "bio": "",
+      "image": "images/people/dakyeom.jpg",
+      "email": "adklys@snu.ac.kr",
+      "url": ""
+    },
+    "position": 300
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Chaerin Song",
+      "role": "Communication",
+      "bio": "Human-AI Interaction, AI-Mediated Communication, AI-Mediated News Consumption, Human-Robot Interaction",
+      "image": "images/people/송채린.jpg",
+      "email": "scr1635@snu.ac.kr",
+      "url": ""
+    },
+    "position": 310
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Minyoung Joo",
+      "role": "Cognitive Science",
+      "bio": "Human-AI collaboration, Learning Science, Cognitive Scaffolding",
+      "image": "images/people/minyoung.jpg",
+      "email": "lilybell77@snu.ac.kr",
+      "url": ""
+    },
+    "position": 320
+  },
+  {
+    "kind": "profiles",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Dongwhan Kim",
+      "role": "Yonsei University, Professor",
+      "bio": "Ph.D. in Communication (2016)",
+      "image": "images/people/people_temp_m.jpg"
+    }
+  },
+  {
+    "kind": "profiles",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Youjin Hwang",
+      "role": "Samsung Electronics",
+      "bio": "Ph.D. in Cognitive Science (2021)",
+      "image": "images/people/people_temp_f.jpg"
+    }
+  },
+  {
+    "kind": "profiles",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Soomin Kim",
+      "role": "Taejae University, Professor",
+      "bio": "Ph.D. in Communication (2021)",
+      "image": "images/people/people_temp_f.jpg"
+    }
+  },
+  {
+    "kind": "profiles",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "SangHyuk Lee",
+      "role": "Seoul National University, Teaching Professor",
+      "bio": "Ph.D. in Communication (2023)",
+      "image": "images/people/people_temp_m.jpg"
+    }
+  },
+  {
+    "kind": "profiles",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Hyanghee Park",
+      "role": "UIUC, Post-Doctoral Researcher",
+      "bio": "Ph.D. in Communication (2024)",
+      "image": "images/people/people_temp_f.jpg"
+    }
+  },
+  {
+    "kind": "profiles",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Gyuho Lee",
+      "role": "Seoul National University, Post-Doctoral Researcher",
+      "bio": "Ph.D. in Communication (2024)",
+      "image": "images/people/people_temp_m.jpg"
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Dongwhan Kim",
+      "role": "Communication",
+      "bio": "Yonsei University",
+      "image": "",
+      "email": "dongwhan.kim@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Soomin Kim",
+      "role": "Communication",
+      "bio": "Samsung",
+      "image": "",
+      "email": "tatear1004@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "SangHyuk Lee",
+      "role": "Communication",
+      "bio": "Seoul National University",
+      "image": "",
+      "email": "odhinn84@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Youjin Hwang",
+      "role": "Cognitive Science",
+      "bio": "Samsung",
+      "image": "",
+      "email": "lilyhyj1990@naver.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Hyanghee Park",
+      "role": "Communication",
+      "bio": "University of Illinois at Urbana-Champaign",
+      "image": "",
+      "email": "hyanghee@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D.",
+      "name": "Gyuho Lee",
+      "role": "Communication",
+      "bio": "Seoul National University",
+      "image": "",
+      "email": "artandplay@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D candidate",
+      "name": "JongHwan Oh",
+      "role": "Convergence Science and Technology",
+      "bio": "lab2ai",
+      "image": "",
+      "email": "whee0501@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D candidate",
+      "name": "Jieun Wee",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "jieun.c.wee@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D candidate",
+      "name": "So Hyeong Lee",
+      "role": "Convergence Science and Technology",
+      "bio": "E-mart",
+      "image": "",
+      "email": "sh_lee@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D candidate",
+      "name": "Wookjae Maeng",
+      "role": "Convergence Science and Technology",
+      "bio": "Google Korea",
+      "image": "",
+      "email": "ideaplayer@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Ph.D candidate",
+      "name": "Yilin Zhang",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "1990yilin@naver.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Youngjin Kwon",
+      "role": "Communication",
+      "bio": "Naver",
+      "image": "",
+      "email": "shb02192@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "IkJae Kwon",
+      "role": "Cognitive Science",
+      "bio": "Hyundai Motors",
+      "image": "",
+      "email": "Jkwon.uxdeveloper@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Youjung Kim",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "kshryj4@naver.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Joonseok Kim",
+      "role": "Cognitive Science",
+      "bio": "Samsung",
+      "image": "",
+      "email": "drater05@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Giyoon Kim",
+      "role": "Communication",
+      "bio": "LINE",
+      "image": "",
+      "email": "giyoon.k@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Hyeok Kim",
+      "role": "Communication",
+      "bio": "Northwestern University",
+      "image": "",
+      "email": "hyeokkim777@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Hyunsung Kim",
+      "role": "Communication",
+      "bio": "Nexon",
+      "image": "",
+      "email": "monoheart@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Hyungjun Kim",
+      "role": "Cognitive Science",
+      "bio": "Musicow",
+      "image": "",
+      "email": "hyonglaw@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Margaux Betinna Lim",
+      "role": "Cognitive Science",
+      "bio": "",
+      "image": "",
+      "email": "margauxbetinna@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Seora Park",
+      "role": "Communication",
+      "bio": "Indiana University",
+      "image": "",
+      "email": "annieseora96@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Sung Min Park",
+      "role": "Communication",
+      "bio": "Naver",
+      "image": "",
+      "email": "qkrtjdals098@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Yoobin Park",
+      "role": "Communication",
+      "bio": "Samsung",
+      "image": "",
+      "email": "ybpelyson@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Jiyeon Seo",
+      "role": "Communication",
+      "bio": "University of Michigan",
+      "image": "",
+      "email": "gy112600@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Yuna Ahn",
+      "role": "Communication",
+      "bio": "Naver",
+      "image": "",
+      "email": "yuna.ahn23@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Yoonjung Oh",
+      "role": "Communication",
+      "bio": "Apple",
+      "image": "",
+      "email": "yoonjungoh89@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Inho Won",
+      "role": "Communication",
+      "bio": "Kakao Mobility",
+      "image": "",
+      "email": "ino1@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Dongmin Lee",
+      "role": "Cognitive Science",
+      "bio": "",
+      "image": "",
+      "email": "haryuhan@naver.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Seo-young Lee",
+      "role": "Communication",
+      "bio": "Cornell University",
+      "image": "",
+      "email": "Emailann123@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Joon-min Lee",
+      "role": "Communication",
+      "bio": "Apple Developer Academy",
+      "image": "",
+      "email": "greenck88@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Joon Young Lee",
+      "role": "Cognitive Science",
+      "bio": "",
+      "image": "",
+      "email": "joonyoung90@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Jieun Lee",
+      "role": "Cognitive Science",
+      "bio": "Nexon",
+      "image": "",
+      "email": "leex7164@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Hayeon Lee",
+      "role": "Communication",
+      "bio": "SK",
+      "image": "",
+      "email": "raon0172@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Jae Eun Lim",
+      "role": "Communication",
+      "bio": "Hyundail Motors",
+      "image": "",
+      "email": "gorgeousjay517@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Sooyeon Jang",
+      "role": "Communication",
+      "bio": "Kakao",
+      "image": "",
+      "email": "harousy@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Yaena Jang",
+      "role": "Communication",
+      "bio": "Samsung SDS",
+      "image": "",
+      "email": "yeahnah.jang@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Kyuha Jung",
+      "role": "Communication",
+      "bio": "University of California, Irvine",
+      "image": "",
+      "email": "jkyuha@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Sori Joo",
+      "role": "Cognitive Science",
+      "bio": "",
+      "image": "",
+      "email": "sorij95@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Woobin Choi",
+      "role": "Communication",
+      "bio": "Naver",
+      "image": "",
+      "email": "woobin114@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Jeewon Choi",
+      "role": "Cognitive Science",
+      "bio": "SK",
+      "image": "",
+      "email": "choix542@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Heeryung Choi",
+      "role": "Cognitive Science",
+      "bio": "Massachusetts Institute of Technology",
+      "image": "",
+      "email": "heeryung.c@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Moonyoung Tae",
+      "role": "Communication",
+      "bio": "Market Kurly",
+      "image": "",
+      "email": "taemy0809@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Seyong Ha",
+      "role": "Cognitive Science",
+      "bio": "University of Iowa",
+      "image": "",
+      "email": "alcarin@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Youngjin Huh",
+      "role": "Cognitive Science",
+      "bio": "Kakao",
+      "image": "",
+      "email": "yjhuh1203@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Nahi Hong",
+      "role": "Communication",
+      "bio": "WWF",
+      "image": "",
+      "email": "nahi.hong@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Yujin Hong",
+      "role": "Communication",
+      "bio": "Woori card",
+      "image": "",
+      "email": "coco27@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Guhyun Hwang",
+      "role": "Communication",
+      "bio": "Channel A",
+      "image": "",
+      "email": "guhyunhwang@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Gilwhan Hwang",
+      "role": "Communication",
+      "bio": "Giro",
+      "image": "",
+      "email": "gilanhwang@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Seo Hyeong Kim",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "mariaksh@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Yewon Jin",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "stella1208@naver.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master's degree",
+      "name": "Seolhee Lee",
+      "role": "Communication",
+      "bio": "",
+      "image": "images/people/이설희.jpg",
+      "email": "seolheelee80@snu.ac.kr",
+      "url": "",
+      "profileBio": "Masters in Communication (2024)"
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Soyoung Ko",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "sorakang@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Nahee Kim",
+      "role": "Cognitive Science",
+      "bio": "",
+      "image": "",
+      "email": "nahbee10@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Jihyun Rho",
+      "role": "Cognitive Science",
+      "bio": "",
+      "image": "",
+      "email": "whohehe@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Yujin Park",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "yujin607@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Sion Baek",
+      "role": "Cognitive Science",
+      "bio": "EARGADA",
+      "image": "",
+      "email": "sioning1122@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Jinho Seo",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "tabtab777@snu.ac.kr",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Seonyul Lee",
+      "role": "Communication",
+      "bio": "",
+      "image": "",
+      "email": "lmpchapl@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Jeseok Lee",
+      "role": "Communication",
+      "bio": "Blizzard",
+      "image": "",
+      "email": "jeseok1117@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "alumni",
+    "fields": {
+      "group": "Master candidate",
+      "name": "Junhee Woo",
+      "role": "Communication",
+      "bio": "Open Asset Inc.",
+      "image": "",
+      "email": "junhee.woo@gmail.com",
+      "url": ""
+    }
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Kang, S., Yu, K., Zhou, X., & Lee, J. (2025). Designing a User Interface for Generative Design in Augmented Reality: A Step Towards More Visualization and Feed-Forwarding.",
+      "url": "https://arxiv.org/abs/2503.21191"
+    },
+    "original": "<div class=\"csl-entry\">Kang, S., Yu, K., Zhou, X., &amp; Lee, J. (2025). <i>Designing a User Interface for\n\t\t\t\t\t\t\t\tGenerative Design in Augmented Reality: A Step Towards More Visualization and Feed-Forwarding</i>. <a href=\"https://arxiv.org/abs/2503.21191\">https://arxiv.org/abs/2503.21191</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&rft.type=document&rft.title=Designing%20a%20User%20Interface%20for%20Generative%20Design%20in%20Augmented%20Reality%3A%20A%20Step%20Towards%20More%20Visualization%20and%20Feed-Forwarding&rft.identifier=https%3A%2F%2Farxiv.org%2Fabs%2F2503.21191&rft.aufirst=Sora&rft.aulast=Kang&rft.au=Sora%20Kang&rft.au=Kaiwen%20Yu&rft.au=Xinyi%20Zhou&rft.au=Joonhwan%20Lee&rft.date=2025\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Kim, S., Eun, J., Oh, C., & Lee, J. (2025). “Journey of Finding the Best Query”: Understanding the User Experience of AI Image Generation System. International Journal of Human–Computer Interaction, 41(2), 951–969.",
+      "url": "https://doi.org/10.1080/10447318.2024.2307670"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Eun, J., Oh, C., &amp; Lee, J. (2025). “Journey of Finding the Best Query”:\n\t\t\t\t\t\t\tUnderstanding the User Experience of AI Image Generation System. <i>International Journal of Human–Computer\n\t\t\t\t\t\t\t\tInteraction</i>, <i>41</i>(2), 951–969. <a href=\"https://doi.org/10.1080/10447318.2024.2307670\">https://doi.org/10.1080/10447318.2024.2307670</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1080%2F10447318.2024.2307670&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%E2%80%9CJourney%20of%20Finding%20the%20Best%20Query%E2%80%9D%3A%20Understanding%20the%20User%20Experience%20of%20AI%20Image%20Generation%20System&rft.jtitle=International%20Journal%20of%20Human%E2%80%93Computer%20Interaction&rft.volume=41&rft.issue=2&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Jinsu%20Eun&rft.au=Changhoon%20Oh&rft.au=Joonhwan%20Lee%20and&rft.date=2025&rft.pages=951%E2%80%93969&rft.spage=951&rft.epage=969\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Kim, S., Eun, J., Park, Y. E., Lee, K., Lee, G., & Lee, J. (2025). PromptPilot: Exploring User Experience of Prompting with AI-Enhanced Initiative in LLMs. International Journal of Human–Computer Interaction, 0(0), 1–23.",
+      "url": "https://doi.org/10.1080/10447318.2025.2489030"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Eun, J., Park, Y. E., Lee, K., Lee, G., &amp; Lee, J. (2025). PromptPilot:\n\t\t\t\t\t\t\tExploring User Experience of Prompting with AI-Enhanced Initiative in LLMs. <i>International Journal of\n\t\t\t\t\t\t\t\tHuman–Computer Interaction</i>, <i>0</i>(0), 1–23. <a href=\"https://doi.org/10.1080/10447318.2025.2489030\">https://doi.org/10.1080/10447318.2025.2489030</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1080%2F10447318.2025.2489030&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=PromptPilot%3A%20Exploring%20User%20Experience%20of%20Prompting%20with%20AI-Enhanced%20Initiative%20in%20LLMs&rft.jtitle=International%20Journal%20of%20Human%E2%80%93Computer%20Interaction&rft.volume=0&rft.issue=0&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Jinsu%20Eun&rft.au=Yoobin%20Elyson%20Park&rft.au=Kwangwon%20Lee&rft.au=Gyuho%20Lee&rft.au=Joonhwan%20Lee%20and&rft.date=2025&rft.pages=1%E2%80%9323&rft.spage=1&rft.epage=23\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Kim, Y., & Lee, J. (2025). Balancing Artificial Intelligence and Human Expertise: Ideal Fact-Checking Strategies for Hard and Soft News. Journalism & Mass Communication Quarterly, 0(0), 10776990251325875.",
+      "url": "https://doi.org/10.1177/10776990251325875"
+    },
+    "original": "<div class=\"csl-entry\">Kim, Y., &amp; Lee, J. (2025). Balancing Artificial Intelligence and Human Expertise: Ideal\n\t\t\t\t\t\t\tFact-Checking Strategies for Hard and Soft News. <i>Journalism &amp; Mass Communication Quarterly</i>,\n\t\t\t\t\t\t\t<i>0</i>(0), 10776990251325875. <a href=\"https://doi.org/10.1177/10776990251325875\">https://doi.org/10.1177/10776990251325875</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1177%2F10776990251325875&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Balancing%20Artificial%20Intelligence%20and%20Human%20Expertise%3A%20Ideal%20Fact-Checking%20Strategies%20for%20Hard%20and%20Soft%20News&rft.jtitle=Journalism%20%26%20Mass%20Communication%20Quarterly&rft.volume=0&rft.issue=0&rft.aufirst=Yunju&rft.aulast=Kim&rft.au=Yunju%20Kim&rft.au=Joonhwan%20Lee&rft.date=2025&rft.pages=10776990251325875\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Lee, K., Lee, S., Kim, E. H., Ko, Y., Eun, J., Kim, D., Cho, H., Zhu, H., Kraut, R. E., Suh, E. E., Kim, E., & Lim, H. (2025). Adaptive-VP: A Framework for LLM-Based Virtual Patients that Adapts to Trainees’ Dialogue to Facilitate Nurse Communication Training. Findings of the Association for Computational Linguistics: ACL 2025, 2319–2352.",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.118"
+    },
+    "original": "<div class=\"csl-entry\">Lee, K., Lee, S., Kim, E. H., Ko, Y., Eun, J., Kim, D., Cho, H., Zhu, H., Kraut, R. E., Suh, E.\n\t\t\t\t\t\t\tE., Kim, E., &amp; Lim, H. (2025). Adaptive-VP: A Framework for LLM-Based Virtual Patients that Adapts to Trainees’\n\t\t\t\t\t\t\tDialogue to Facilitate Nurse Communication Training. <i>Findings of the Association for Computational Linguistics:\n\t\t\t\t\t\t\t\tACL 2025</i>, 2319–2352. <a href=\"https://doi.org/10.18653/v1/2025.findings-acl.118\">https://doi.org/10.18653/v1/2025.findings-acl.118</a>\n\t\t\t\t\t\t</div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.18653%2Fv1%2F2025.findings-acl.118&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Adaptive-VP%3A%20A%20Framework%20for%20LLM-Based%20Virtual%20Patients%20that%20Adapts%20to%20Trainees%E2%80%99%20Dialogue%20to%20Facilitate%20Nurse%20Communication%20Training&rft.btitle=Findings%20of%20the%20Association%20for%20Computational%20Linguistics%3A%20ACL%202025&rft.place=Vienna%2C%20Austria&rft.publisher=Association%20for%20Computational%20Linguistics&rft.aufirst=Keyeun&rft.aulast=Lee&rft.au=Keyeun%20Lee&rft.au=Seolhee%20Lee&rft.au=Esther%20Hehsun%20Kim&rft.au=Yena%20Ko&rft.au=Jinsu%20Eun&rft.au=Dahee%20Kim&rft.au=Hyewon%20Cho&rft.au=Haiyi%20Zhu&rft.au=Robert%20E.%20Kraut&rft.au=Eunyoung%20E.%20Suh&rft.au=Eun-mee%20Kim&rft.au=Hajin%20Lim&rft.date=2025&rft.pages=2319-2352&rft.spage=2319&rft.epage=2352&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Park, J., Cho, H., Chu, H., Lee, Y., & Lim, H. (2025). NoRe: Augmenting Journaling Experience with Generative AI for Music Creation. Proceedings of the 2025 ACM Designing Interactive Systems Conference, 2718–2737.",
+      "url": "https://doi.org/10.1145/3715336.3735845"
+    },
+    "original": "<div class=\"csl-entry\">Park, J., Cho, H., Chu, H., Lee, Y., &amp; Lim, H. (2025). NoRe: Augmenting Journaling Experience\n\t\t\t\t\t\t\twith Generative AI for Music Creation. <i>Proceedings of the 2025 ACM Designing Interactive Systems Conference</i>,\n\t\t\t\t\t\t\t2718–2737. <a href=\"https://doi.org/10.1145/3715336.3735845\">https://doi.org/10.1145/3715336.3735845</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3715336.3735845&rft_id=urn%3Aisbn%3A979-8-4007-1485-6&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=NoRe%3A%20Augmenting%20Journaling%20Experience%20with%20Generative%20AI%20for%20Music%20Creation&rft.btitle=Proceedings%20of%20the%202025%20ACM%20Designing%20Interactive%20Systems%20Conference&rft.place=Madeira%20Portugal&rft.publisher=ACM&rft.aufirst=Joonyoung&rft.aulast=Park&rft.au=Joonyoung%20Park&rft.au=Hyewon%20Cho&rft.au=Hyehyun%20Chu&rft.au=YeEun%20Lee&rft.au=Hajin%20Lim&rft.date=2025-07-05&rft.pages=2718-2737&rft.spage=2718&rft.epage=2737&rft.isbn=979-8-4007-1485-6&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Lee, K., Kim, S. H., Lee, S., Eun, J., Ko, Y., Jeon, H., Kim, E. H., Cho, S., Yang, S., Kim, E., & Lim, H. (2025). SPeCtrum: A Grounded Framework for Multidimensional Identity Representation in LLM-Based Agent. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), 6971–6991.",
+      "url": "https://doi.org/10.18653/v1/2025.naacl-long.356"
+    },
+    "original": "<div class=\"csl-entry\">Lee, K., Kim, S. H., Lee, S., Eun, J., Ko, Y., Jeon, H., Kim, E. H., Cho, S., Yang, S., Kim, E.,\n\t\t\t\t\t\t\t&amp; Lim, H. (2025). SPeCtrum: A Grounded Framework for Multidimensional Identity Representation in LLM-Based\n\t\t\t\t\t\t\tAgent. <i>Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for\n\t\t\t\t\t\t\t\tComputational Linguistics: Human Language Technologies (Volume 1: Long Papers)</i>, 6971–6991. <a href=\"https://doi.org/10.18653/v1/2025.naacl-long.356\">https://doi.org/10.18653/v1/2025.naacl-long.356</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.18653%2Fv1%2F2025.naacl-long.356&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=SPeCtrum%3A%20A%20Grounded%20Framework%20for%20Multidimensional%20Identity%20Representation%20in%20LLM-Based%20Agent&rft.btitle=Proceedings%20of%20the%202025%20Conference%20of%20the%20Nations%20of%20the%20Americas%20Chapter%20of%20the%20Association%20for%20Computational%20Linguistics%3A%20Human%20Language%20Technologies%20(Volume%201%3A%20Long%20Papers)&rft.place=Albuquerque%2C%20New%20Mexico&rft.publisher=Association%20for%20Computational%20Linguistics&rft.aufirst=Keyeun&rft.aulast=Lee&rft.au=Keyeun%20Lee&rft.au=Seo%20Hyeong%20Kim&rft.au=Seolhee%20Lee&rft.au=Jinsu%20Eun&rft.au=Yena%20Ko&rft.au=Hayeon%20Jeon&rft.au=Esther%20Hehsun%20Kim&rft.au=Seonghye%20Cho&rft.au=Soeun%20Yang&rft.au=Eun-mee%20Kim&rft.au=Hajin%20Lim&rft.date=2025&rft.pages=6971-6991&rft.spage=6971&rft.epage=6991&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Ahn, D., & Lim, H. (2025). Exploring K-12 Physical Education Teachers’ Perspectives on Opportunities and Challenges of AI Integration through Ideation Workshops. Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, 1–16.",
+      "url": "https://doi.org/10.1145/3706598.3713646"
+    },
+    "original": "<div class=\"csl-entry\">Ahn, D., &amp; Lim, H. (2025). Exploring K-12 Physical Education Teachers’ Perspectives on\n\t\t\t\t\t\t\tOpportunities and Challenges of AI Integration through Ideation Workshops. <i>Proceedings of the 2025 CHI Conference\n\t\t\t\t\t\t\t\ton Human Factors in Computing Systems</i>, 1–16. <a href=\"https://doi.org/10.1145/3706598.3713646\">https://doi.org/10.1145/3706598.3713646</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3706598.3713646&rft_id=urn%3Aisbn%3A979-8-4007-1394-1&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Exploring%20K-12%20Physical%20Education%20Teachers%E2%80%99%20Perspectives%20on%20Opportunities%20and%20Challenges%20of%20AI%20Integration%20through%20Ideation%20Workshops&rft.btitle=Proceedings%20of%20the%202025%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Dakyeom&rft.aulast=Ahn&rft.au=Dakyeom%20Ahn&rft.au=Hajin%20Lim&rft.date=2025-04-26&rft.pages=1-16&rft.spage=1&rft.epage=16&rft.isbn=979-8-4007-1394-1&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Ahn, D., Park, S., Lee, S., Cho, J., & Lim, H. (2025). I Stan Alien Idols and Also the People Behind Them: Understanding How Seams Between Virtual and Real Identities Engage VTuber Fans – A Case Study of PLAVE. Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, 1–13.",
+      "url": "https://doi.org/10.1145/3706598.3714218"
+    },
+    "original": "<div class=\"csl-entry\">Ahn, D., Park, S., Lee, S., Cho, J., &amp; Lim, H. (2025). I Stan Alien Idols and Also the People\n\t\t\t\t\t\t\tBehind Them: Understanding How Seams Between Virtual and Real Identities Engage VTuber Fans – A Case Study of PLAVE.\n\t\t\t\t\t\t\t<i>Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems</i>, 1–13. <a href=\"https://doi.org/10.1145/3706598.3714218\">https://doi.org/10.1145/3706598.3714218</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3706598.3714218&rft_id=urn%3Aisbn%3A979-8-4007-1394-1&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=I%20Stan%20Alien%20Idols%20and%20Also%20the%20People%20Behind%20Them%3A%20Understanding%20How%20Seams%20Between%20Virtual%20and%20Real%20Identities%20Engage%20VTuber%20Fans%20%E2%80%93%20A%20Case%20Study%20of%20PLAVE&rft.btitle=Proceedings%20of%20the%202025%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Dakyeom&rft.aulast=Ahn&rft.au=Dakyeom%20Ahn&rft.au=Seora%20Park&rft.au=Seolhee%20Lee&rft.au=Jieun%20Cho&rft.au=Hajin%20Lim&rft.date=2025-04-26&rft.pages=1-13&rft.spage=1&rft.epage=13&rft.isbn=979-8-4007-1394-1&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Jeon, H., Yoon, S., Lee, K., Kim, S. H., Kim, E. H., Cho, S., Ko, Y., Yang, S., Dabbish, L., Zimmerman, J., Kim, E., & Lim, H. (2025). Letters from Future Self: Augmenting the Letter-Exchange Exercise with LLM-based Agents to Enhance Young Adults’ Career Exploration. Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, 1–21.",
+      "url": "https://doi.org/10.1145/3706598.3714206"
+    },
+    "original": "<div class=\"csl-entry\">Jeon, H., Yoon, S., Lee, K., Kim, S. H., Kim, E. H., Cho, S., Ko, Y., Yang, S., Dabbish, L.,\n\t\t\t\t\t\t\tZimmerman, J., Kim, E., &amp; Lim, H. (2025). Letters from Future Self: Augmenting the Letter-Exchange Exercise with\n\t\t\t\t\t\t\tLLM-based Agents to Enhance Young Adults’ Career Exploration. <i>Proceedings of the 2025 CHI Conference on Human\n\t\t\t\t\t\t\t\tFactors in Computing Systems</i>, 1–21. <a href=\"https://doi.org/10.1145/3706598.3714206\">https://doi.org/10.1145/3706598.3714206</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3706598.3714206&rft_id=urn%3Aisbn%3A979-8-4007-1394-1&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Letters%20from%20Future%20Self%3A%20Augmenting%20the%20Letter-Exchange%20Exercise%20with%20LLM-based%20Agents%20to%20Enhance%20Young%20Adults'%20Career%20Exploration&rft.btitle=Proceedings%20of%20the%202025%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Hayeon&rft.aulast=Jeon&rft.au=Hayeon%20Jeon&rft.au=Suhwoo%20Yoon&rft.au=Keyeun%20Lee&rft.au=Seo%20Hyeong%20Kim&rft.au=Esther%20Hehsun%20Kim&rft.au=Seonghye%20Cho&rft.au=Yena%20Ko&rft.au=Soeun%20Yang&rft.au=Laura%20Dabbish&rft.au=John%20Zimmerman&rft.au=Eun-mee%20Kim&rft.au=Hajin%20Lim&rft.date=2025-04-26&rft.pages=1-21&rft.spage=1&rft.epage=21&rft.isbn=979-8-4007-1394-1&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Kim, K., Park, S., Min, J., Park, S., Kim, J. Y., Eun, J., Jung, K., Park, Y. E., Kim, E., Lee, E. Y., Lee, J., & Choi, J. (2024). Multifaceted Natural Language Processing Task–Based Evaluation of Bidirectional Encoder Representations From Transformers Models for Bilingual (Korean and English) Clinical Notes: Algorithm Development and Validation. JMIR Medical Informatics, 12, e52897–e52897.",
+      "url": "https://doi.org/10.2196/52897"
+    },
+    "original": "<div class=\"csl-entry\">Kim, K., Park, S., Min, J., Park, S., Kim, J. Y., Eun, J., Jung, K., Park, Y. E., Kim, E.,\n\t\t\t\t\t\t\tLee, E. Y., Lee, J., &amp; Choi, J. (2024). Multifaceted Natural Language Processing Task–Based Evaluation of\n\t\t\t\t\t\t\tBidirectional Encoder Representations From Transformers Models for Bilingual (Korean and English) Clinical\n\t\t\t\t\t\t\tNotes: Algorithm Development and Validation. <i>JMIR Medical Informatics</i>, <i>12</i>, e52897–e52897. <a href=\"https://doi.org/10.2196/52897\">https://doi.org/10.2196/52897</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.2196%2F52897&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Multifaceted%20Natural%20Language%20Processing%20Task%E2%80%93Based%20Evaluation%20of%20Bidirectional%20Encoder%20Representations%20From%20Transformers%20Models%20for%20Bilingual%20(Korean%20and%20English)%20Clinical%20Notes%3A%20Algorithm%20Development%20and%20Validation&rft.jtitle=JMIR%20Medical%20Informatics&rft.stitle=JMIR%20Med%20Inform&rft.volume=12&rft.aufirst=Kyungmo&rft.aulast=Kim&rft.au=Kyungmo%20Kim&rft.au=Seongkeun%20Park&rft.au=Jeongwon%20Min&rft.au=Sumin%20Park&rft.au=Ju%20Yeon%20Kim&rft.au=Jinsu%20Eun&rft.au=Kyuha%20Jung&rft.au=Yoobin%20Elyson%20Park&rft.au=Esther%20Kim&rft.au=Eun%20Young%20Lee&rft.au=Joonhwan%20Lee&rft.au=Jinwook%20Choi&rft.date=2024-10-30&rft.pages=e52897-e52897&rft.spage=e52897&rft.epage=e52897&rft.issn=2291-9694&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Lee, H. Y., Park, S., Kim, E. H., Seo, J., Lim, H., & Lee, J. (2024). Investigating the Effects of Real-time Student Monitoring Interface on Instructors’ Monitoring Practices in Online Teaching. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–11.",
+      "url": "https://doi.org/10.1145/3613904.3642845"
+    },
+    "original": "<div class=\"csl-entry\">Lee, H. Y., Park, S., Kim, E. H., Seo, J., Lim, H., &amp; Lee, J. (2024). Investigating the\n\t\t\t\t\t\t\tEffects of Real-time Student Monitoring Interface on Instructors’ Monitoring Practices in Online Teaching.\n\t\t\t\t\t\t\t<i>Proceedings of the CHI Conference on Human Factors in Computing Systems</i>, 1–11. <a href=\"https://doi.org/10.1145/3613904.3642845\">https://doi.org/10.1145/3613904.3642845</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613904.3642845&rft_id=urn%3Aisbn%3A979-8-4007-0330-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Investigating%20the%20Effects%20of%20Real-time%20Student%20Monitoring%20Interface%20on%20Instructors%E2%80%99%20Monitoring%20Practices%20in%20Online%20Teaching&rft.btitle=Proceedings%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Ha%20Yeon&rft.aulast=Lee&rft.au=Ha%20Yeon%20Lee&rft.au=Seora%20Park&rft.au=Esther%20Hehsun%20Kim&rft.au=Jiyeon%20Seo&rft.au=Hajin%20Lim&rft.au=Joonhwan%20Lee&rft.date=2024-05-11&rft.pages=1-11&rft.spage=1&rft.epage=11&rft.isbn=979-8-4007-0330-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Park, H., Ahn, D., & Lee, J. (2024). Lessons From Working in the Metaverse: Challenges, Choices, and Implications from a Case Study. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–16.",
+      "url": "https://doi.org/10.1145/3613904.3641972"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., Ahn, D., &amp; Lee, J. (2024). Lessons From Working in the Metaverse: Challenges,\n\t\t\t\t\t\t\tChoices, and Implications from a Case Study. <i>Proceedings of the CHI Conference on Human Factors in Computing\n\t\t\t\t\t\t\t\tSystems</i>, 1–16. <a href=\"https://doi.org/10.1145/3613904.3641972\">https://doi.org/10.1145/3613904.3641972</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613904.3641972&rft_id=urn%3Aisbn%3A979-8-4007-0330-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Lessons%20From%20Working%20in%20the%20Metaverse%3A%20Challenges%2C%20Choices%2C%20and%20Implications%20from%20a%20Case%20Study&rft.btitle=Proceedings%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Daehwan%20Ahn&rft.au=Joonhwan%20Lee&rft.date=2024-05-11&rft.pages=1-16&rft.spage=1&rft.epage=16&rft.isbn=979-8-4007-0330-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Park, K., Lim, H., Lee, J., & Suh, B. (2024). Enhancing Auto-Generated Baseball Highlights via Win Probability and Bias Injection Method. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–18.",
+      "url": "https://doi.org/10.1145/3613904.3642021"
+    },
+    "original": "<div class=\"csl-entry\">Park, K., Lim, H., Lee, J., &amp; Suh, B. (2024). Enhancing Auto-Generated Baseball\n\t\t\t\t\t\t\tHighlights via Win Probability and Bias Injection Method. <i>Proceedings of the CHI Conference on Human Factors\n\t\t\t\t\t\t\t\tin Computing Systems</i>, 1–18. <a href=\"https://doi.org/10.1145/3613904.3642021\">https://doi.org/10.1145/3613904.3642021</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613904.3642021&rft_id=urn%3Aisbn%3A979-8-4007-0330-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Enhancing%20Auto-Generated%20Baseball%20Highlights%20via%20Win%20Probability%20and%20Bias%20Injection%20Method&rft.btitle=Proceedings%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Kieun&rft.aulast=Park&rft.au=Kieun%20Park&rft.au=Hajin%20Lim&rft.au=Joonhwan%20Lee&rft.au=Bongwon%20Suh&rft.date=2024-05-11&rft.pages=1-18&rft.spage=1&rft.epage=18&rft.isbn=979-8-4007-0330-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Park, S., Lim, H., & Lee, J. (2024). “Some Hope, Many Despair”: Experiences of the Normalization within Online Dating among Queer Women in a Closeted Society. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–15.",
+      "url": "https://doi.org/10.1145/3613904.3642893"
+    },
+    "original": "<div class=\"csl-entry\">Park, S., Lim, H., &amp; Lee, J. (2024). “Some Hope, Many Despair”: Experiences of the\n\t\t\t\t\t\t\tNormalization within Online Dating among Queer Women in a Closeted Society. <i>Proceedings of the CHI Conference\n\t\t\t\t\t\t\t\ton Human Factors in Computing Systems</i>, 1–15. <a href=\"https://doi.org/10.1145/3613904.3642893\">https://doi.org/10.1145/3613904.3642893</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613904.3642893&rft_id=urn%3Aisbn%3A979-8-4007-0330-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=%E2%80%9CSome%20Hope%2C%20Many%20Despair%E2%80%9D%3A%20Experiences%20of%20the%20Normalization%20within%20Online%20Dating%20among%20Queer%20Women%20in%20a%20Closeted%20Society&rft.btitle=Proceedings%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Seora&rft.aulast=Park&rft.au=Seora%20Park&rft.au=Hajin%20Lim&rft.au=Joonhwan%20Lee&rft.date=2024-05-11&rft.pages=1-15&rft.spage=1&rft.epage=15&rft.isbn=979-8-4007-0330-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Seo, J., Lim, H., Suh, B., & Lee, J. (2024). I feel being there, they feel being together: Exploring How Telepresence Robots Facilitate Long-Distance Family Communication. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–18.",
+      "url": "https://doi.org/10.1145/3613904.3642305"
+    },
+    "original": "<div class=\"csl-entry\">Seo, J., Lim, H., Suh, B., &amp; Lee, J. (2024). I feel being there, they feel being\n\t\t\t\t\t\t\ttogether: Exploring How Telepresence Robots Facilitate Long-Distance Family Communication. <i>Proceedings of the\n\t\t\t\t\t\t\t\tCHI Conference on Human Factors in Computing Systems</i>, 1–18. <a href=\"https://doi.org/10.1145/3613904.3642305\">https://doi.org/10.1145/3613904.3642305</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613904.3642305&rft_id=urn%3Aisbn%3A979-8-4007-0330-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=I%20feel%20being%20there%2C%20they%20feel%20being%20together%3A%20Exploring%20How%20Telepresence%20Robots%20Facilitate%20Long-Distance%20Family%20Communication&rft.btitle=Proceedings%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Jiyeon&rft.aulast=Seo&rft.au=Jiyeon%20Seo&rft.au=Hajin%20Lim&rft.au=Bongwon%20Suh&rft.au=Joonhwan%20Lee&rft.date=2024-05-11&rft.pages=1-18&rft.spage=1&rft.epage=18&rft.isbn=979-8-4007-0330-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Hu, Y., Lim, H., Kakonge, L., Mitchell, J. T., Johnson, H. L., Turkstra, L. S., Duff, M. C., Toma, C. L., & Mutlu, B. (2024). SMART-TBI: Design and Evaluation of the Social Media Accessibility and Rehabilitation Toolkit for Users with Traumatic Brain Injury. The 26th International ACM SIGACCESS Conference on Computers and Accessibility, 1–19.",
+      "url": "https://doi.org/10.1145/3663548.3675641"
+    },
+    "original": "<div class=\"csl-entry\">Hu, Y., Lim, H., Kakonge, L., Mitchell, J. T., Johnson, H. L., Turkstra, L. S., Duff, M. C.,\n\t\t\t\t\t\t\tToma, C. L., &amp; Mutlu, B. (2024). SMART-TBI: Design and Evaluation of the Social Media Accessibility and\n\t\t\t\t\t\t\tRehabilitation Toolkit for Users with Traumatic Brain Injury. <i>The 26th International ACM SIGACCESS Conference on\n\t\t\t\t\t\t\t\tComputers and Accessibility</i>, 1–19. <a href=\"https://doi.org/10.1145/3663548.3675641\">https://doi.org/10.1145/3663548.3675641</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3663548.3675641&rft_id=urn%3Aisbn%3A979-8-4007-0677-6&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=SMART-TBI%3A%20Design%20and%20Evaluation%20of%20the%20Social%20Media%20Accessibility%20and%20Rehabilitation%20Toolkit%20for%20Users%20with%20Traumatic%20Brain%20Injury&rft.btitle=The%2026th%20International%20ACM%20SIGACCESS%20Conference%20on%20Computers%20and%20Accessibility&rft.place=St.%20John's%20NL%20Canada&rft.publisher=ACM&rft.aufirst=Yaxin&rft.aulast=Hu&rft.au=Yaxin%20Hu&rft.au=Hajin%20Lim&rft.au=Lisa%20Kakonge&rft.au=Jade%20T.%20Mitchell&rft.au=Hailey%20L.%20Johnson&rft.au=Lyn%20S.%20Turkstra&rft.au=Melissa%20C.%20Duff&rft.au=Catalina%20L.%20Toma&rft.au=Bilge%20Mutlu&rft.date=2024-10-27&rft.pages=1-19&rft.spage=1&rft.epage=19&rft.isbn=979-8-4007-0677-6&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Song, H., Shin, M., Chu, H., Hong, J., Lee, J., Eun, J., & Lim, H. (2024). EmoBridge: Bridging the Communication Gap between Students with Disabilities and Peer Note-Takers Utilizing Emojis and Real-Time Sharing. The 26th International ACM SIGACCESS Conference on Computers and Accessibility, 1–18.",
+      "url": "https://doi.org/10.1145/3663548.3675629"
+    },
+    "original": "<div class=\"csl-entry\">Song, H., Shin, M., Chu, H., Hong, J., Lee, J., Eun, J., &amp; Lim, H. (2024). EmoBridge:\n\t\t\t\t\t\t\tBridging the Communication Gap between Students with Disabilities and Peer Note-Takers Utilizing Emojis and\n\t\t\t\t\t\t\tReal-Time Sharing. <i>The 26th International ACM SIGACCESS Conference on Computers and Accessibility</i>, 1–18. <a href=\"https://doi.org/10.1145/3663548.3675629\">https://doi.org/10.1145/3663548.3675629</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3663548.3675629&rft_id=urn%3Aisbn%3A979-8-4007-0677-6&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=EmoBridge%3A%20Bridging%20the%20Communication%20Gap%20between%20Students%20with%20Disabilities%20and%20Peer%20Note-Takers%20Utilizing%20Emojis%20and%20Real-Time%20Sharing&rft.btitle=The%2026th%20International%20ACM%20SIGACCESS%20Conference%20on%20Computers%20and%20Accessibility&rft.place=St.%20John's%20NL%20Canada&rft.publisher=ACM&rft.aufirst=HyungWoo&rft.aulast=Song&rft.au=HyungWoo%20Song&rft.au=Minjeong%20Shin&rft.au=Hyehyun%20Chu&rft.au=Jiin%20Hong&rft.au=Jaechan%20Lee&rft.au=Jinsu%20Eun&rft.au=Hajin%20Lim&rft.date=2024-10-27&rft.pages=1-18&rft.spage=1&rft.epage=18&rft.isbn=979-8-4007-0677-6&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Yoon, S., Kim, S., Park, G., & Lim, H. (2024). Evaluating How Desktop Companion Robot Behaviors Influence Work Experience and Robot Perception. Extended Abstracts of the CHI Conference on Human Factors in Computing Systems, 1–7.",
+      "url": "https://doi.org/10.1145/3613905.3651027"
+    },
+    "original": "<div class=\"csl-entry\">Yoon, S., Kim, S., Park, G., &amp; Lim, H. (2024). Evaluating How Desktop Companion Robot\n\t\t\t\t\t\t\tBehaviors Influence Work Experience and Robot Perception. <i>Extended Abstracts of the CHI Conference on Human\n\t\t\t\t\t\t\t\tFactors in Computing Systems</i>, 1–7. <a href=\"https://doi.org/10.1145/3613905.3651027\">https://doi.org/10.1145/3613905.3651027</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613905.3651027&rft_id=urn%3Aisbn%3A979-8-4007-0331-7&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Evaluating%20How%20Desktop%20Companion%20Robot%20Behaviors%20Influence%20Work%20Experience%20and%20Robot%20Perception&rft.btitle=Extended%20Abstracts%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Suhwoo&rft.aulast=Yoon&rft.au=Suhwoo%20Yoon&rft.au=Soobin%20Kim&rft.au=Gyeryeong%20Park&rft.au=Hajin%20Lim&rft.date=2024-05-11&rft.pages=1-7&rft.spage=1&rft.epage=7&rft.isbn=979-8-4007-0331-7&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Park, M., Park, K., Cho, H., Choi, H., & Lim, H. (2024). Exploring Design Approaches for Reducing Viewers’ Discomfort with Distressing Short-form Videos. Extended Abstracts of the CHI Conference on Human Factors in Computing Systems, 1–8.",
+      "url": "https://doi.org/10.1145/3613905.3650859"
+    },
+    "original": "<div class=\"csl-entry\">Park, M., Park, K., Cho, H., Choi, H., &amp; Lim, H. (2024). Exploring Design Approaches for\n\t\t\t\t\t\t\tReducing Viewers’ Discomfort with Distressing Short-form Videos. <i>Extended Abstracts of the CHI Conference on\n\t\t\t\t\t\t\t\tHuman Factors in Computing Systems</i>, 1–8. <a href=\"https://doi.org/10.1145/3613905.3650859\">https://doi.org/10.1145/3613905.3650859</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3613905.3650859&rft_id=urn%3Aisbn%3A979-8-4007-0331-7&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Exploring%20Design%20Approaches%20for%20Reducing%20Viewers'%20Discomfort%20with%20Distressing%20Short-form%20Videos&rft.btitle=Extended%20Abstracts%20of%20the%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Miran&rft.aulast=Park&rft.au=Miran%20Park&rft.au=Kyuri%20Park&rft.au=Hyewon%20Cho&rft.au=Hwan%20Choi&rft.au=Hajin%20Lim&rft.date=2024-05-11&rft.pages=1-8&rft.spage=1&rft.epage=8&rft.isbn=979-8-4007-0331-7&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2024",
+      "citation": "Kim, H., Oh, S., Lee, G., Jung, S., Jung, K., & Lim, H. (2024). Exploring Multi-faceted Motivations and Strategies Using Mobile Dating Applications: Case Study of Tinder Users in South Korea. Proceedings of the ACM on Human-Computer Interaction, 8(GROUP), 1–14.",
+      "url": "https://doi.org/10.1145/3633073"
+    },
+    "original": "<div class=\"csl-entry\">Kim, H., Oh, S., Lee, G., Jung, S., Jung, K., &amp; Lim, H. (2024). Exploring Multi-faceted\n\t\t\t\t\t\t\tMotivations and Strategies Using Mobile Dating Applications: Case Study of Tinder Users in South Korea.\n\t\t\t\t\t\t\t<i>Proceedings of the ACM on Human-Computer Interaction</i>, <i>8</i>(GROUP), 1–14. <a href=\"https://doi.org/10.1145/3633073\">https://doi.org/10.1145/3633073</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3633073&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Exploring%20Multi-faceted%20Motivations%20and%20Strategies%20Using%20Mobile%20Dating%20Applications%3A%20Case%20Study%20of%20Tinder%20Users%20in%20South%20Korea&rft.jtitle=Proceedings%20of%20the%20ACM%20on%20Human-Computer%20Interaction&rft.stitle=Proc.%20ACM%20Hum.-Comput.%20Interact.&rft.volume=8&rft.issue=GROUP&rft.aufirst=Hyolim&rft.aulast=Kim&rft.au=Hyolim%20Kim&rft.au=Seolim%20Oh&rft.au=Gaeun%20Lee&rft.au=Sumin%20Jung&rft.au=Kyuha%20Jung&rft.au=Hajin%20Lim&rft.date=2024-02-16&rft.pages=1-14&rft.spage=1&rft.epage=14&rft.issn=2573-0142&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Jin, Y., Lee, S., Kim, S., Seo, J., Jung, K., Lim, H., & Lee, J. (2023). DiVRsity: Design and Development of Group Role-Play VR Platform for Disability Awareness Education. Proceedings of the 2023 ACM Designing Interactive Systems Conference, 161–174.",
+      "url": "https://doi.org/10.1145/3563657.3596047"
+    },
+    "original": "<div class=\"csl-entry\">Jin, Y., Lee, S., Kim, S., Seo, J., Jung, K., Lim, H., &amp; Lee, J. (2023). DiVRsity: Design\n\t\t\t\t\t\t\tand Development of Group Role-Play VR Platform for Disability Awareness Education. <i>Proceedings of the 2023\n\t\t\t\t\t\t\t\tACM Designing Interactive Systems Conference</i>, 161–174. <a href=\"https://doi.org/10.1145/3563657.3596047\">https://doi.org/10.1145/3563657.3596047</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3563657.3596047&rft_id=urn%3Aisbn%3A978-1-4503-9893-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=DiVRsity%3A%20Design%20and%20Development%20of%20Group%20Role-Play%20VR%20Platform%20for%20Disability%20Awareness%20Education&rft.btitle=Proceedings%20of%20the%202023%20ACM%20Designing%20Interactive%20Systems%20Conference&rft.place=Pittsburgh%20PA%20USA&rft.publisher=ACM&rft.aufirst=Yewon&rft.aulast=Jin&rft.au=Yewon%20Jin&rft.au=SeonYul%20Lee&rft.au=SeoHyeong%20Kim&rft.au=Jiyeon%20Seo&rft.au=Kyuha%20Jung&rft.au=Hajin%20Lim&rft.au=Joonhwan%20Lee&rft.date=2023-07-10&rft.pages=161-174&rft.spage=161&rft.epage=174&rft.isbn=978-1-4503-9893-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Park, H., Ahn, D., & Lee, J. (2023). Towards a Metaverse Workspace: Opportunities, Challenges, and Design Implications. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, 1–20.",
+      "url": "https://doi.org/10.1145/3544548.3581306"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., Ahn, D., &amp; Lee, J. (2023). Towards a Metaverse Workspace: Opportunities,\n\t\t\t\t\t\t\tChallenges, and Design Implications. <i>Proceedings of the 2023 CHI Conference on Human Factors in Computing\n\t\t\t\t\t\t\t\tSystems</i>, 1–20. <a href=\"https://doi.org/10.1145/3544548.3581306\">https://doi.org/10.1145/3544548.3581306</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3544548.3581306&rft_id=urn%3Aisbn%3A978-1-4503-9421-5&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Towards%20a%20Metaverse%20Workspace%3A%20Opportunities%2C%20Challenges%2C%20and%20Design%20Implications&rft.btitle=Proceedings%20of%20the%202023%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Hamburg%20Germany&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Daehwan%20Ahn&rft.au=Joonhwan%20Lee&rft.date=2023-04-19&rft.pages=1-20&rft.spage=1&rft.epage=20&rft.isbn=978-1-4503-9421-5&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Seo, J., Park, Y. E., Kim, E. H., Lim, H., & Lee, J. (2023). The Power of Close Others: How Social Interactions Impact Older Adults’ Mobile Shopping Experience. Proceedings of the 2023 ACM Designing Interactive Systems Conference, 712–724.",
+      "url": "https://doi.org/10.1145/3563657.3595993"
+    },
+    "original": "<div class=\"csl-entry\">Seo, J., Park, Y. E., Kim, E. H., Lim, H., &amp; Lee, J. (2023). The Power of Close Others:\n\t\t\t\t\t\t\tHow Social Interactions Impact Older Adults’ Mobile Shopping Experience. <i>Proceedings of the 2023 ACM\n\t\t\t\t\t\t\t\tDesigning Interactive Systems Conference</i>, 712–724. <a href=\"https://doi.org/10.1145/3563657.3595993\">https://doi.org/10.1145/3563657.3595993</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3563657.3595993&rft_id=urn%3Aisbn%3A978-1-4503-9893-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=The%20Power%20of%20Close%20Others%3A%20How%20Social%20Interactions%20Impact%20Older%20Adults%E2%80%99%20Mobile%20Shopping%20Experience&rft.btitle=Proceedings%20of%20the%202023%20ACM%20Designing%20Interactive%20Systems%20Conference&rft.place=Pittsburgh%20PA%20USA&rft.publisher=ACM&rft.aufirst=Jiyeon&rft.aulast=Seo&rft.au=Jiyeon%20Seo&rft.au=Yoobin%20Elyson%20Park&rft.au=Esther%20Hehsun%20Kim&rft.au=Hajin%20Lim&rft.au=Joonhwan%20Lee&rft.date=2023-07-10&rft.pages=712-724&rft.spage=712&rft.epage=724&rft.isbn=978-1-4503-9893-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Shin, D., Kim, S., Shang, R., Lee, J., & Hsieh, G. (2023). IntroBot: Exploring the Use of Chatbot-assisted Familiarization in Online Collaborative Groups. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, 1–13.",
+      "url": "https://doi.org/10.1145/3544548.3580930"
+    },
+    "original": "<div class=\"csl-entry\">Shin, D., Kim, S., Shang, R., Lee, J., &amp; Hsieh, G. (2023). IntroBot: Exploring the Use of\n\t\t\t\t\t\t\tChatbot-assisted Familiarization in Online Collaborative Groups. <i>Proceedings of the 2023 CHI Conference on\n\t\t\t\t\t\t\t\tHuman Factors in Computing Systems</i>, 1–13. <a href=\"https://doi.org/10.1145/3544548.3580930\">https://doi.org/10.1145/3544548.3580930</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3544548.3580930&rft_id=urn%3Aisbn%3A978-1-4503-9421-5&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=IntroBot%3A%20Exploring%20the%20Use%20of%20Chatbot-assisted%20Familiarization%20in%20Online%20Collaborative%20Groups&rft.btitle=Proceedings%20of%20the%202023%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Hamburg%20Germany&rft.publisher=ACM&rft.aufirst=Donghoon&rft.aulast=Shin&rft.au=Donghoon%20Shin&rft.au=Soomin%20Kim&rft.au=Ruoxi%20Shang&rft.au=Joonhwan%20Lee&rft.au=Gary%20Hsieh&rft.date=2023-04-19&rft.pages=1-13&rft.spage=1&rft.epage=13&rft.isbn=978-1-4503-9421-5&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Hu, Y., Lim, H., Johnson, H. L., O’Shaughnessy, J. M., Kakonge, L., Turkstra, L., Duff, M., Toma, C., & Mutlu, B. (2023). Investigating Day-to-day Experiences with Conversational Agents by Users with Traumatic Brain Injury. The 25th International ACM SIGACCESS Conference on Computers and Accessibility, 1–15.",
+      "url": "https://doi.org/10.1145/3597638.3608385"
+    },
+    "original": "<div class=\"csl-entry\">Hu, Y., Lim, H., Johnson, H. L., O’Shaughnessy, J. M., Kakonge, L., Turkstra, L., Duff, M., Toma,\n\t\t\t\t\t\t\tC., &amp; Mutlu, B. (2023). Investigating Day-to-day Experiences with Conversational Agents by Users with Traumatic\n\t\t\t\t\t\t\tBrain Injury. <i>The 25th International ACM SIGACCESS Conference on Computers and Accessibility</i>, 1–15. <a href=\"https://doi.org/10.1145/3597638.3608385\">https://doi.org/10.1145/3597638.3608385</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3597638.3608385&rft_id=urn%3Aisbn%3A979-8-4007-0220-4&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Investigating%20Day-to-day%20Experiences%20with%20Conversational%20Agents%20by%20Users%20with%20Traumatic%20Brain%20Injury&rft.btitle=The%2025th%20International%20ACM%20SIGACCESS%20Conference%20on%20Computers%20and%20Accessibility&rft.place=New%20York%20NY%20USA&rft.publisher=ACM&rft.aufirst=Yaxin&rft.aulast=Hu&rft.au=Yaxin%20Hu&rft.au=Hajin%20Lim&rft.au=Hailey%20L%20Johnson&rft.au=Josephine%20M.%20O'Shaughnessy&rft.au=Lisa%20Kakonge&rft.au=Lyn%20Turkstra&rft.au=Melissa%20Duff&rft.au=Catalina%20Toma&rft.au=Bilge%20Mutlu&rft.date=2023-10-22&rft.pages=1-15&rft.spage=1&rft.epage=15&rft.isbn=979-8-4007-0220-4&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Lim, H., Kakonge, L., Hu, Y., Turkstra, L., Duff, M., Toma, C., & Mutlu, B. (2023). So, I Can Feel Normal: Participatory Design for Accessible Social Media Sites for Individuals with Traumatic Brain Injury. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, 1–19.",
+      "url": "https://doi.org/10.1145/3544548.3581222"
+    },
+    "original": "<div class=\"csl-entry\">Lim, H., Kakonge, L., Hu, Y., Turkstra, L., Duff, M., Toma, C., &amp; Mutlu, B. (2023). So, I Can\n\t\t\t\t\t\t\tFeel Normal: Participatory Design for Accessible Social Media Sites for Individuals with Traumatic Brain Injury.\n\t\t\t\t\t\t\t<i>Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems</i>, 1–19. <a href=\"https://doi.org/10.1145/3544548.3581222\">https://doi.org/10.1145/3544548.3581222</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3544548.3581222&rft_id=urn%3Aisbn%3A978-1-4503-9421-5&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=So%2C%20I%20Can%20Feel%20Normal%3A%20Participatory%20Design%20for%20Accessible%20Social%20Media%20Sites%20for%20Individuals%20with%20Traumatic%20Brain%20Injury&rft.btitle=Proceedings%20of%20the%202023%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Hamburg%20Germany&rft.publisher=ACM&rft.aufirst=Hajin&rft.aulast=Lim&rft.au=Hajin%20Lim&rft.au=Lisa%20Kakonge&rft.au=Yaxin%20Hu&rft.au=Lyn%20Turkstra&rft.au=Melissa%20Duff&rft.au=Catalina%20Toma&rft.au=Bilge%20Mutlu&rft.date=2023-04-19&rft.pages=1-19&rft.spage=1&rft.epage=19&rft.isbn=978-1-4503-9421-5&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Kim, K., Hong, N., Park, J., & Lim, H. (2023). Design to Increase Social Interaction between Viewers of Dramas on OTT Platforms. Computer Supported Cooperative Work and Social Computing, 229–234.",
+      "url": "https://doi.org/10.1145/3584931.3606975"
+    },
+    "original": "<div class=\"csl-entry\">Kim, K., Hong, N., Park, J., &amp; Lim, H. (2023). Design to Increase Social Interaction between\n\t\t\t\t\t\t\tViewers of Dramas on OTT Platforms. <i>Computer Supported Cooperative Work and Social Computing</i>, 229–234. <a href=\"https://doi.org/10.1145/3584931.3606975\">https://doi.org/10.1145/3584931.3606975</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3584931.3606975&rft_id=urn%3Aisbn%3A979-8-4007-0129-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Design%20to%20Increase%20Social%20Interaction%20between%20Viewers%20of%20Dramas%20on%20OTT%20Platforms&rft.btitle=Computer%20Supported%20Cooperative%20Work%20and%20Social%20Computing&rft.place=Minneapolis%20MN%20USA&rft.publisher=ACM&rft.aufirst=Kitae&rft.aulast=Kim&rft.au=Kitae%20Kim&rft.au=Nayoung%20Hong&rft.au=Jiwon%20Park&rft.au=Hajin%20Lim&rft.date=2023-10-14&rft.pages=229-234&rft.spage=229&rft.epage=234&rft.isbn=979-8-4007-0129-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2023",
+      "citation": "Lee, W., Park, K., Yoo, J., & Lim, H. (2023). Design to Improve Social Presence among University Students in Asynchronous Online Learning Environment. Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems, 1–7.",
+      "url": "https://doi.org/10.1145/3544549.3585593"
+    },
+    "original": "<div class=\"csl-entry\">Lee, W., Park, K., Yoo, J., &amp; Lim, H. (2023). Design to Improve Social Presence among\n\t\t\t\t\t\t\tUniversity Students in Asynchronous Online Learning Environment. <i>Extended Abstracts of the 2023 CHI Conference on\n\t\t\t\t\t\t\t\tHuman Factors in Computing Systems</i>, 1–7. <a href=\"https://doi.org/10.1145/3544549.3585593\">https://doi.org/10.1145/3544549.3585593</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3544549.3585593&rft_id=urn%3Aisbn%3A978-1-4503-9422-2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Design%20to%20Improve%20Social%20Presence%20among%20University%20Students%20in%20Asynchronous%20Online%20Learning%20Environment&rft.btitle=Extended%20Abstracts%20of%20the%202023%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Hamburg%20Germany&rft.publisher=ACM&rft.aufirst=Wonjin&rft.aulast=Lee&rft.au=Wonjin%20Lee&rft.au=Kayoung%20Park&rft.au=Jiyoung%20Yoo&rft.au=Hajin%20Lim&rft.date=2023-04-19&rft.pages=1-7&rft.spage=1&rft.epage=7&rft.isbn=978-1-4503-9422-2&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "Jung, J., Ha, S., Son, W., Lee, J., & Won, J.-H. (2022). SportLight: Statistically principled crowdsourcing method for sports highlight selection. Journal of the Korean Statistical Society, 51(1), 127–148.",
+      "url": "https://doi.org/10.1007/s42952-021-00128-2"
+    },
+    "original": "<div class=\"csl-entry\">Jung, J., Ha, S., Son, W., Lee, J., &amp; Won, J.-H. (2022). SportLight: Statistically\n\t\t\t\t\t\t\tprincipled crowdsourcing method for sports highlight selection. <i>Journal of the Korean Statistical\n\t\t\t\t\t\t\t\tSociety</i>, <i>51</i>(1), 127–148. <a href=\"https://doi.org/10.1007/s42952-021-00128-2\">https://doi.org/10.1007/s42952-021-00128-2</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1007%2Fs42952-021-00128-2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=SportLight%3A%20statistically%20principled%20crowdsourcing%20method%20for%20sports%20highlight%20selection&rft.jtitle=Journal%20of%20the%20Korean%20Statistical%20Society&rft.stitle=J.%20Korean%20Stat.%20Soc.&rft.volume=51&rft.issue=1&rft.aufirst=Jiwon&rft.aulast=Jung&rft.au=Jiwon%20Jung&rft.au=Seyong%20Ha&rft.au=Won%20Son&rft.au=Joonhwan%20Lee&rft.au=Joong-Ho%20Won&rft.date=2022-03&rft.pages=127-148&rft.spage=127&rft.epage=148&rft.issn=1226-3192%2C%202005-2863&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "Jung, K., Park, Y., Kim, H., & Lee, J. (2022). Let’s Talk @Clubhouse: Exploring Voice-Centered Social Media Platform and its Opportunities, Challenges, and Design Guidelines. CHI Conference on Human Factors in Computing Systems Extended Abstracts, 1–6.",
+      "url": "https://doi.org/10.1145/3491101.3519774"
+    },
+    "original": "<div class=\"csl-entry\">Jung, K., Park, Y., Kim, H., &amp; Lee, J. (2022). Let’s Talk @Clubhouse: Exploring\n\t\t\t\t\t\t\tVoice-Centered Social Media Platform and its Opportunities, Challenges, and Design Guidelines. <i>CHI Conference\n\t\t\t\t\t\t\t\ton Human Factors in Computing Systems Extended Abstracts</i>, 1–6. <a href=\"https://doi.org/10.1145/3491101.3519774\">https://doi.org/10.1145/3491101.3519774</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3491101.3519774&rft_id=urn%3Aisbn%3A978-1-4503-9156-6&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Let's%20Talk%20%40Clubhouse%3A%20Exploring%20Voice-Centered%20Social%20Media%20Platform%20and%20its%20Opportunities%2C%20Challenges%2C%20and%20Design%20Guidelines&rft.btitle=CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems%20Extended%20Abstracts&rft.place=New%20Orleans%20LA%20USA&rft.publisher=ACM&rft.aufirst=Kyuha&rft.aulast=Jung&rft.au=Kyuha%20Jung&rft.au=Yoobin%20Park&rft.au=Hanwool%20Kim&rft.au=Joonhwan%20Lee&rft.date=2022-04-27&rft.pages=1-6&rft.spage=1&rft.epage=6&rft.isbn=978-1-4503-9156-6&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "Kim, H., Hwang, Y., Lee, J., Kwon, Y., Park, Y., & Lee, J. (2022). Personalization Trade-offs in Designing a Dialogue-based Information System for Support-Seeking of Sexual Violence Survivors. CHI Conference on Human Factors in Computing Systems, 1–15.",
+      "url": "https://doi.org/10.1145/3491102.3517484"
+    },
+    "original": "<div class=\"csl-entry\">Kim, H., Hwang, Y., Lee, J., Kwon, Y., Park, Y., &amp; Lee, J. (2022). Personalization\n\t\t\t\t\t\t\tTrade-offs in Designing a Dialogue-based Information System for Support-Seeking of Sexual Violence Survivors.\n\t\t\t\t\t\t\t<i>CHI Conference on Human Factors in Computing Systems</i>, 1–15. <a href=\"https://doi.org/10.1145/3491102.3517484\">https://doi.org/10.1145/3491102.3517484</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3491102.3517484&rft_id=urn%3Aisbn%3A978-1-4503-9157-3&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Personalization%20Trade-offs%20in%20Designing%20a%20Dialogue-based%20Information%20System%20for%20Support-Seeking%20of%20Sexual%20Violence%20Survivors&rft.btitle=CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=New%20Orleans%20LA%20USA&rft.publisher=ACM&rft.aufirst=Hyeok&rft.aulast=Kim&rft.au=Hyeok%20Kim&rft.au=Youjin%20Hwang&rft.au=Jieun%20Lee&rft.au=Youngjin%20Kwon&rft.au=Yujin%20Park&rft.au=Joonhwan%20Lee&rft.date=2022-04-29&rft.pages=1-15&rft.spage=1&rft.epage=15&rft.isbn=978-1-4503-9157-3&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "Maeng, W., & Lee, J. (2022). Designing and Evaluating a Chatbot for Survivors of Image-Based Sexual Abuse. CHI Conference on Human Factors in Computing Systems, 1–21.",
+      "url": "https://doi.org/10.1145/3491102.3517629"
+    },
+    "original": "<div class=\"csl-entry\">Maeng, W., &amp; Lee, J. (2022). Designing and Evaluating a Chatbot for Survivors of\n\t\t\t\t\t\t\tImage-Based Sexual Abuse. <i>CHI Conference on Human Factors in Computing Systems</i>, 1–21. <a href=\"https://doi.org/10.1145/3491102.3517629\">https://doi.org/10.1145/3491102.3517629</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3491102.3517629&rft_id=urn%3Aisbn%3A978-1-4503-9157-3&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Designing%20and%20Evaluating%20a%20Chatbot%20for%20Survivors%20of%20Image-Based%20Sexual%20Abuse&rft.btitle=CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=New%20Orleans%20LA%20USA&rft.publisher=ACM&rft.aufirst=Wookjae&rft.aulast=Maeng&rft.au=Wookjae%20Maeng&rft.au=Joonhwan%20Lee&rft.date=2022-04-29&rft.pages=1-21&rft.spage=1&rft.epage=21&rft.isbn=978-1-4503-9157-3&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "Park, H., Ahn, D., Hosanagar, K., & Lee, J. (2022). Designing Fair AI in Human Resource Management: Understanding Tensions Surrounding Algorithmic Evaluation and Envisioning Stakeholder-Centered Solutions. CHI Conference on Human Factors in Computing Systems, 1–22.",
+      "url": "https://doi.org/10.1145/3491102.3517672"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., Ahn, D., Hosanagar, K., &amp; Lee, J. (2022). Designing Fair AI in Human Resource\n\t\t\t\t\t\t\tManagement: Understanding Tensions Surrounding Algorithmic Evaluation and Envisioning Stakeholder-Centered\n\t\t\t\t\t\t\tSolutions. <i>CHI Conference on Human Factors in Computing Systems</i>, 1–22. <a href=\"https://doi.org/10.1145/3491102.3517672\">https://doi.org/10.1145/3491102.3517672</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3491102.3517672&rft_id=urn%3Aisbn%3A978-1-4503-9157-3&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Designing%20Fair%20AI%20in%20Human%20Resource%20Management%3A%20Understanding%20Tensions%20Surrounding%20Algorithmic%20Evaluation%20and%20Envisioning%20Stakeholder-Centered%20Solutions&rft.btitle=CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=New%20Orleans%20LA%20USA&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Daehwan%20Ahn&rft.au=Kartik%20Hosanagar&rft.au=Joonhwan%20Lee&rft.date=2022-04-27&rft.pages=1-22&rft.spage=1&rft.epage=22&rft.isbn=978-1-4503-9157-3&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "Park, H., Forlizzi, J., & Lee, J. (2022). Voices of Sexual Assault Survivors: Understanding Survivors’ Experiences of Interactional Breakdowns and Design Ideas for Solutions. Designing Interactive Systems Conference, 485–503.",
+      "url": "https://doi.org/10.1145/3532106.3533509"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., Forlizzi, J., &amp; Lee, J. (2022). Voices of Sexual Assault Survivors:\n\t\t\t\t\t\t\tUnderstanding Survivors’ Experiences of Interactional Breakdowns and Design Ideas for Solutions. <i>Designing\n\t\t\t\t\t\t\t\tInteractive Systems Conference</i>, 485–503. <a href=\"https://doi.org/10.1145/3532106.3533509\">https://doi.org/10.1145/3532106.3533509</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3532106.3533509&rft_id=urn%3Aisbn%3A978-1-4503-9358-4&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Voices%20of%20Sexual%20Assault%20Survivors%3A%20Understanding%20Survivors%E2%80%99%20Experiences%20of%20Interactional%20Breakdowns%20and%20Design%20Ideas%20for%20Solutions&rft.btitle=Designing%20Interactive%20Systems%20Conference&rft.place=Virtual%20Event%20Australia&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Jodi%20Forlizzi&rft.au=Joonhwan%20Lee&rft.date=2022-06-13&rft.pages=485-503&rft.spage=485&rft.epage=503&rft.isbn=978-1-4503-9358-4&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "맹욱재 & 이준환. (2022). 촬영물 이용 성폭력 피해자를 위한 챗봇 설계 및 평가. 한국HCI학회 논문지, 17(1), 37–46.",
+      "url": "https://doi.org/10.17210/jhsk.2022.03.17.1.37"
+    },
+    "original": "<div class=\"csl-entry\">맹욱재 &amp; 이준환. (2022). 촬영물 이용 성폭력 피해자를 위한 챗봇 설계 및 평가. <i>한국HCI학회 논문지</i>, <i>17</i>(1),\n\t\t\t\t\t\t\t37–46. <a href=\"https://doi.org/10.17210/jhsk.2022.03.17.1.37\">https://doi.org/10.17210/jhsk.2022.03.17.1.37</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.17210%2Fjhsk.2022.03.17.1.37&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%EC%B4%AC%EC%98%81%EB%AC%BC%20%EC%9D%B4%EC%9A%A9%20%EC%84%B1%ED%8F%AD%EB%A0%A5%20%ED%94%BC%ED%95%B4%EC%9E%90%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%B1%97%EB%B4%87%20%EC%84%A4%EA%B3%84%20%EB%B0%8F%20%ED%8F%89%EA%B0%80&rft.jtitle=%ED%95%9C%EA%B5%ADHCI%ED%95%99%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%A7%80&rft.stitle=%ED%95%9C%EA%B5%ADHCI%ED%95%99%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%A7%80&rft.volume=17&rft.issue=1&rft.au=undefined&rft.au=undefined&rft.date=2022&rft.pages=37-46&rft.spage=37&rft.epage=46&rft.issn=1976-0671&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "이규호 & 이준환. (2022). 자연어 처리를 활용한 메타버스 보도, 연구 간 인식 차이 비교. 멀티미디어학회논문지, 25(10), 1483–1498.",
+      "url": ""
+    },
+    "original": "<div class=\"csl-entry\">이규호 &amp; 이준환. (2022). 자연어 처리를 활용한 메타버스 보도, 연구 간 인식 차이 비교. 멀티미디어학회논문지, <i>25</i>(10),\n\t\t\t\t\t\t\t1483–1498. </div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%EC%9E%90%EC%97%B0%EC%96%B4%20%EC%B2%98%EB%A6%AC%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4%20%EB%B3%B4%EB%8F%84%2C%20%EC%97%B0%EA%B5%AC%20%EA%B0%84%20%EC%9D%B8%EC%8B%9D%20%EC%B0%A8%EC%9D%B4%20%EB%B9%84%EA%B5%90&rft.jtitle=%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%80&rft.stitle=%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%80&rft.volume=25&rft.issue=10&rft.au=undefined&rft.au=undefined&rft.date=2022&rft.pages=1483-1498&rft.spage=1483&rft.epage=1498&rft.issn=1229-7771&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2022",
+      "citation": "정성욱 & 이준환. (2022). VR 뉴스는 메타버스(metaverse) 시대의 새로운 저널리즘이 될 수 있을까? : 저널리즘의 원칙과 가치 구현을 중심으로. 방송통신연구, 164–199.",
+      "url": ""
+    },
+    "original": "<div class=\"csl-entry\">정성욱 &amp; 이준환. (2022). VR 뉴스는 메타버스(metaverse) 시대의 새로운 저널리즘이 될 수 있을까? : 저널리즘의 원칙과 가치 구현을 중심으로.\n\t\t\t\t\t\t\t방송통신연구, 164–199. </div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=VR%20%EB%89%B4%EC%8A%A4%EB%8A%94%20%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4(metaverse)%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EC%83%88%EB%A1%9C%EC%9A%B4%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98%EC%9D%B4%20%EB%90%A0%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%3F%20%3A%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98%EC%9D%98%20%EC%9B%90%EC%B9%99%EA%B3%BC%20%EA%B0%80%EC%B9%98%20%EA%B5%AC%ED%98%84%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C&rft.jtitle=%EB%B0%A9%EC%86%A1%ED%86%B5%EC%8B%A0%EC%97%B0%EA%B5%AC&rft.stitle=%EB%B0%A9%EC%86%A1%ED%86%B5%EC%8B%A0%EC%97%B0%EA%B5%AC&rft.au=undefined&rft.au=undefined&rft.date=2022&rft.pages=164-199&rft.spage=164&rft.epage=199&rft.issn=2288-3134&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Hwang, Y., Shin, D., Baek, S., Suh, B., & Lee, J. (2021). Applying the Persona of User’s Family Member and the Doctor to the Conversational Agents for Healthcare (Version 1). arXiv.",
+      "url": "https://doi.org/10.48550/ARXIV.2109.01729"
+    },
+    "original": "<div class=\"csl-entry\">Hwang, Y., Shin, D., Baek, S., Suh, B., &amp; Lee, J. (2021). <i>Applying the Persona of\n\t\t\t\t\t\t\t\tUser’s Family Member and the Doctor to the Conversational Agents for Healthcare</i> (Version 1). arXiv. <a href=\"https://doi.org/10.48550/ARXIV.2109.01729\">https://doi.org/10.48550/ARXIV.2109.01729</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.48550%2FARXIV.2109.01729&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&rft.type=preprint&rft.title=Applying%20the%20Persona%20of%20User's%20Family%20Member%20and%20the%20Doctor%20to%20the%20Conversational%20Agents%20for%20Healthcare&rft.rights=Creative%20Commons%20Attribution%204.0%20International&rft.description=Conversational%20agents%20have%20been%20showing%20lots%20of%20opportunities%20in%20healthcare%20by%20taking%20over%20a%20lot%20of%20tasks%20that%20used%20to%20be%20done%20by%20a%20human.%20One%20of%20the%20major%20functions%20of%20conversational%20healthcare%20agent%20is%20intervening%20users'%20daily%20behaviors.%20In%20this%20case%2C%20forming%20an%20intimate%20and%20trustful%20relationship%20with%20users%20is%20one%20of%20the%20major%20issues.%20Factors%20affecting%20human-agent%20relationship%20should%20be%20deeply%20explored%20to%20improve%20long-term%20acceptance%20of%20healthcare%20agent.%20Even%20though%20a%20bunch%20of%20ideas%20and%20researches%20have%20been%20suggested%20to%20increase%20the%20acceptance%20of%20conversational%20agents%20in%20healthcare%2C%20challenges%20still%20remain.%20From%20the%20preliminary%20work%20we%20conducted%2C%20we%20suggest%20an%20idea%20of%20applying%20the%20personas%20of%20users'%20family%20members%20and%20the%20doctor%20who%20are%20in%20the%20relationship%20with%20users%20in%20the%20real%20world%20as%20a%20solution%20for%20forming%20the%20rigid%20relationship%20between%20humans%20and%20the%20chatbot.&rft.identifier=urn%3Adoi%3A10.48550%2FARXIV.2109.01729&rft.aufirst=Youjin&rft.aulast=Hwang&rft.au=Youjin%20Hwang&rft.au=Donghoon%20Shin&rft.au=Sion%20Baek&rft.au=Bongwon%20Suh&rft.au=Joonhwan%20Lee&rft.date=2021\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Hwang, Y., Shin, D., Eun, J., Suh, B., & Lee, J. (2021). Design Guidelines of a Computer-Based Intervention for Computer Vision Syndrome: Focus Group Study and Real-World Deployment. Journal of Medical Internet Research, 23(3), e22099.",
+      "url": "https://doi.org/10.2196/22099"
+    },
+    "original": "<div class=\"csl-entry\">Hwang, Y., Shin, D., Eun, J., Suh, B., &amp; Lee, J. (2021). Design Guidelines of a\n\t\t\t\t\t\t\tComputer-Based Intervention for Computer Vision Syndrome: Focus Group Study and Real-World Deployment.\n\t\t\t\t\t\t\t<i>Journal of Medical Internet Research</i>, <i>23</i>(3), e22099. <a href=\"https://doi.org/10.2196/22099\">https://doi.org/10.2196/22099</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.2196%2F22099&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Design%20Guidelines%20of%20a%20Computer-Based%20Intervention%20for%20Computer%20Vision%20Syndrome%3A%20Focus%20Group%20Study%20and%20Real-World%20Deployment&rft.jtitle=Journal%20of%20Medical%20Internet%20Research&rft.stitle=J%20Med%20Internet%20Res&rft.volume=23&rft.issue=3&rft.aufirst=Youjin&rft.aulast=Hwang&rft.au=Youjin%20Hwang&rft.au=Donghoon%20Shin&rft.au=Jinsu%20Eun&rft.au=Bongwon%20Suh&rft.au=Joonhwan%20Lee&rft.date=2021-03-29&rft.pages=e22099&rft.issn=1438-8871&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Kim, S., Eun, J., Seering, J., & Lee, J. (2021). Moderator Chatbot for Deliberative Discussion: Effects of Discussion Structure and Discussant Facilitation. Proceedings of the ACM on Human-Computer Interaction, 5(CSCW1), 1–26.",
+      "url": "https://doi.org/10.1145/3449161"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Eun, J., Seering, J., &amp; Lee, J. (2021). Moderator Chatbot for Deliberative\n\t\t\t\t\t\t\tDiscussion: Effects of Discussion Structure and Discussant Facilitation. <i>Proceedings of the ACM on\n\t\t\t\t\t\t\t\tHuman-Computer Interaction</i>, <i>5</i>(CSCW1), 1–26. <a href=\"https://doi.org/10.1145/3449161\">https://doi.org/10.1145/3449161</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3449161&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Moderator%20Chatbot%20for%20Deliberative%20Discussion%3A%20Effects%20of%20Discussion%20Structure%20and%20Discussant%20Facilitation&rft.jtitle=Proceedings%20of%20the%20ACM%20on%20Human-Computer%20Interaction&rft.stitle=Proc.%20ACM%20Hum.-Comput.%20Interact.&rft.volume=5&rft.issue=CSCW1&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Jinsu%20Eun&rft.au=Joseph%20Seering&rft.au=Joonhwan%20Lee&rft.date=2021-04-13&rft.pages=1-26&rft.spage=1&rft.epage=26&rft.issn=2573-0142&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Kim, S., Oh, C., Cho, W. I., Shin, D., Suh, B., & Lee, J. (2021). Trkic G00gle: Why and How Users Game Translation Algorithms. Proceedings of the ACM on Human-Computer Interaction, 5(CSCW2), 1–24.",
+      "url": "https://doi.org/10.1145/3476085"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Oh, C., Cho, W. I., Shin, D., Suh, B., &amp; Lee, J. (2021). Trkic G00gle: Why and\n\t\t\t\t\t\t\tHow Users Game Translation Algorithms. <i>Proceedings of the ACM on Human-Computer Interaction</i>,\n\t\t\t\t\t\t\t<i>5</i>(CSCW2), 1–24. <a href=\"https://doi.org/10.1145/3476085\">https://doi.org/10.1145/3476085</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3476085&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Trkic%20G00gle%3A%20Why%20and%20How%20Users%20Game%20Translation%20Algorithms&rft.jtitle=Proceedings%20of%20the%20ACM%20on%20Human-Computer%20Interaction&rft.stitle=Proc.%20ACM%20Hum.-Comput.%20Interact.&rft.volume=5&rft.issue=CSCW2&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Changhoon%20Oh&rft.au=Won%20Ik%20Cho&rft.au=Donghoon%20Shin&rft.au=Bongwon%20Suh&rft.au=Joonhwan%20Lee&rft.date=2021-10-13&rft.pages=1-24&rft.spage=1&rft.epage=24&rft.issn=2573-0142&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Lim, J.-E., Lee, J., & Kim, D. (2021). The Effects of Feedback and Goal on the Quality of Crowdsourcing Tasks. International Journal of Human–Computer Interaction, 37(13), 1207–1219.",
+      "url": "https://doi.org/10.1080/10447318.2021.1876355"
+    },
+    "original": "<div class=\"csl-entry\">Lim, J.-E., Lee, J., &amp; Kim, D. (2021). The Effects of Feedback and Goal on the Quality of\n\t\t\t\t\t\t\tCrowdsourcing Tasks. <i>International Journal of Human–Computer Interaction</i>, <i>37</i>(13), 1207–1219. <a href=\"https://doi.org/10.1080/10447318.2021.1876355\">https://doi.org/10.1080/10447318.2021.1876355</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1080%2F10447318.2021.1876355&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=The%20Effects%20of%20Feedback%20and%20Goal%20on%20the%20Quality%20of%20Crowdsourcing%20Tasks&rft.jtitle=International%20Journal%20of%20Human%E2%80%93Computer%20Interaction&rft.stitle=International%20Journal%20of%20Human%E2%80%93Computer%20Interaction&rft.volume=37&rft.issue=13&rft.aufirst=Jae-Eun&rft.aulast=Lim&rft.au=Jae-Eun%20Lim&rft.au=Joonhwan%20Lee&rft.au=Dongwhan%20Kim&rft.date=2021-08-09&rft.pages=1207-1219&rft.spage=1207&rft.epage=1219&rft.issn=1044-7318%2C%201532-7590&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Maeng, W., & Lee, J. (2021). Designing a Chatbot for Survivors of Sexual Violence: Exploratory Study for Hybrid Approach Combining Rule-based Chatbot and ML-based Chatbot. Asian CHI Symposium 2021, 160–166.",
+      "url": "https://doi.org/10.1145/3429360.3468203"
+    },
+    "original": "<div class=\"csl-entry\">Maeng, W., &amp; Lee, J. (2021). Designing a Chatbot for Survivors of Sexual Violence:\n\t\t\t\t\t\t\tExploratory Study for Hybrid Approach Combining Rule-based Chatbot and ML-based Chatbot. <i>Asian CHI Symposium\n\t\t\t\t\t\t\t\t2021</i>, 160–166. <a href=\"https://doi.org/10.1145/3429360.3468203\">https://doi.org/10.1145/3429360.3468203</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3429360.3468203&rft_id=urn%3Aisbn%3A978-1-4503-8203-8&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Designing%20a%20Chatbot%20for%20Survivors%20of%20Sexual%20Violence%3A%20Exploratory%20Study%20for%20Hybrid%20Approach%20Combining%20Rule-based%20Chatbot%20and%20ML-based%20Chatbot&rft.btitle=Asian%20CHI%20Symposium%202021&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Wookjae&rft.aulast=Maeng&rft.au=Wookjae%20Maeng&rft.au=Joonhwan%20Lee&rft.date=2021-05-08&rft.pages=160-166&rft.spage=160&rft.epage=166&rft.isbn=978-1-4503-8203-8&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Park, H., Ahn, D., Hosanagar, K., & Lee, J. (2021). Human-AI Interaction in Human Resource Management: Understanding Why Employees Resist Algorithmic Evaluation at Workplaces and How to Mitigate Burdens. Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems, 1–15.",
+      "url": "https://doi.org/10.1145/3411764.3445304"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., Ahn, D., Hosanagar, K., &amp; Lee, J. (2021). Human-AI Interaction in Human\n\t\t\t\t\t\t\tResource Management: Understanding Why Employees Resist Algorithmic Evaluation at Workplaces and How to Mitigate\n\t\t\t\t\t\t\tBurdens. <i>Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems</i>, 1–15. <a href=\"https://doi.org/10.1145/3411764.3445304\">https://doi.org/10.1145/3411764.3445304</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3411764.3445304&rft_id=urn%3Aisbn%3A978-1-4503-8096-6&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Human-AI%20Interaction%20in%20Human%20Resource%20Management%3A%20Understanding%20Why%20Employees%20Resist%20Algorithmic%20Evaluation%20at%20Workplaces%20and%20How%20to%20Mitigate%20Burdens&rft.btitle=Proceedings%20of%20the%202021%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Daehwan%20Ahn&rft.au=Kartik%20Hosanagar&rft.au=Joonhwan%20Lee&rft.date=2021-05-06&rft.pages=1-15&rft.spage=1&rft.epage=15&rft.isbn=978-1-4503-8096-6&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Park, H., & Lee, J. (2021). Designing a Conversational Agent for Sexual Assault Survivors: Defining Burden of Self-Disclosure and Envisioning Survivor-Centered Solutions. Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems, 1–17.",
+      "url": "https://doi.org/10.1145/3411764.3445133"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., &amp; Lee, J. (2021). Designing a Conversational Agent for Sexual Assault\n\t\t\t\t\t\t\tSurvivors: Defining Burden of Self-Disclosure and Envisioning Survivor-Centered Solutions. <i>Proceedings of the\n\t\t\t\t\t\t\t\t2021 CHI Conference on Human Factors in Computing Systems</i>, 1–17. <a href=\"https://doi.org/10.1145/3411764.3445133\">https://doi.org/10.1145/3411764.3445133</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3411764.3445133&rft_id=urn%3Aisbn%3A978-1-4503-8096-6&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Designing%20a%20Conversational%20Agent%20for%20Sexual%20Assault%20Survivors%3A%20Defining%20Burden%20of%20Self-Disclosure%20and%20Envisioning%20Survivor-Centered%20Solutions&rft.btitle=Proceedings%20of%20the%202021%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Joonhwan%20Lee&rft.date=2021-05-06&rft.pages=1-17&rft.spage=1&rft.epage=17&rft.isbn=978-1-4503-8096-6&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "Shin, D., Yoon, S., Kim, S., & Lee, J. (2021). BlahBlahBot: Facilitating Conversation between Strangers using a Chatbot with ML-infused Personalized Topic Suggestion. Extended Abstracts of the 2021 CHI Conference on Human Factors in Computing Systems, 1–6.",
+      "url": "https://doi.org/10.1145/3411763.3451771"
+    },
+    "original": "<div class=\"csl-entry\">Shin, D., Yoon, S., Kim, S., &amp; Lee, J. (2021). BlahBlahBot: Facilitating Conversation\n\t\t\t\t\t\t\tbetween Strangers using a Chatbot with ML-infused Personalized Topic Suggestion. <i>Extended Abstracts of the\n\t\t\t\t\t\t\t\t2021 CHI Conference on Human Factors in Computing Systems</i>, 1–6. <a href=\"https://doi.org/10.1145/3411763.3451771\">https://doi.org/10.1145/3411763.3451771</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3411763.3451771&rft_id=urn%3Aisbn%3A978-1-4503-8095-9&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=BlahBlahBot%3A%20Facilitating%20Conversation%20between%20Strangers%20using%20a%20Chatbot%20with%20ML-infused%20Personalized%20Topic%20Suggestion&rft.btitle=Extended%20Abstracts%20of%20the%202021%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Yokohama%20Japan&rft.publisher=ACM&rft.aufirst=Donghoon&rft.aulast=Shin&rft.au=Donghoon%20Shin&rft.au=Sangwon%20Yoon&rft.au=Soomin%20Kim&rft.au=Joonhwan%20Lee&rft.date=2021-05-08&rft.pages=1-6&rft.spage=1&rft.epage=6&rft.isbn=978-1-4503-8095-9&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "김수민, 이서영, & 이준환. (2021). 태스크 특성 및 사용자 성별이 챗봇의 기대 성별에 미치는 효과에 관한 연구. 멀티미디어학회논문지, 24(2), 320–327.",
+      "url": ""
+    },
+    "original": "<div class=\"csl-entry\">김수민, 이서영, &amp; 이준환. (2021). 태스크 특성 및 사용자 성별이 챗봇의 기대 성별에 미치는 효과에 관한 연구. 멀티미디어학회논문지,\n\t\t\t\t\t\t\t<i>24</i>(2), 320–327.</div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%ED%83%9C%EC%8A%A4%ED%81%AC%20%ED%8A%B9%EC%84%B1%20%EB%B0%8F%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EC%84%B1%EB%B3%84%EC%9D%B4%20%EC%B1%97%EB%B4%87%EC%9D%98%20%EA%B8%B0%EB%8C%80%20%EC%84%B1%EB%B3%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%ED%9A%A8%EA%B3%BC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC&rft.jtitle=%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%80&rft.stitle=%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%80&rft.volume=24&rft.issue=2&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.date=2021&rft.pages=320-327&rft.spage=320&rft.epage=327&rft.issn=1229-7771&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "오종환, 김종석, 권가진, 홍화정, 김건희, & 이준환. (2021). 한국어 자동화 팩트체크 기술과 활용: 데이터세트 작성과 기계학습 모델 구축. 팩트체크 동향리포트 “FACT(팩트),” 1, 21–24.",
+      "url": ""
+    },
+    "original": "<div class=\"csl-entry\">오종환, 김종석, 권가진, 홍화정, 김건희, &amp; 이준환. (2021). 한국어 자동화 팩트체크 기술과 활용: 데이터세트 작성과 기계학습 모델 구축.\n\t\t\t\t\t\t\t<i>팩트체크 동향리포트 “FACT(팩트),”</i> <i>1</i>, 21–24.</div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%ED%95%9C%EA%B5%AD%EC%96%B4%20%EC%9E%90%EB%8F%99%ED%99%94%20%ED%8C%A9%ED%8A%B8%EC%B2%B4%ED%81%AC%20%EA%B8%B0%EC%88%A0%EA%B3%BC%20%ED%99%9C%EC%9A%A9%3A%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%B8%ED%8A%B8%20%EC%9E%91%EC%84%B1%EA%B3%BC%20%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5%20%EB%AA%A8%EB%8D%B8%20%EA%B5%AC%EC%B6%95&rft.jtitle=%ED%8C%A9%ED%8A%B8%EC%B2%B4%ED%81%AC%20%EB%8F%99%ED%96%A5%EB%A6%AC%ED%8F%AC%ED%8A%B8%20'FACT(%ED%8C%A9%ED%8A%B8)'&rft.stitle=%ED%8C%A9%ED%8A%B8%EC%B2%B4%ED%81%AC%20%EB%8F%99%ED%96%A5%EB%A6%AC%ED%8F%AC%ED%8A%B8%20'FACT(%ED%8C%A9%ED%8A%B8)'&rft.issue=1&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.date=2021&rft.pages=21-24&rft.spage=21&rft.epage=24&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2021",
+      "citation": "이규호 & 이준환. (2021). 코로나19 2차 유행기 “사회적 거리두기” 보도 분석: 딥러닝을 중심으로 한 언론사 선정 주요 뉴스 분석을 중심으로. 한국언론학보, 65(6), 249–294.",
+      "url": "https://doi.org/10.20879/kjjcs.2021.65.6.006"
+    },
+    "original": "<div class=\"csl-entry\">이규호 &amp; 이준환. (2021). 코로나19 2차 유행기 “사회적 거리두기” 보도 분석: 딥러닝을 중심으로 한 언론사 선정 주요 뉴스 분석을 중심으로.\n\t\t\t\t\t\t\t한국언론학보, <i>65</i>(6), 249–294. <a href=\"https://doi.org/10.20879/kjjcs.2021.65.6.006\">https://doi.org/10.20879/kjjcs.2021.65.6.006</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.20879%2Fkjjcs.2021.65.6.006&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%EC%BD%94%EB%A1%9C%EB%82%9819%202%EC%B0%A8%20%EC%9C%A0%ED%96%89%EA%B8%B0%20%E2%80%9C%EC%82%AC%ED%9A%8C%EC%A0%81%20%EA%B1%B0%EB%A6%AC%EB%91%90%EA%B8%B0%E2%80%9D%20%EB%B3%B4%EB%8F%84%20%EB%B6%84%EC%84%9D%20%3A%20%EB%94%A5%EB%9F%AC%EB%8B%9D%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20%ED%95%9C%20%EC%96%B8%EB%A1%A0%EC%82%AC%20%EC%84%A0%EC%A0%95%20%EC%A3%BC%EC%9A%94%20%EB%89%B4%EC%8A%A4%20%EB%B6%84%EC%84%9D%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C&rft.jtitle=%ED%95%9C%EA%B5%AD%EC%96%B8%EB%A1%A0%ED%95%99%EB%B3%B4&rft.stitle=%ED%95%9C%EA%B5%AD%EC%96%B8%EB%A1%A0%ED%95%99%EB%B3%B4&rft.volume=65&rft.issue=6&rft.au=undefined&rft.au=undefined&rft.date=2021&rft.pages=249-294&rft.spage=249&rft.epage=294&rft.issn=1229-7526&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Ahn, Y., Zhang, Y., Park, Y., & Lee, J. (2020). A Chatbot Solution to Chat App Problems: Envisioning a Chatbot Counseling System for Teenage Victims of Online Sexual Exploitation. Extended Abstracts of the 2020 CHI Conference on Human Factors in Computing Systems, 1–7.",
+      "url": "https://doi.org/10.1145/3334480.3383070"
+    },
+    "original": "<div class=\"csl-entry\">Ahn, Y., Zhang, Y., Park, Y., &amp; Lee, J. (2020). A Chatbot Solution to Chat App Problems:\n\t\t\t\t\t\t\tEnvisioning a Chatbot Counseling System for Teenage Victims of Online Sexual Exploitation. <i>Extended Abstracts\n\t\t\t\t\t\t\t\tof the 2020 CHI Conference on Human Factors in Computing Systems</i>, 1–7. <a href=\"https://doi.org/10.1145/3334480.3383070\">https://doi.org/10.1145/3334480.3383070</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3334480.3383070&rft_id=urn%3Aisbn%3A978-1-4503-6819-3&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=A%20Chatbot%20Solution%20to%20Chat%20App%20Problems%3A%20Envisioning%20a%20Chatbot%20Counseling%20System%20for%20Teenage%20Victims%20of%20Online%20Sexual%20Exploitation&rft.btitle=Extended%20Abstracts%20of%20the%202020%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Yuna&rft.aulast=Ahn&rft.au=Yuna%20Ahn&rft.au=Yilin%20Zhang&rft.au=Yujin%20Park&rft.au=Joonhwan%20Lee&rft.date=2020-04-25&rft.pages=1-7&rft.spage=1&rft.epage=7&rft.isbn=978-1-4503-6819-3&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Hwang, Y., Kim, H. J., Choi, H. J., & Lee, J. (2020). Exploring Abnormal Behavior Patterns of Online Users With Emotional Eating Behavior: Topic Modeling Study. Journal of Medical Internet Research, 22(3), e15700.",
+      "url": "https://doi.org/10.2196/15700"
+    },
+    "original": "<div class=\"csl-entry\">Hwang, Y., Kim, H. J., Choi, H. J., &amp; Lee, J. (2020). Exploring Abnormal Behavior\n\t\t\t\t\t\t\tPatterns of Online Users With Emotional Eating Behavior: Topic Modeling Study. <i>Journal of Medical Internet\n\t\t\t\t\t\t\t\tResearch</i>, <i>22</i>(3), e15700. <a href=\"https://doi.org/10.2196/15700\">https://doi.org/10.2196/15700</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.2196%2F15700&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Exploring%20Abnormal%20Behavior%20Patterns%20of%20Online%20Users%20With%20Emotional%20Eating%20Behavior%3A%20Topic%20Modeling%20Study&rft.jtitle=Journal%20of%20Medical%20Internet%20Research&rft.stitle=J%20Med%20Internet%20Res&rft.volume=22&rft.issue=3&rft.aufirst=Youjin&rft.aulast=Hwang&rft.au=Youjin%20Hwang&rft.au=Hyung%20Jun%20Kim&rft.au=Hyung%20Jin%20Choi&rft.au=Joonhwan%20Lee&rft.date=2020-03-31&rft.pages=e15700&rft.issn=1438-8871&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Hwang, Y., Song, S., & Shin, D. (2020). Linguistic Features to Consider When Applying Persona of the Real Person to the Text-based Agent. 22nd International Conference on Human-Computer Interaction with Mobile Devices and Services, 1–4.",
+      "url": "https://doi.org/10.1145/3406324.3410723"
+    },
+    "original": "<div class=\"csl-entry\">Hwang, Y., Song, S., &amp; Shin, D. (2020). Linguistic Features to Consider When Applying\n\t\t\t\t\t\t\tPersona of the Real Person to the Text-based Agent. <i>22nd International Conference on Human-Computer\n\t\t\t\t\t\t\t\tInteraction with Mobile Devices and Services</i>, 1–4. <a href=\"https://doi.org/10.1145/3406324.3410723\">https://doi.org/10.1145/3406324.3410723</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3406324.3410723&rft_id=urn%3Aisbn%3A978-1-4503-8052-2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Linguistic%20Features%20to%20Consider%20When%20Applying%20Persona%20of%20the%20Real%20Person%20to%20the%20Text-based%20Agent&rft.btitle=22nd%20International%20Conference%20on%20Human-Computer%20Interaction%20with%20Mobile%20Devices%20and%20Services&rft.place=Oldenburg%20Germany&rft.publisher=ACM&rft.aufirst=Youjin&rft.aulast=Hwang&rft.au=Youjin%20Hwang&rft.au=Seokwoo%20Song&rft.au=Donghoon%20Shin&rft.date=2020-10-05&rft.pages=1-4&rft.spage=1&rft.epage=4&rft.isbn=978-1-4503-8052-2&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Kim, S., Eun, J., Oh, C., Suh, B., & Lee, J. (2020). Bot in the Bunch: Facilitating Group Chat Discussion by Improving Efficiency and Participation with a Chatbot. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13.",
+      "url": "https://doi.org/10.1145/3313831.3376785"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Eun, J., Oh, C., Suh, B., &amp; Lee, J. (2020). Bot in the Bunch: Facilitating Group\n\t\t\t\t\t\t\tChat Discussion by Improving Efficiency and Participation with a Chatbot. <i>Proceedings of the 2020 CHI\n\t\t\t\t\t\t\t\tConference on Human Factors in Computing Systems</i>, 1–13. <a href=\"https://doi.org/10.1145/3313831.3376785\">https://doi.org/10.1145/3313831.3376785</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3313831.3376785&rft_id=urn%3Aisbn%3A978-1-4503-6708-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Bot%20in%20the%20Bunch%3A%20Facilitating%20Group%20Chat%20Discussion%20by%20Improving%20Efficiency%20and%20Participation%20with%20a%20Chatbot&rft.btitle=Proceedings%20of%20the%202020%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Jinsu%20Eun&rft.au=Changhoon%20Oh&rft.au=Bongwon%20Suh&rft.au=Joonhwan%20Lee&rft.date=2020-04-21&rft.pages=1-13&rft.spage=1&rft.epage=13&rft.isbn=978-1-4503-6708-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Oh, C., Choi, J., Eun, J., Kim, S., Kim, J., Lee, J., & Suh, B. (2020). Understanding How People Reason about Aesthetic Evaluations of Artificial Intelligence. Proceedings of the 2020 ACM Designing Interactive Systems Conference, 1169–1181.",
+      "url": "https://doi.org/10.1145/3357236.3395430"
+    },
+    "original": "<div class=\"csl-entry\">Oh, C., Choi, J., Eun, J., Kim, S., Kim, J., Lee, J., &amp; Suh, B. (2020). Understanding How\n\t\t\t\t\t\t\tPeople Reason about Aesthetic Evaluations of Artificial Intelligence. <i>Proceedings of the 2020 ACM Designing\n\t\t\t\t\t\t\t\tInteractive Systems Conference</i>, 1169–1181. <a href=\"https://doi.org/10.1145/3357236.3395430\">https://doi.org/10.1145/3357236.3395430</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3357236.3395430&rft_id=urn%3Aisbn%3A978-1-4503-6974-9&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Understanding%20How%20People%20Reason%20about%20Aesthetic%20Evaluations%20of%20Artificial%20Intelligence&rft.btitle=Proceedings%20of%20the%202020%20ACM%20Designing%20Interactive%20Systems%20Conference&rft.place=Eindhoven%20Netherlands&rft.publisher=ACM&rft.aufirst=Changhoon&rft.aulast=Oh&rft.au=Changhoon%20Oh&rft.au=Jinhan%20Choi&rft.au=Jinsu%20Eun&rft.au=Soomin%20Kim&rft.au=Juho%20Kim&rft.au=Joonhwan%20Lee&rft.au=Bongwon%20Suh&rft.date=2020-07-03&rft.pages=1169-1181&rft.spage=1169&rft.epage=1181&rft.isbn=978-1-4503-6974-9&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Oh, C., Choi, J., Lee, S., Park, S., Kim, D., Song, J., Kim, D., Lee, J., & Suh, B. (2020). Understanding User Perception of Automated News Generation System. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13.",
+      "url": "https://doi.org/10.1145/3313831.3376811"
+    },
+    "original": "<div class=\"csl-entry\">Oh, C., Choi, J., Lee, S., Park, S., Kim, D., Song, J., Kim, D., Lee, J., &amp; Suh, B.\n\t\t\t\t\t\t\t(2020). Understanding User Perception of Automated News Generation System. <i>Proceedings of the 2020 CHI\n\t\t\t\t\t\t\t\tConference on Human Factors in Computing Systems</i>, 1–13. <a href=\"https://doi.org/10.1145/3313831.3376811\">https://doi.org/10.1145/3313831.3376811</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3313831.3376811&rft_id=urn%3Aisbn%3A978-1-4503-6708-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Understanding%20User%20Perception%20of%20Automated%20News%20Generation%20System&rft.btitle=Proceedings%20of%20the%202020%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Changhoon&rft.aulast=Oh&rft.au=Changhoon%20Oh&rft.au=Jinhan%20Choi&rft.au=Sungwoo%20Lee&rft.au=SoHyun%20Park&rft.au=Daeryong%20Kim&rft.au=Jungwoo%20Song&rft.au=Dongwhan%20Kim&rft.au=Joonhwan%20Lee&rft.au=Bongwon%20Suh&rft.date=2020-04-21&rft.pages=1-13&rft.spage=1&rft.epage=13&rft.isbn=978-1-4503-6708-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Park, H., & Lee, J. (2020). Can a Conversational Agent Lower Sexual Violence Victims’ Burden of Self-Disclosure? Extended Abstracts of the 2020 CHI Conference on Human Factors in Computing Systems, 1–8.",
+      "url": "https://doi.org/10.1145/3334480.3383050"
+    },
+    "original": "<div class=\"csl-entry\">Park, H., &amp; Lee, J. (2020). Can a Conversational Agent Lower Sexual Violence Victims’\n\t\t\t\t\t\t\tBurden of Self-Disclosure? <i>Extended Abstracts of the 2020 CHI Conference on Human Factors in Computing\n\t\t\t\t\t\t\t\tSystems</i>, 1–8. <a href=\"https://doi.org/10.1145/3334480.3383050\">https://doi.org/10.1145/3334480.3383050</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3334480.3383050&rft_id=urn%3Aisbn%3A978-1-4503-6819-3&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Can%20a%20Conversational%20Agent%20Lower%20Sexual%20Violence%20Victims'%20Burden%20of%20Self-Disclosure%3F&rft.btitle=Extended%20Abstracts%20of%20the%202020%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Hyanghee&rft.aulast=Park&rft.au=Hyanghee%20Park&rft.au=Joonhwan%20Lee&rft.date=2020-04-25&rft.pages=1-8&rft.spage=1&rft.epage=8&rft.isbn=978-1-4503-6819-3&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Shin, D., Song, J., Song, S., Park, J., Lee, J., & Jun, S. (2020). TalkingBoogie: Collaborative Mobile AAC System for Non-verbal Children with Developmental Disabilities and Their Caregivers. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13.",
+      "url": "https://doi.org/10.1145/3313831.3376154"
+    },
+    "original": "<div class=\"csl-entry\">Shin, D., Song, J., Song, S., Park, J., Lee, J., &amp; Jun, S. (2020). TalkingBoogie:\n\t\t\t\t\t\t\tCollaborative Mobile AAC System for Non-verbal Children with Developmental Disabilities and Their Caregivers.\n\t\t\t\t\t\t\t<i>Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems</i>, 1–13. <a href=\"https://doi.org/10.1145/3313831.3376154\">https://doi.org/10.1145/3313831.3376154</a>\n\t\t\t\t\t\t</div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3313831.3376154&rft_id=urn%3Aisbn%3A978-1-4503-6708-0&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=TalkingBoogie%3A%20Collaborative%20Mobile%20AAC%20System%20for%20Non-verbal%20Children%20with%20Developmental%20Disabilities%20and%20Their%20Caregivers&rft.btitle=Proceedings%20of%20the%202020%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Honolulu%20HI%20USA&rft.publisher=ACM&rft.aufirst=Donghoon&rft.aulast=Shin&rft.au=Donghoon%20Shin&rft.au=Jaeyoon%20Song&rft.au=Seokwoo%20Song&rft.au=Jisoo%20Park&rft.au=Joonhwan%20Lee&rft.au=Soojin%20Jun&rft.date=2020-04-21&rft.pages=1-13&rft.spage=1&rft.epage=13&rft.isbn=978-1-4503-6708-0&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "Tae, M., & Lee, J. (2020). The Effect of Robot’s Ice-breaking Humor on Likeability and Future Contact Intentions. Companion of the 2020 ACM/IEEE International Conference on Human-Robot Interaction, 462–464.",
+      "url": "https://doi.org/10.1145/3371382.3378267"
+    },
+    "original": "<div class=\"csl-entry\">Tae, M., &amp; Lee, J. (2020). The Effect of Robot’s Ice-breaking Humor on Likeability and\n\t\t\t\t\t\t\tFuture Contact Intentions. <i>Companion of the 2020 ACM/IEEE International Conference on Human-Robot\n\t\t\t\t\t\t\t\tInteraction</i>, 462–464. <a href=\"https://doi.org/10.1145/3371382.3378267\">https://doi.org/10.1145/3371382.3378267</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3371382.3378267&rft_id=urn%3Aisbn%3A978-1-4503-7057-8&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=The%20Effect%20of%20Robot's%20Ice-breaking%20Humor%20on%20Likeability%20and%20Future%20Contact%20Intentions&rft.btitle=Companion%20of%20the%202020%20ACM%2FIEEE%20International%20Conference%20on%20Human-Robot%20Interaction&rft.place=Cambridge%20United%20Kingdom&rft.publisher=ACM&rft.aufirst=Moonyoung&rft.aulast=Tae&rft.au=Moonyoung%20Tae&rft.au=Joonhwan%20Lee&rft.date=2020-03-23&rft.pages=462-464&rft.spage=462&rft.epage=464&rft.isbn=978-1-4503-7057-8&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2020",
+      "citation": "김동환, 이상혁, 오종환, 김준석, 박성민, 최우빈, & 이준환. (2020). 알고리즘 기반의 개인화된 카드뉴스 생성 시스템 연구. 멀티미디어학회논문지, 23(2), 301–316.",
+      "url": ""
+    },
+    "original": "<div class=\"csl-entry\">김동환, 이상혁, 오종환, 김준석, 박성민, 최우빈, &amp; 이준환. (2020). 알고리즘 기반의 개인화된 카드뉴스 생성 시스템 연구. 멀티미디어학회논문지,\n\t\t\t\t\t\t\t<i>23</i>(2), 301–316.\n\t\t\t\t\t\t</div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%EA%B8%B0%EB%B0%98%EC%9D%98%20%EA%B0%9C%EC%9D%B8%ED%99%94%EB%90%9C%20%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4%20%EC%83%9D%EC%84%B1%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%97%B0%EA%B5%AC&rft.jtitle=%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%80&rft.stitle=%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%ED%95%99%ED%9A%8C%EB%85%BC%EB%AC%B8%EC%A7%80&rft.volume=23&rft.issue=2&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.au=undefined&rft.date=2020&rft.pages=301-316&rft.spage=301&rft.epage=316&rft.issn=1229-7771&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Hwang, G., Lee, J., Oh, C. Y., & Lee, J. (2019). It Sounds Like A Woman: Exploring Gender Stereotypes in South Korean Voice Assistants. Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems, 1–6.",
+      "url": "https://doi.org/10.1145/3290607.3312915"
+    },
+    "original": "<div class=\"csl-entry\">Hwang, G., Lee, J., Oh, C. Y., &amp; Lee, J. (2019). It Sounds Like A Woman: Exploring Gender\n\t\t\t\t\t\t\tStereotypes in South Korean Voice Assistants. <i>Extended Abstracts of the 2019 CHI Conference on Human Factors\n\t\t\t\t\t\t\t\tin Computing Systems</i>, 1–6. <a href=\"https://doi.org/10.1145/3290607.3312915\">https://doi.org/10.1145/3290607.3312915</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3290607.3312915&rft_id=urn%3Aisbn%3A978-1-4503-5971-9&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=It%20Sounds%20Like%20A%20Woman%3A%20Exploring%20Gender%20Stereotypes%20in%20South%20Korean%20Voice%20Assistants&rft.btitle=Extended%20Abstracts%20of%20the%202019%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Glasgow%20Scotland%20Uk&rft.publisher=ACM&rft.aufirst=Gilhwan&rft.aulast=Hwang&rft.au=Gilhwan%20Hwang&rft.au=Jeewon%20Lee&rft.au=Cindy%20Yoonjung%20Oh&rft.au=Joonhwan%20Lee&rft.date=2019-05-02&rft.pages=1-6&rft.spage=1&rft.epage=6&rft.isbn=978-1-4503-5971-9&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Hyunah Park & Joonhwan Lee. (2019). MRP robots for improving the quality of communication, presence and life satisfaction for institutionalized elderly. 한국HCI학회 논문지, 14(4), 5–12.",
+      "url": "https://doi.org/10.17210/jhsk.2019.12.14.4.5"
+    },
+    "original": "<div class=\"csl-entry\">Hyunah Park &amp; Joonhwan Lee. (2019). MRP robots for improving the quality of\n\t\t\t\t\t\t\tcommunication, presence and life satisfaction for institutionalized elderly. <i>한국HCI학회 논문지</i>, <i>14</i>(4),\n\t\t\t\t\t\t\t5–12. <a href=\"https://doi.org/10.17210/jhsk.2019.12.14.4.5\">https://doi.org/10.17210/jhsk.2019.12.14.4.5</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.17210%2Fjhsk.2019.12.14.4.5&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=MRP%20robots%20for%20improving%20the%20quality%20of%20communication%2C%20presence%20and%20life%20satisfaction%20for%20institutionalized%20elderly&rft.jtitle=%ED%95%9C%EA%B5%ADHCI%ED%95%99%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%A7%80&rft.stitle=%ED%95%9C%EA%B5%ADHCI%ED%95%99%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%A7%80&rft.volume=14&rft.issue=4&rft.au=undefined&rft.au=undefined&rft.date=2019&rft.pages=5-12&rft.spage=5&rft.epage=12&rft.issn=1976-0671&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Jung, H., Oh, C., Hwang, G., Oh, C. Y., Lee, J., & Suh, B. (2019). Tell Me More: Understanding User Interaction of Smart Speaker News Powered by Conversational Search. Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems, 1–6.",
+      "url": "https://doi.org/10.1145/3290607.3312979"
+    },
+    "original": "<div class=\"csl-entry\">Jung, H., Oh, C., Hwang, G., Oh, C. Y., Lee, J., &amp; Suh, B. (2019). Tell Me More:\n\t\t\t\t\t\t\tUnderstanding User Interaction of Smart Speaker News Powered by Conversational Search. <i>Extended Abstracts of\n\t\t\t\t\t\t\t\tthe 2019 CHI Conference on Human Factors in Computing Systems</i>, 1–6. <a href=\"https://doi.org/10.1145/3290607.3312979\">https://doi.org/10.1145/3290607.3312979</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3290607.3312979&rft_id=urn%3Aisbn%3A978-1-4503-5971-9&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Tell%20Me%20More%3A%20Understanding%20User%20Interaction%20of%20Smart%20Speaker%20News%20Powered%20by%20Conversational%20Search&rft.btitle=Extended%20Abstracts%20of%20the%202019%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Glasgow%20Scotland%20Uk&rft.publisher=ACM&rft.aufirst=Hyunhoon&rft.aulast=Jung&rft.au=Hyunhoon%20Jung&rft.au=Changhoon%20Oh&rft.au=Gilhwan%20Hwang&rft.au=Cindy%20Yoonjung%20Oh&rft.au=Joonhwan%20Lee&rft.au=Bongwon%20Suh&rft.date=2019-05-02&rft.pages=1-6&rft.spage=1&rft.epage=6&rft.isbn=978-1-4503-5971-9&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Kim, H., Kim, H., Kwon, Y., Jang, H., Lee, S., & Lee, J. (2019). The Implementation of MiRO, a Media-as-Place Computer Game. Companion Publication of the 2019 on Designing Interactive Systems Conference 2019 Companion, 219–223.",
+      "url": "https://doi.org/10.1145/3301019.3323881"
+    },
+    "original": "<div class=\"csl-entry\">Kim, H., Kim, H., Kwon, Y., Jang, H., Lee, S., &amp; Lee, J. (2019). The Implementation of\n\t\t\t\t\t\t\tMiRO, a Media-as-Place Computer Game. <i>Companion Publication of the 2019 on Designing Interactive Systems\n\t\t\t\t\t\t\t\tConference 2019 Companion</i>, 219–223. <a href=\"https://doi.org/10.1145/3301019.3323881\">https://doi.org/10.1145/3301019.3323881</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3301019.3323881&rft_id=urn%3Aisbn%3A978-1-4503-6270-2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=The%20Implementation%20of%20MiRO%2C%20a%20Media-as-Place%20Computer%20Game&rft.btitle=Companion%20Publication%20of%20the%202019%20on%20Designing%20Interactive%20Systems%20Conference%202019%20Companion&rft.place=San%20Diego%20CA%20USA&rft.publisher=ACM&rft.aufirst=Hyeok&rft.aulast=Kim&rft.au=Hyeok%20Kim&rft.au=Haesoo%20Kim&rft.au=Youngjin%20Kwon&rft.au=Hansol%20Jang&rft.au=SooMin%20Lee&rft.au=Joonhwan%20Lee&rft.date=2019-06-18&rft.pages=219-223&rft.spage=219&rft.epage=223&rft.isbn=978-1-4503-6270-2&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Kim, S., Lee, G., Lee, S., Lee, S., & Lee, J. (2019). Game or Live Streaming?: Motivation and Social Experience in Live Mobile Quiz Shows. Proceedings of the Annual Symposium on Computer-Human Interaction in Play, 87–98.",
+      "url": "https://doi.org/10.1145/3311350.3347187"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Lee, G., Lee, S., Lee, S., &amp; Lee, J. (2019). Game or Live Streaming?: Motivation\n\t\t\t\t\t\t\tand Social Experience in Live Mobile Quiz Shows. <i>Proceedings of the Annual Symposium on Computer-Human\n\t\t\t\t\t\t\t\tInteraction in Play</i>, 87–98. <a href=\"https://doi.org/10.1145/3311350.3347187\">https://doi.org/10.1145/3311350.3347187</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3311350.3347187&rft_id=urn%3Aisbn%3A978-1-4503-6688-5&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Game%20or%20Live%20Streaming%3F%3A%20Motivation%20and%20Social%20Experience%20in%20Live%20Mobile%20Quiz%20Shows&rft.btitle=Proceedings%20of%20the%20Annual%20Symposium%20on%20Computer-Human%20Interaction%20in%20Play&rft.place=Barcelona%20Spain&rft.publisher=ACM&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Gyuho%20Lee&rft.au=Seo-young%20Lee&rft.au=Sanghyuk%20Lee&rft.au=Joonhwan%20Lee&rft.date=2019-10-17&rft.pages=87-98&rft.spage=87&rft.epage=98&rft.isbn=978-1-4503-6688-5&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Kim, S., Lee, J., & Gweon, G. (2019). Comparing Data from Chatbot and Web Surveys: Effects of Platform and Conversational Style on Survey Response Quality. Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, 1–12.",
+      "url": "https://doi.org/10.1145/3290605.3300316"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S., Lee, J., &amp; Gweon, G. (2019). Comparing Data from Chatbot and Web Surveys:\n\t\t\t\t\t\t\tEffects of Platform and Conversational Style on Survey Response Quality. <i>Proceedings of the 2019 CHI\n\t\t\t\t\t\t\t\tConference on Human Factors in Computing Systems</i>, 1–12. <a href=\"https://doi.org/10.1145/3290605.3300316\">https://doi.org/10.1145/3290605.3300316</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.1145%2F3290605.3300316&rft_id=urn%3Aisbn%3A978-1-4503-5970-2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=proceeding&rft.atitle=Comparing%20Data%20from%20Chatbot%20and%20Web%20Surveys%3A%20Effects%20of%20Platform%20and%20Conversational%20Style%20on%20Survey%20Response%20Quality&rft.btitle=Proceedings%20of%20the%202019%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&rft.place=Glasgow%20Scotland%20Uk&rft.publisher=ACM&rft.aufirst=Soomin&rft.aulast=Kim&rft.au=Soomin%20Kim&rft.au=Joonhwan%20Lee&rft.au=Gahgene%20Gweon&rft.date=2019-05-02&rft.pages=1-12&rft.spage=1&rft.epage=12&rft.isbn=978-1-4503-5970-2&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Lee, S., Lee, G., Kim, S., & Lee, J. (2019). Expressing Personalities of Conversational Agents through Visual and Verbal Feedback. Electronics, 8(7), 794.",
+      "url": "https://doi.org/10.3390/electronics8070794"
+    },
+    "original": "<div class=\"csl-entry\">Lee, S., Lee, G., Kim, S., &amp; Lee, J. (2019). Expressing Personalities of Conversational\n\t\t\t\t\t\t\tAgents through Visual and Verbal Feedback. <i>Electronics</i>, <i>8</i>(7), 794. <a href=\"https://doi.org/10.3390/electronics8070794\">https://doi.org/10.3390/electronics8070794</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.3390%2Felectronics8070794&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Expressing%20Personalities%20of%20Conversational%20Agents%20through%20Visual%20and%20Verbal%20Feedback&rft.jtitle=Electronics&rft.stitle=Electronics&rft.volume=8&rft.issue=7&rft.aufirst=Seo-young&rft.aulast=Lee&rft.au=Seo-young%20Lee&rft.au=Gyuho%20Lee&rft.au=Soomin%20Kim&rft.au=Joonhwan%20Lee&rft.date=2019-07-16&rft.pages=794&rft.issn=2079-9292&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "Park, S., Choi, J., Lee, S., Oh, C., Kim, C., La, S., Lee, J., & Suh, B. (2019). Designing a Chatbot for a Brief Motivational Interview on Stress Management: Qualitative Case Study. Journal of Medical Internet Research, 21(4), e12231.",
+      "url": "https://doi.org/10.2196/12231"
+    },
+    "original": "<div class=\"csl-entry\">Park, S., Choi, J., Lee, S., Oh, C., Kim, C., La, S., Lee, J., &amp; Suh, B. (2019).\n\t\t\t\t\t\t\tDesigning a Chatbot for a Brief Motivational Interview on Stress Management: Qualitative Case Study. <i>Journal\n\t\t\t\t\t\t\t\tof Medical Internet Research</i>, <i>21</i>(4), e12231. <a href=\"https://doi.org/10.2196/12231\">https://doi.org/10.2196/12231</a></div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_id=info%3Adoi%2F10.2196%2F12231&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=Designing%20a%20Chatbot%20for%20a%20Brief%20Motivational%20Interview%20on%20Stress%20Management%3A%20Qualitative%20Case%20Study&rft.jtitle=Journal%20of%20Medical%20Internet%20Research&rft.stitle=J%20Med%20Internet%20Res&rft.volume=21&rft.issue=4&rft.aufirst=SoHyun&rft.aulast=Park&rft.au=SoHyun%20Park&rft.au=Jeewon%20Choi&rft.au=Sungwoo%20Lee&rft.au=Changhoon%20Oh&rft.au=Changdai%20Kim&rft.au=Soohyun%20La&rft.au=Joonhwan%20Lee&rft.au=Bongwon%20Suh&rft.date=2019-04-16&rft.pages=e12231&rft.issn=1438-8871&rft.language=en\"></span>"
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2019",
+      "citation": "정성욱 & 이준환. (2019). SNS 사용자 특성과 확증 편향을 통한 자동화된 팩트체킹의 가능성: 정치인 관련 트윗 데이터를 중심으로. 방송통신연구, 78–117.",
+      "url": ""
+    },
+    "original": "<div class=\"csl-entry\">정성욱 &amp; 이준환. (2019). SNS 사용자 특성과 확증 편향을 통한 자동화된 팩트체킹의 가능성: 정치인 관련 트윗 데이터를 중심으로. 방송통신연구,\n\t\t\t\t\t\t\t78–117. </div><span class=\"Z3988\" title=\"url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rfr_id=info%3Asid%2Fzotero.org%3A2&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.atitle=SNS%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%ED%8A%B9%EC%84%B1%EA%B3%BC%20%ED%99%95%EC%A6%9D%20%ED%8E%B8%ED%96%A5%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%9E%90%EB%8F%99%ED%99%94%EB%90%9C%20%ED%8C%A9%ED%8A%B8%EC%B2%B4%ED%82%B9%EC%9D%98%20%EA%B0%80%EB%8A%A5%EC%84%B1%20%3A%20%EC%A0%95%EC%B9%98%EC%9D%B8%20%EA%B4%80%EB%A0%A8%20%ED%8A%B8%EC%9C%97%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C&rft.jtitle=%EB%B0%A9%EC%86%A1%ED%86%B5%EC%8B%A0%EC%97%B0%EA%B5%AC&rft.stitle=%EB%B0%A9%EC%86%A1%ED%86%B5%EC%8B%A0%EC%97%B0%EA%B5%AC&rft.au=undefined&rft.au=undefined&rft.date=2019&rft.pages=78-117&rft.spage=78&rft.epage=117&rft.issn=2288-3134&rft.language=Korean\"></span>"
+  },
+  {
+    "kind": "areas",
+    "fields": {
+      "slug": "hci",
+      "title": "Human-Computer Interaction",
+      "description": "Human-Computer Interaction (HCI) is an interdisciplinary field that explores the design, use, and impact of interactive computing technologies on individuals and society. Our research investigates how technology mediates human experiences in diverse social, emotional, and cultural contexts—from online teaching and mobile shopping to family communication and survivor advocacy. We examine the roles of interfaces, social presence, and user agency in shaping these experiences, and we design systems that respond to real-world needs such as facilitating long-distance care through telepresence and reducing computer vision syndrome through deployable interventions. By combining qualitative insights with system design, we aim to create technologies that are empathetic, inclusive, and grounded in lived experience."
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "hci",
+      "title": "I feel being there, they feel being together: Exploring How Telepresence Robots Facilitate Long-Distance Family Communication (2024)",
+      "authors": "J. Seo, H. Lim, B. Suh, and J. Lee, CHI 2024",
+      "description": "This qualitative in-situ study with eight families over two weeks reveals that telepresence robots—through physical embodiment and autonomy—enable immersive, natural, and dynamic long-distance family interactions across behaviors like multi-party communication, exploring the home, restoring routines, support, and joint activities.",
+      "award": "Honorable Mention",
+      "url": "https://dl.acm.org/doi/10.1145/3613904.3642305"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "hci",
+      "title": "Investigating the Effects of a Real-time Student Monitoring Interface on Instructors’ Monitoring Practices in Online Teaching (2024)",
+      "authors": "H. Lee, S. Park, E. H. Kim, J. Seo, H. Lim, and J. Lee, CHI 2024",
+      "description": "A controlled experiment with 20 instructors shows that real-time student engagement monitoring interfaces enhance monitoring quality and teaching effectiveness, but customizable interfaces are crucial to balance engagement cues’ benefits against cognitive load and psychological stress on instructors.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/10.1145/3613904.3642845"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "hci",
+      "title": "The Power of Close Others: How Social Interactions Impact Older Adults’ Mobile Shopping Experience (2023)",
+      "authors": "J. Seo, Y. E. Park, E. H. Kim, H. Lim, and J. Lee, CHI 2023",
+      "description": "The study finds that older adults’ mobile shopping experiences are shaped by three key social interactions—learning from, collaborating with, and assisting close others—which help build trust in the systems and support decision-making.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3563657.3595993"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "hci",
+      "title": "Design Guidelines of a Computer-Based Intervention for Computer Vision Syndrome: Focus Group Study and Real-World Deployment (2021)",
+      "authors": "Y. Hwang, D. Shin, J. Eun, B. Suh, and J. Lee, Journal of medical Internet research",
+      "description": "A 14-day deployment of the LiquidEye system identified key interface features—clear resting instructions, customizable break goals, positive feedback, mid-size pop-ups, and symptom reminders—that significantly improved engagement in managing computer vision syndrome, informing design guidelines for eye health tools.",
+      "award": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33779568/"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "hci",
+      "title": "TalkingBoogie: Collaborative Mobile AAC System for Non-verbal Children with Developmental Disabilities and Their Caregivers (2020)",
+      "authors": "D. Shin, J. Song, S. Song, J. Park, J. Lee, and S. Jun, CHI 2020",
+      "description": "This paper presents TalkingBoogie, comprising two mobile apps—TalkingBoogie-AAC (for caregiver–child communication) and TalkingBoogie-Coach (for caregiver collaboration)—which facilitate structured symbol layouts, guided observations, and balanced participation; a two-week study with 11 participants showed improved mutual understanding and reduced cognitive load among caregivers.",
+      "award": "Honorable Mention",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3313831.3376154"
+    }
+  },
+  {
+    "kind": "areas",
+    "fields": {
+      "slug": "ai-interaction",
+      "title": "Human-AI Interaction",
+      "description": "Human-AI Interaction is a research area that focuses on designing and understanding interactions between humans and AI systems. It explores how different types of AI systems form relational identities with users, going beyond simple information delivery to investigate the potential of relational AI. The research emphasizes practical applications, including LLM-based techniques for understanding and optimizing ambiguous user utterances, AI-mediated information sharing in care environments, and intuitive communication design for older adults. Recent work also explores the use of large language models to simulate people’s mental models and create digital doppelgängers—AI agents that reflect users’ perspectives and relational patterns—to study the dynamics of social relationships in human-AI interactions."
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-interaction",
+      "title": "Letters from Future Self: Augmenting the Letter-Exchange Exercise with LLM-based Agents to Enhance Young Adults' Career Exploration (2025)",
+      "authors": "Jeon, H., Yoon, S., Lee, K., Kim, S. H., Kim, E. H., Cho, S., Ko, Y., Yang, S., Dabbish, L., Zimmerman, J. and Kim, E.M., & Lim, H, CHI 2025",
+      "description": "This study enhanced a future-self letter-exchange exercise for career development by integrating LLM–based agents that simulate participants’ future selves. In a one-week experiment (N=36), AI-generated letters and chat-based interactions increased engagement compared to manual letter writing.",
+      "award": "Best Paper",
+      "url": "https://dl.acm.org/doi/full/10.1145/3706598.3714206"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-interaction",
+      "title": "SPeCtrum: A Grounded Framework for Multidimensional Identity Representation in LLM-Based Agent (2025)",
+      "authors": "Lee, K., Kim, S.H., Lee, S., Eun, J., Ko, Y., Jeon, H., Kim, E.H., Cho, S., Yang, S., Kim, E.M. and Lim, H., NAACL 2025",
+      "description": "This study introduces SPeCtrum, a framework for constructing authentic LLM agent personas by integrating Social Identity, Personal Identity, and Personal Life Context, finding that while life context alone can enable basic identity simulation, combining all three dimensions produces more comprehensive and accurate representations for real-world individuals.",
+      "award": "",
+      "url": "https://aclanthology.org/2025.naacl-long.356/"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-interaction",
+      "title": "Human-AI Interaction in Human Resource Management: Understanding Why Employees Resist Algorithmic Evaluation at Workplaces and How to Mitigate Burdens (2021)",
+      "authors": "H. Park, D. Ahn, K. Hosanagar, and J. Lee, CHI 2021",
+      "description": "Through in-depth interviews with 21 employees, the study identifies six types of burdens—emotional, mental, bias, manipulation, privacy, and social—associated with algorithmic HR evaluation, and suggests design interventions like transparency, interpretability, and human oversight to mitigate them.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/10.1145/3411764.3445304"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-interaction",
+      "title": "Bot in the Bunch: Facilitating Group Chat Discussion by Improving Efficiency and Participation with a Chatbot (2020)",
+      "authors": "S. Kim, J. Eun, C. Oh, B. Suh, and J. Lee, CHI 2020",
+      "description": "The paper introduces GroupfeedBot, a facilitator chatbot designed to manage discussion time, promote balanced participation, and organize opinions in group chats, which led to increased opinion diversity without affecting message quantity or quality.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/10.1145/3313831.3376785"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-interaction",
+      "title": "Comparing Data from Chatbot and Web Surveys: Effects of Platform and Conversational Style on Survey Response Quality (2019)",
+      "authors": "S. Kim, J. Lee, and G. Gweon, CHI 2019",
+      "description": "This experimental study finds that using a chatbot—versus a traditional web survey—can affect response quality, with conversational style (formal vs. casual) playing a significant role in engagement and data quality.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/10.1145/3290605.3300316"
+    }
+  },
+  {
+    "kind": "areas",
+    "fields": {
+      "slug": "ai-journalism",
+      "title": "AI Journalism",
+      "description": "AI Journalism explores how artificial intelligence is transforming journalism and media technologies in the digital era. Our work investigates AI-driven news generation, automated fact-checking, and personalized news recommendation systems to design new forms of media experiences. We have conducted long-term research on automated news writing (robot journalism) and developed large-scale datasets—over 100,000 training instances—for AI-powered fact-checking. Through these projects, we examine diverse applications of AI in journalism and explore how intelligent systems can enhance the accuracy, efficiency, and trustworthiness of news."
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-journalism",
+      "title": "Balancing Artificial Intelligence and Human Expertise: Ideal Fact-Checking Strategies for Hard and Soft News (2025)",
+      "authors": "Y. Kim, and J. Lee, Journalism & Mass Communication Quarterly",
+      "description": "An online experiment in Korea and the U.S. shows AI-assisted fact-checking is more effective for objective hard news, while human-assisted checking excels for subjective soft news due to differing cognitive processing mechanisms.",
+      "award": "",
+      "url": "https://journals.sagepub.com/doi/10.1177/10776990251325875"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-journalism",
+      "title": "Understanding User Perception of Automated News Generation System (2020)",
+      "authors": "C. Oh, J. Choi, S. Lee, S. Park, D. Kim, J. Song, D. Kim, J. Lee, and B. Suh, CHI 2020",
+      "description": "The study introduces NewsRobot, a prototype that automatically generated real-time news during the PyeongChang 2018 Winter Olympics, and finds that while users appreciated individualized and richly presented news formats, they perceived them as less credible or lacking depth—highlighting important design considerations for automated journalism interfaces.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3313831.3376811"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-journalism",
+      "title": "Designing an Algorithm-Driven Text Generation System for Personalized and Interactive News Reading (2019)",
+      "authors": "D. Kim, and J. Lee, International Journal of Human-Computer Interaction",
+      "description": "The PINGS system generates personalized, interactive sports news (specifically baseball) based on statistical importance and direct UI manipulation; evaluation found it produces more engaging and pleasant content than traditional news articles.",
+      "award": "",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/10447318.2018.1437864"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "ai-journalism",
+      "title": "Enhancing Auto-Generated Baseball Highlights via Win Probability and Bias Injection Method (2024)",
+      "authors": "K. Park, H. Lim, J. Lee, and B. Suh, CHI 2024",
+      "description": "Leveraging Win Probability Added (WPA) and bias manipulation, the authors show that WPA-based automated baseball highlights are rated more favorably than existing AI-generated ones; perceived bias and game outcome significantly influence user perception.",
+      "award": "",
+      "url": "https://dl.acm.org/doi/10.1145/3613904.3642021"
+    }
+  },
+  {
+    "kind": "areas",
+    "fields": {
+      "slug": "social-computing",
+      "title": "Social Computing",
+      "description": "Social Computing is a field that examines social interaction and communication in online environments, analyzing how people connect, collaborate, and share information through social media, online communities, and collaborative tools. Our research explores the interplay between technology and social behavior, from understanding public discourse to designing systems that support collective engagement. Recent projects include using natural language processing to compare perceptions of the metaverse in news media and academic research, analyzing media coverage of “social distancing” during the second wave of COVID-19 through deep learning–based news selection, and developing SportLight, a statistically principled crowdsourcing method for sports highlight selection. Through these studies, we aim to better understand how digital platforms shape social interaction and to design tools that foster informed, meaningful, and inclusive online communication."
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "social-computing",
+      "title": "Analysis of News Coverage on “Social Distancing” during the Second Wave of COVID-19 Using Deep Learning (2021)",
+      "authors": "G. Lee, and J. Lee, Korean Journal of Journalism and Communication",
+      "description": "This study analyzed over 14,000 news articles across five pandemic phases using frequency analysis, keyword networks, and Top2Vec embedding; it found that “social distancing” dominated featured news more than “COVID-19,” with featured coverage skewed toward political/economic sections in early phases, while non-featured news showed broader topics and sections, especially in later phases.",
+      "award": "",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10820546"
+    }
+  },
+  {
+    "kind": "research",
+    "fields": {
+      "area": "social-computing",
+      "title": "SportLight: Statistically Principled Crowdsourcing Method for Sports Highlight Selection (2022)",
+      "authors": "J. Jung, S. Ha, W. Son, J. Lee, and J. H. Won, Journal of the Korean Statistical Society",
+      "description": "Introducing SportLight—a method that combines multiple hypothesis testing and ℓ₁-trend filtering (fused lasso)—the authors show that their crowdsourcing approach, applied to 29 baseball games, reduces false alarms and produces highlight selections closer to expert choices than traditional peak-finding methods.",
+      "award": "",
+      "url": "https://link.springer.com/article/10.1007/s42952-021-00128-2"
+    }
+  },
+  {
+    "kind": "topics",
+    "fields": {
+      "title": "Human-AI Interaction",
+      "description": "Human-AI Interaction (HAI) is an interdisciplinary field that aims to create AI systems that can effectively collaborate with and assist humans. We combine knowledge from human-computer interaction, AI, cognitive science, and social psychology to develop AI that enhances human capabilities, with a focus on societal AI and conversational agents.",
+      "icon": "bi-robot"
+    }
+  },
+  {
+    "kind": "topics",
+    "fields": {
+      "title": "Social Computing",
+      "description": "Social Computing examines the interplay between social behavior and technology, focusing on how people interact with and through computing systems. We combine computer science, social sciences, and other fields to develop technologies and predictive models that support social interactions and collaborations in digital spaces.",
+      "icon": "bi-people"
+    }
+  },
+  {
+    "kind": "topics",
+    "fields": {
+      "title": "AI Journalism",
+      "description": "AI Journalism is a new field that applies AI to assist journalists and media organizations. We aim to use AI to improve the efficiency, accuracy, and quality of journalism while considering the ethical implications. The hci+d lab researches robot journalism, which involves automated article generation and AI-based fact-checking systems.",
+      "icon": "bi-newspaper"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "IJHCI 2025",
+      "title": "PromptPilot: Exploring User Experience of Prompting with AI-Enhanced Initiative in LLMs"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "JMCQ 2025",
+      "title": "Balancing Artificial Intelligence and Human Expertise: Ideal Fact-Checking Strategies for Hard and Soft News"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "IJHCI 2025",
+      "title": "“Journey of finding the best query”: Understanding the user experience of AI image generation system"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "DIS 2025",
+      "title": "NoRe: Augmenting Journaling Experience with Generative AI for Music Creation"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "ACL 2025",
+      "title": "Adaptive-VP: A Framework for LLM-Based Virtual Patients that Adapts to Trainees' Dialogue to Facilitate Nurse Communication Training"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "CHI 2025",
+      "title": "Letters from Future Self: Augmenting the Letter-Exchange Exercise with LLM-based Agents to Enhance Young Adults' Career Exploration"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "CHI 2025",
+      "title": "Exploring K-12 Physical Education Teachers’ Perspectives on Opportunities and Challenges of AI Integration through Ideation Workshops"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "CHI 2025",
+      "title": "I Stan Alien Idols and Also the People Behind Them: Understanding How Seams Between Virtual and Real Identities Engage VTuber Fans"
+    }
+  },
+  {
+    "kind": "recent",
+    "fields": {
+      "venue": "NAACL 2025",
+      "title": "SPeCtrum: A Grounded Framework for Multidimensional Identity Representation in LLM-Based Agent"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2024",
+      "authors": "Ha Yeon Lee, Seora Park, Esther Hehsun Kim, Jiyeon Seo, Hajin Lim, and Joonhwan Lee.",
+      "url": "https://www.youtube.com/watch?v=gBh8CWilT2k",
+      "image": "images/thumbs/chi24_hayeon_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2024",
+      "authors": "Seora Park, Hajin Lim, and Joonhwan Lee.",
+      "url": "https://www.youtube.com/watch?v=RMyOgyK6QPk",
+      "image": "images/thumbs/chi24_seora_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2024",
+      "authors": "Hyanghee Park, Daehwan Ahn, and Joonhwan Lee.",
+      "url": "https://www.youtube.com/watch?v=QsnCNQFi4X8",
+      "image": "images/thumbs/chi24_hyanghee_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2024",
+      "authors": "Jiyeon Seo, Hajin Lim, Bongwon Suh, and Joonhwan Lee.",
+      "url": "https://www.youtube.com/watch?v=jdeoL2CIGcA",
+      "image": "images/thumbs/chi24_jiyeon_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2024",
+      "authors": "Kieun Park, Hajin Lim, Joonhwan Lee, and Bongwon Suh.",
+      "url": "https://www.youtube.com/watch?v=qhc8h_h_qoc",
+      "image": "images/thumbs/chi24_kieun_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "AMPS 2024",
+      "authors": "Sora Kang, Youjin Hwang, Raekyoung Noh, Jongwon Lee, and Joonhwan Lee.",
+      "url": "https://www.youtube.com/watch?v=087bs7QfQrQ",
+      "image": "images/thumbs/amps24_sora_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2023",
+      "authors": "Hyanghee Park, Daehwan Ahn, and Joonhwan Lee.",
+      "url": "https://www.youtube.com/watch?v=gt_V3rXbs0s",
+      "image": "images/thumbs/chi23_hyanghee_thumb.png"
+    }
+  },
+  {
+    "kind": "videos",
+    "fields": {
+      "venue": "SIGCHI 2023",
+      "authors": "Donghoon Shin, Soomin Kim, Ruoxi Shang, Joonhwan Lee, and Gary Hsieh.",
+      "url": "https://www.youtube.com/@HCIDLab",
+      "image": "images/thumbs/chi23_donghoon_thumb.png"
+    }
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Ph.D. Students",
+      "name": "Rouyi Wang",
+      "role": "Communication",
+      "bio": "Human-AI Interaction, Journalism, AI Trust, AI and Multicultural Interaction",
+      "image": "images/people/people_temp_f.jpg",
+      "email": "rouyiwang@snu.ac.kr",
+      "url": ""
+    },
+    "position": 190
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Hye Won Jeon",
+      "role": "Communication",
+      "bio": "Human-AI Interaction, AI-Mediated Communication",
+      "image": "images/people/전혜원.jpg",
+      "email": "hw7002000@naver.com",
+      "url": ""
+    },
+    "position": 270
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Yunseo Choi",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, Embodied AI, Multimodal Interfaces",
+      "image": "images/people/최윤서.jpg",
+      "email": "dbstj0531@snu.ac.kr",
+      "url": ""
+    },
+    "position": 330
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Seonyoung Park",
+      "role": "Communication",
+      "bio": "Human-AI Interaction, AI Journalism, Media policy & law",
+      "image": "images/people/people_temp_f.jpg",
+      "email": "broadyoung@snu.ac.kr",
+      "url": ""
+    },
+    "position": 340
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Yusa Guo",
+      "role": "Communication",
+      "bio": "HCI, Human-AI Interaction, AI Companion",
+      "image": "images/people/유사.jpg",
+      "email": "yusa613@snu.ac.kr",
+      "url": ""
+    },
+    "position": 350
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Jaewoo Lee",
+      "role": "Communication",
+      "bio": "HCI",
+      "image": "images/people/이재우.jpg",
+      "email": "jaewoolee@snu.ac.kr",
+      "url": ""
+    },
+    "position": 360
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Sujeong Wi",
+      "role": "Communication",
+      "bio": "HCI, Human-AI collaboration",
+      "image": "images/people/위수정.jpg",
+      "email": "wsj391@naver.com",
+      "url": ""
+    },
+    "position": 370
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Jiin Lee",
+      "role": "Artificial Intelligence",
+      "bio": "Human-AI Interaction, Natural Language Processing (LLM), Recommendation System",
+      "image": "images/people/이지인.jpg",
+      "email": "zzeeene@snu.ac.kr",
+      "url": ""
+    },
+    "position": 380
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Wonyeong Kim",
+      "role": "Cognitive Science",
+      "bio": "Human-AI Interaction, AI Ethics, Learning Technologies",
+      "image": "images/people/김원영.jpg",
+      "email": "k10kwy@gmail.com",
+      "url": ""
+    },
+    "position": 390
+  },
+  {
+    "kind": "people",
+    "fields": {
+      "group": "Masters Students",
+      "name": "Eunji Kim",
+      "role": "Convergence Science and Technology",
+      "bio": "Human-AI Interaction, AI-Mediated Communication, AI Trust & Emotion, AI for Self-Reflection and Well-being",
+      "image": "images/people/김은지.png",
+      "email": "is_eunji@snu.ac.kr",
+      "url": ""
+    },
+    "position": 400
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Yoon, S., Ahn, D., Choi, Y., Hong, S., & Lim, H. (2026). Bodyfulness VR: Exploring Virtual Reality as a Medium for Somatic Meditative Practices. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772318.3791456"
+    },
+    "original": "<div class=\"csl-entry\">Yoon, S., Ahn, D., Choi, Y., Hong, S., &amp; Lim, H. (2026). Bodyfulness VR: Exploring Virtual Reality as a Medium for Somatic Meditative Practices. <i>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772318.3791456\">https://doi.org/10.1145/3772318.3791456</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772318.3791456&amp;rft_id=urn%3Aisbn%3A979-8-4007-2278-3&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=Bodyfulness%20VR%3A%20Exploring%20Virtual%20Reality%20as%20a%20Medium%20for%20Somatic%20Meditative%20Practices&amp;rft.btitle=Proceedings%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Suhwoo&amp;rft.aulast=Yoon&amp;rft.au=Suhwoo%20Yoon&amp;rft.au=Dakyeom%20Ahn&amp;rft.au=Yunseo%20Choi&amp;rft.au=Seoyeon%20Hong&amp;rft.au=Hajin%20Lim&amp;rft.date=2026&amp;rft.isbn=979-8-4007-2278-3&amp;rft.language=en\"></span>",
+    "position": 850
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Kim, S. H., Kim, E. H., Yang, H., Lee, J., & Lim, H. (2026). Clarifying or Complicating?: Understanding Older Adults’ Engagement with Real-World XAI in E-Commerce. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772318.3791908"
+    },
+    "original": "<div class=\"csl-entry\">Kim, S. H., Kim, E. H., Yang, H., Lee, J., &amp; Lim, H. (2026). Clarifying or Complicating?: Understanding Older Adults&rsquo; Engagement with Real-World XAI in E-Commerce. <i>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772318.3791908\">https://doi.org/10.1145/3772318.3791908</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772318.3791908&amp;rft_id=urn%3Aisbn%3A979-8-4007-2278-3&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=Clarifying%20or%20Complicating%3F%3A%20Understanding%20Older%20Adults%E2%80%99%20Engagement%20with%20Real-World%20XAI%20in%20E-Commerce&amp;rft.btitle=Proceedings%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Seo%20Hyeong&amp;rft.aulast=Kim&amp;rft.au=Seo%20Hyeong%20Kim&amp;rft.au=Esther%20Hehsun%20Kim&amp;rft.au=Huiyeon%20Yang&amp;rft.au=Joonhwan%20Lee&amp;rft.au=Hajin%20Lim&amp;rft.date=2026&amp;rft.isbn=979-8-4007-2278-3&amp;rft.language=en\"></span>",
+    "position": 860
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Jeon, H., Ahn, D., Pang, S., Choi, Y., Yoon, S., Lee, J., Kim, E., & Lim, H. (2026). InnerPond: Fostering Inter-Self Dialogue with a Multi-Agent Approach for Introspection. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772318.3791248"
+    },
+    "original": "<div class=\"csl-entry\">Jeon, H., Ahn, D., Pang, S., Choi, Y., Yoon, S., Lee, J., Kim, E., &amp; Lim, H. (2026). InnerPond: Fostering Inter-Self Dialogue with a Multi-Agent Approach for Introspection. <i>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772318.3791248\">https://doi.org/10.1145/3772318.3791248</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772318.3791248&amp;rft_id=urn%3Aisbn%3A979-8-4007-2278-3&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=InnerPond%3A%20Fostering%20Inter-Self%20Dialogue%20with%20a%20Multi-Agent%20Approach%20for%20Introspection&amp;rft.btitle=Proceedings%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Hayeon&amp;rft.aulast=Jeon&amp;rft.au=Hayeon%20Jeon&amp;rft.au=Dakyeom%20Ahn&amp;rft.au=Sunyu%20Pang&amp;rft.au=Yunseo%20Choi&amp;rft.au=Suhwoo%20Yoon&amp;rft.au=Joonhwan%20Lee&amp;rft.au=Eun-mee%20Kim&amp;rft.au=Hajin%20Lim&amp;rft.date=2026&amp;rft.isbn=979-8-4007-2278-3&amp;rft.language=en\"></span>",
+    "position": 870
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Kang, S., Zoh, J., Kim, H., Park, H., Lim, H., & Lee, J. (2026). Actor’s Note: Examining the Role of AI-Generated Questions in Character Journaling for Actor Training. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772318.3790370"
+    },
+    "original": "<div class=\"csl-entry\">Kang, S., Zoh, J., Kim, H., Park, H., Lim, H., &amp; Lee, J. (2026). Actor&rsquo;s Note: Examining the Role of AI-Generated Questions in Character Journaling for Actor Training. <i>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772318.3790370\">https://doi.org/10.1145/3772318.3790370</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772318.3790370&amp;rft_id=urn%3Aisbn%3A979-8-4007-2278-3&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=Actor%27s%20Note%3A%20Examining%20the%20Role%20of%20AI-Generated%20Questions%20in%20Character%20Journaling%20for%20Actor%20Training&amp;rft.btitle=Proceedings%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Sora&amp;rft.aulast=Kang&amp;rft.au=Sora%20Kang&amp;rft.au=Jaemin%20Zoh&amp;rft.au=Hyoju%20Kim&amp;rft.au=Hyeonseo%20Park&amp;rft.au=Hajin%20Lim&amp;rft.au=Joonhwan%20Lee&amp;rft.date=2026&amp;rft.isbn=979-8-4007-2278-3&amp;rft.language=en\"></span>",
+    "position": 880
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Oh, H., Lee, E., Shin, S., Lee, K., Pyun, M., & Lim, H. (2026). DeepAware: Using Experiential Deepfake Simulations to Enhance Cybersecurity Awareness in Older Adults. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772318.3791492"
+    },
+    "original": "<div class=\"csl-entry\">Oh, H., Lee, E., Shin, S., Lee, K., Pyun, M., &amp; Lim, H. (2026). DeepAware: Using Experiential Deepfake Simulations to Enhance Cybersecurity Awareness in Older Adults. <i>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772318.3791492\">https://doi.org/10.1145/3772318.3791492</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772318.3791492&amp;rft_id=urn%3Aisbn%3A979-8-4007-2278-3&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=DeepAware%3A%20Using%20Experiential%20Deepfake%20Simulations%20to%20Enhance%20Cybersecurity%20Awareness%20in%20Older%20Adults&amp;rft.btitle=Proceedings%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Hana&amp;rft.aulast=Oh&amp;rft.au=Hana%20Oh&amp;rft.au=Eunbi%20Lee&amp;rft.au=Seungju%20Shin&amp;rft.au=Keyeun%20Lee&amp;rft.au=Miran%20Pyun&amp;rft.au=Hajin%20Lim&amp;rft.date=2026&amp;rft.isbn=979-8-4007-2278-3&amp;rft.language=en\"></span>",
+    "position": 890
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Song, C., Lee, K., & Lim, H. (2026). “Make It Simple, But Keep It Real”: Understanding User Needs and Trade-offs in LLM-Mediated News Text Adaptation. Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772363.3798530"
+    },
+    "original": "<div class=\"csl-entry\">Song, C., Lee, K., &amp; Lim, H. (2026). &ldquo;Make It Simple, But Keep It Real&rdquo;: Understanding User Needs and Trade-offs in LLM-Mediated News Text Adaptation. <i>Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772363.3798530\">https://doi.org/10.1145/3772363.3798530</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772363.3798530&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=%E2%80%9CMake%20It%20Simple%2C%20But%20Keep%20It%20Real%E2%80%9D%3A%20Understanding%20User%20Needs%20and%20Trade-offs%20in%20LLM-Mediated%20News%20Text%20Adaptation&amp;rft.btitle=Extended%20Abstracts%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Chaerin&amp;rft.aulast=Song&amp;rft.au=Chaerin%20Song&amp;rft.au=Keyeun%20Lee&amp;rft.au=Hajin%20Lim&amp;rft.date=2026&amp;rft.language=en\"></span>",
+    "position": 900
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Kim, E., Im, I., Jung, H., & Lee, J. (2026). “Hey Human, Why Are You So Mad At Me?”: Typologizing Anger Expression toward LLMs and Understanding Its Role in Downstream Trust and Continuation Decisions. Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems.",
+      "url": "https://doi.org/10.1145/3772363.3798337"
+    },
+    "original": "<div class=\"csl-entry\">Kim, E., Im, I., Jung, H., &amp; Lee, J. (2026). &ldquo;Hey Human, Why Are You So Mad At Me?&rdquo;: Typologizing Anger Expression toward LLMs and Understanding Its Role in Downstream Trust and Continuation Decisions. <i>Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems</i>. <a href=\"https://doi.org/10.1145/3772363.3798337\">https://doi.org/10.1145/3772363.3798337</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3772363.3798337&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=proceeding&amp;rft.atitle=%E2%80%9CHey%20Human%2C%20Why%20Are%20You%20So%20Mad%20At%20Me%3F%E2%80%9D%3A%20Typologizing%20Anger%20Expression%20toward%20LLMs%20and%20Understanding%20Its%20Role%20in%20Downstream%20Trust%20and%20Continuation%20Decisions&amp;rft.btitle=Extended%20Abstracts%20of%20the%202026%20CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems&amp;rft.publisher=ACM&amp;rft.aufirst=Eunji&amp;rft.aulast=Kim&amp;rft.au=Eunji%20Kim&amp;rft.au=Isaac%20Im&amp;rft.au=Hewon%20Jung&amp;rft.au=Joonhwan%20Lee&amp;rft.date=2026&amp;rft.language=en\"></span>",
+    "position": 910
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Kim, E. H., Kim, S. H., Lim, H., & Lee, J. (2026). Trust Begins at Home: How Korean Seniors Enter AI Systems. XRDS: Crossroads, The ACM Magazine for Students, 32(1), 18–21.",
+      "url": "https://doi.org/10.1145/3778052"
+    },
+    "original": "<div class=\"csl-entry\">Kim, E. H., Kim, S. H., Lim, H., &amp; Lee, J. (2026). Trust Begins at Home: How Korean Seniors Enter AI Systems. <i>XRDS: Crossroads, The ACM Magazine for Students</i>, <i>32</i>(1), 18–21. <a href=\"https://doi.org/10.1145/3778052\">https://doi.org/10.1145/3778052</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1145%2F3778052&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Trust%20Begins%20at%20Home%3A%20How%20Korean%20Seniors%20Enter%20AI%20Systems&amp;rft.jtitle=XRDS%3A%20Crossroads%2C%20The%20ACM%20Magazine%20for%20Students&amp;rft.volume=32&amp;rft.issue=1&amp;rft.aufirst=Esther%20Hehsun&amp;rft.aulast=Kim&amp;rft.au=Esther%20Hehsun%20Kim&amp;rft.au=Seo%20Hyeong%20Kim&amp;rft.au=Hajin%20Lim&amp;rft.au=Joonhwan%20Lee&amp;rft.date=2026&amp;rft.pages=18-21&amp;rft.spage=18&amp;rft.epage=21&amp;rft.issn=1528-4972&amp;rft.language=en\"></span>",
+    "position": 920
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2026",
+      "citation": "Yang, S., Ko, Y., Lee, K., Kim, E., & Lim, H. (2026). ‘나’는 무엇으로 구성되는가: 대규모 언어 모델 기반의 커뮤니케이션 기초 연구 가능성의 탐색. 한국언론학보, 70(1), 187–229.",
+      "url": "https://doi.org/10.20879/kjjcs.2026.70.1.006"
+    },
+    "original": "<div class=\"csl-entry\">Yang, S., Ko, Y., Lee, K., Kim, E., &amp; Lim, H. (2026). &lsquo;나&rsquo;는 무엇으로 구성되는가: 대규모 언어 모델 기반의 커뮤니케이션 기초 연구 가능성의 탐색. <i>한국언론학보</i>, <i>70</i>(1), 187–229. <a href=\"https://doi.org/10.20879/kjjcs.2026.70.1.006\">https://doi.org/10.20879/kjjcs.2026.70.1.006</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.20879%2Fkjjcs.2026.70.1.006&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=%E2%80%98%EB%82%98%E2%80%99%EB%8A%94%20%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C%20%EA%B5%AC%EC%84%B1%EB%90%98%EB%8A%94%EA%B0%80%3A%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%96%B8%EC%96%B4%20%EB%AA%A8%EB%8D%B8%20%EA%B8%B0%EB%B0%98%EC%9D%98%20%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%20%EA%B8%B0%EC%B4%88%20%EC%97%B0%EA%B5%AC%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%98%20%ED%83%90%EC%83%89&amp;rft.jtitle=%ED%95%9C%EA%B5%AD%EC%96%B8%EB%A1%A0%ED%95%99%EB%B3%B4&amp;rft.volume=70&amp;rft.issue=1&amp;rft.aufirst=Soeun&amp;rft.aulast=Yang&amp;rft.au=Soeun%20Yang&amp;rft.au=Yena%20Ko&amp;rft.au=Keyeun%20Lee&amp;rft.au=Eun-mee%20Kim&amp;rft.au=Hajin%20Lim&amp;rft.date=2026&amp;rft.pages=187-229&amp;rft.spage=187&amp;rft.epage=229&amp;rft.issn=2586-7369&amp;rft.language=ko\"></span>",
+    "position": 930
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "Jeon, S., Lee, S., Kim, E. H., Eun, J., Lee, K., Lim, H., & Lee, J. (2025). Generative AI Chatbot for Diabetes Management: Formative 2-Part Qualitative Study Using DTalksBot Involving Patients and Clinicians. JMIR Formative Research, 9, e72553.",
+      "url": "https://doi.org/10.2196/72553"
+    },
+    "original": "<div class=\"csl-entry\">Jeon, S., Lee, S., Kim, E. H., Eun, J., Lee, K., Lim, H., &amp; Lee, J. (2025). Generative AI Chatbot for Diabetes Management: Formative 2-Part Qualitative Study Using DTalksBot Involving Patients and Clinicians. <i>JMIR Formative Research</i>, <i>9</i>, e72553. <a href=\"https://doi.org/10.2196/72553\">https://doi.org/10.2196/72553</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.2196%2F72553&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Generative%20AI%20Chatbot%20for%20Diabetes%20Management%3A%20Formative%202-Part%20Qualitative%20Study%20Using%20DTalksBot%20Involving%20Patients%20and%20Clinicians&amp;rft.jtitle=JMIR%20Formative%20Research&amp;rft.volume=9&amp;rft.aufirst=Soyun&amp;rft.aulast=Jeon&amp;rft.au=Soyun%20Jeon&amp;rft.au=Seolhee%20Lee&amp;rft.au=Esther%20Hehsun%20Kim&amp;rft.au=Jinsu%20Eun&amp;rft.au=Kwangwon%20Lee&amp;rft.au=Hajin%20Lim&amp;rft.au=Joonhwan%20Lee&amp;rft.date=2025&amp;rft.pages=e72553&amp;rft.issn=2561-326X&amp;rft.language=en\"></span>",
+    "position": 940
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "구민화, & 윤석민. (2025). 2030 세대의 유튜브 부동산 콘텐츠 이용과 부동산 FoMO의 관계. 사이버커뮤니케이션학보, 42(4), 5–55.",
+      "url": "https://doi.org/10.36494/JCAS.2025.12.42.4.103"
+    },
+    "original": "<div class=\"csl-entry\">구민화, &amp; 윤석민. (2025). 2030 세대의 유튜브 부동산 콘텐츠 이용과 부동산 FoMO의 관계. <i>사이버커뮤니케이션학보</i>, <i>42</i>(4), 5–55. <a href=\"https://doi.org/10.36494/JCAS.2025.12.42.4.103\">https://doi.org/10.36494/JCAS.2025.12.42.4.103</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.36494%2FJCAS.2025.12.42.4.103&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=2030%20%EC%84%B8%EB%8C%80%EC%9D%98%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%9D%B4%EC%9A%A9%EA%B3%BC%20%EB%B6%80%EB%8F%99%EC%82%B0%20FoMO%EC%9D%98%20%EA%B4%80%EA%B3%84&amp;rft.jtitle=%EC%82%AC%EC%9D%B4%EB%B2%84%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%ED%95%99%EB%B3%B4&amp;rft.volume=42&amp;rft.issue=4&amp;rft.aufirst=%EA%B5%AC%EB%AF%BC%ED%99%94&amp;rft.aulast=%EA%B5%AC&amp;rft.au=%EA%B5%AC%EB%AF%BC%ED%99%94&amp;rft.au=%EC%9C%A4%EC%84%9D%EB%AF%BC&amp;rft.date=2025&amp;rft.pages=5-55&amp;rft.spage=5&amp;rft.epage=55&amp;rft.issn=1598-5733&amp;rft.language=ko\"></span>",
+    "position": 950
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "박선영, 구민화, & 이준환. (2025). ｢AI 기본법｣의 저널리즘 영역 적용 가능성 — AI 저널리즘 기술의 위험 분석을 통한 투명성 의무 및 고영향 AI 규정 해석 —. 언론과법, 24(3), 47–98.",
+      "url": "https://doi.org/10.26542/JML.2025.12.24.3.47"
+    },
+    "original": "<div class=\"csl-entry\">박선영, 구민화, &amp; 이준환. (2025). ｢AI 기본법｣의 저널리즘 영역 적용 가능성 — AI 저널리즘 기술의 위험 분석을 통한 투명성 의무 및 고영향 AI 규정 해석 —. <i>언론과법</i>, <i>24</i>(3), 47–98. <a href=\"https://doi.org/10.26542/JML.2025.12.24.3.47\">https://doi.org/10.26542/JML.2025.12.24.3.47</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.26542%2FJML.2025.12.24.3.47&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=%EF%BD%A2AI%20%EA%B8%B0%EB%B3%B8%EB%B2%95%EF%BD%A3%EC%9D%98%20%EC%A0%80%EB%84%90%EB%A6%AC%EC%A6%98%20%EC%98%81%EC%97%AD%20%EC%A0%81%EC%9A%A9%20%EA%B0%80%EB%8A%A5%EC%84%B1&amp;rft.jtitle=%EC%96%B8%EB%A1%A0%EA%B3%BC%EB%B2%95&amp;rft.volume=24&amp;rft.issue=3&amp;rft.aufirst=%EB%B0%95%EC%84%A0%EC%98%81&amp;rft.aulast=%EB%B0%95&amp;rft.au=%EB%B0%95%EC%84%A0%EC%98%81&amp;rft.au=%EA%B5%AC%EB%AF%BC%ED%99%94&amp;rft.au=%EC%9D%B4%EC%A4%80%ED%99%98&amp;rft.date=2025&amp;rft.pages=47-98&amp;rft.spage=47&amp;rft.epage=98&amp;rft.issn=1976-1996&amp;rft.language=ko\"></span>",
+    "position": 960
+  },
+  {
+    "kind": "publications",
+    "fields": {
+      "year": "2025",
+      "citation": "박선영, & 이준환. (2025). 언론중재법의 20년 입법 과정에 대한 탐색적 연구 - 역대 제･개정법안 및 회의록 데이터 분석을 중심으로 -. 미디어와 인격권, 11(2), 41–101.",
+      "url": "https://doi.org/10.22837/pac.2025.11.2.41"
+    },
+    "original": "<div class=\"csl-entry\">박선영, &amp; 이준환. (2025). 언론중재법의 20년 입법 과정에 대한 탐색적 연구 - 역대 제･개정법안 및 회의록 데이터 분석을 중심으로 -. <i>미디어와 인격권</i>, <i>11</i>(2), 41–101. <a href=\"https://doi.org/10.22837/pac.2025.11.2.41\">https://doi.org/10.22837/pac.2025.11.2.41</a> </div> <span class=\"Z3988\" title=\"url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.22837%2Fpac.2025.11.2.41&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=%EC%96%B8%EB%A1%A0%EC%A4%91%EC%9E%AC%EB%B2%95%EC%9D%98%2020%EB%85%84%20%EC%9E%85%EB%B2%95%20%EA%B3%BC%EC%A0%95%EC%97%90%20%EB%8C%80%ED%95%9C%20%ED%83%90%EC%83%89%EC%A0%81%20%EC%97%B0%EA%B5%AC&amp;rft.jtitle=%EB%AF%B8%EB%94%94%EC%96%B4%EC%99%80%20%EC%9D%B8%EA%B2%A9%EA%B6%8C&amp;rft.volume=11&amp;rft.issue=2&amp;rft.aufirst=%EB%B0%95%EC%84%A0%EC%98%81&amp;rft.aulast=%EB%B0%95&amp;rft.au=%EB%B0%95%EC%84%A0%EC%98%81&amp;rft.au=%EC%9D%B4%EC%A4%80%ED%99%98&amp;rft.date=2025&amp;rft.pages=41-101&amp;rft.spage=41&amp;rft.epage=101&amp;rft.issn=2465-9207&amp;rft.language=ko\"></span>",
+    "position": 970
+  }
+]
