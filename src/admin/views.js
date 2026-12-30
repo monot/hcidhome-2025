@@ -1,3 +1,4 @@
+import { roles } from './auth.js'
 import { memberKinds, memberGroups } from './groups.js'
 import { grouped, memberKey, orderedRows } from './order.js'
 import { defaultPortrait, esc } from '../content.js'
@@ -10,7 +11,7 @@ const button = label => `<button class="primary">${label}</button>`
 const credentials = setup => `<label>이메일<input type="email" name="email" required autocomplete="username"></label>
 <label>비밀번호${setup?' (12자 이상)':''}<input type="password" name="password" required maxlength="256" autocomplete="${setup?'new':'current'}-password"></label>`
 
-export function screen(user,section,body,action='',saved=false) {
+export function screen(user,section,body,action='',saved=false,personal=false) {
   const title=nav[section] || section
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>${esc(title)} · HCI+D Lab</title><link rel="stylesheet" href="/admin/style.css"></head>
@@ -20,12 +21,33 @@ export function screen(user,section,body,action='',saved=false) {
       <a href="/" target="_blank" rel="noopener">홈페이지 보기 ↗</a><small>${esc(user.email)}</small>
       <a class="${section==='비밀번호 변경'?'active':''}" href="/admin/password">비밀번호 변경</a>
       <form method="post" action="/admin/logout">${csrf(user)}<button>로그아웃</button></form></aside>`:''}
-    <main><header><div><b class="kicker">HCI+D LAB &nbsp; / &nbsp; ADMIN</b><h1>${esc(title)}</h1></div>${action}</header>
+    <main><header><div><b class="kicker">HCI+D LAB &nbsp; / &nbsp; ${personal?'ACCOUNT':'ADMIN'}</b><h1>${esc(title)}</h1></div>${action}</header>
     ${saved?'<p class="notice">저장했습니다.</p>':''}${body}</main></body></html>`
 }
 
-export function passwordForm(user,error='') {
-  return screen(user,'비밀번호 변경',`<form class="panel password" method="post" action="/admin/password">
+const personalScreen=(title,body)=>screen(null,title,body+'<a class="muted" href="/">← 홈페이지로 돌아가기</a>','',false,true)
+
+export function accountLogin(register,changed,error='') {
+  const title=register?'회원가입':'사용자 로그인'
+  return personalScreen(title,`<form class="panel" method="post" action="/account/${register?'register':'login'}">
+    ${error?`<p role="alert">${esc(error)}</p>`:''}
+    ${changed?'<p class="notice">비밀번호를 변경했습니다. 다시 로그인해 주세요.</p>':''}
+    ${credentials(register)}
+    ${register?'<label>비밀번호 확인<input required type="password" name="confirmPassword" maxlength="256" autocomplete="new-password"></label>':''}
+    ${button(register?'가입하기':'로그인')}</form>
+    <p><a href="/account/${register?'login':'register'}">${register?'이미 계정이 있으신가요? 로그인':'계정이 없으신가요? 회원가입'}</a></p>`)
+}
+
+export function accountHome(user) {
+  return personalScreen('내 계정',`<section class="panel account">
+    <span class="status">${roles[user.role]}</span><h2>${esc(user.email)}</h2>
+    <p><a class="btn primary" href="/account/password">비밀번호 변경</a></p>
+    ${user.role==='user'?'':'<p><a href="/admin">관리자 페이지로 이동 ↗</a></p>'}
+    <form method="post" action="/account/logout">${csrf(user)}<button>로그아웃</button></form></section>`)
+}
+
+export function passwordForm(user,base,error='') {
+  const body=`<form class="panel password" method="post" action="${base}/password">
     ${csrf(user)}<input type="hidden" name="email" autocomplete="username" value="${esc(user.email)}">
     <p>${esc(user.email)}</p>
     ${error?`<p role="alert">${esc(error)}</p>`:''}
@@ -33,7 +55,8 @@ export function passwordForm(user,error='') {
     <label>새 비밀번호 (12~256자)<input type="password" name="newPassword" autocomplete="new-password" required minlength="12" maxlength="256"></label>
     <label>새 비밀번호 확인<input type="password" name="confirmPassword" autocomplete="new-password" required minlength="12" maxlength="256"></label>
     <p>변경하면 이 기기를 포함한 모든 기기에서 로그아웃됩니다.</p>
-    ${button('비밀번호 변경')} <a href="/admin">취소</a></form>`)
+    ${button('비밀번호 변경')} <a href="${base}">취소</a></form>`
+  return base==='/account'?personalScreen('비밀번호 변경',body):screen(user,'비밀번호 변경',body)
 }
 
 export function login(setup,changed=false) {
@@ -43,7 +66,9 @@ export function login(setup,changed=false) {
     ${credentials(setup)}
     <label class="remember"><input type="checkbox" name="remember" aria-describedby="remember-help"> 로그인 상태 유지 (30일)</label>
     <p id="remember-help" class="muted">개인 기기에서만 선택하세요.</p>
-    ${button(setup?'관리자 등록 후 로그인':'로그인')}</form><a class="muted" href="/">← 홈페이지로 돌아가기</a>`)
+    ${button(setup?'관리자 등록 후 로그인':'로그인')}</form>
+    ${setup?'':'<p><a href="/account">사용자 로그인</a> · <a href="/account/register">회원가입</a></p>'}
+    <a class="muted" href="/">← 홈페이지로 돌아가기</a>`)
 }
 
 export function dashboard(db,user) {
@@ -194,12 +219,21 @@ export function edit(store,user,kind,row,query) {
     settings?'':`<a href="/admin/${kind}">목록으로</a>`,saved)
 }
 
+const roleOptions = selected => Object.entries(roles).map(([role,label])=>
+  `<option value="${role}"${role===selected?' selected':''}>${label}</option>`).join('')
+
 export function accounts(db,user,saved) {
   const rows=db.prepare('SELECT id,email,role,enabled FROM users ORDER BY id').all()
-  return screen(user,'accounts',`<div class="panel">${rows.map(r=>`<form method="post" class="row">${csrf(user)}
-    <span>${esc(r.email)} · ${r.role==='admin'?'관리자':'편집자'}${r.enabled?'':' · 중지됨'}</span>
-    ${r.id===user.id?'내 계정':`<button name="toggle" value="${r.id}">${r.enabled?'사용 중지':'다시 활성화'}</button>`}</form>`).join('')}</div>
+  return screen(user,'accounts',`<div class="panel">
+    <p>회원가입 시 이메일 소유 여부를 확인하지 않습니다. 권한을 부여하기 전에 본인임을 확인해 주세요.</p>
+    <p class="muted">편집자는 콘텐츠를, 관리자는 콘텐츠와 사이트 설정, 계정을 관리합니다. 권한을 변경하면 해당 계정은 로그아웃됩니다.</p>
+    ${rows.map(r=>`<form method="post" class="row">${csrf(user)}
+      <span class="summary">${esc(r.email)} · ${roles[r.role]}${r.enabled?'':' · 중지됨'}</span>
+      ${r.id===user.id?'내 계정':`<input type="hidden" name="previousRole" value="${r.role}">
+        <select aria-label="${esc(r.email)} 권한" name="role">${roleOptions(r.role)}</select>
+        <button name="changeRole" value="${r.id}">권한 변경</button>
+        <button name="toggle" value="${r.id}">${r.enabled?'사용 중지':'다시 활성화'}</button>`}</form>`).join('')}</div>
     <form method="post" class="panel">${csrf(user)}<h2>계정 추가</h2>${credentials(true)}
-    <label>권한<select name="role"><option value="editor">편집자 · 콘텐츠 관리</option><option value="admin">관리자 · 사이트 설정과 계정 관리 포함</option></select></label>
+    <label>권한<select name="role">${roleOptions('user')}</select></label>
     ${button('계정 추가')}</form>`,'',saved)
 }

@@ -28,7 +28,7 @@ export function createHandler(db) {
     }
     try {
       const path = decodeURIComponent(req.url.split('?')[0]).normalize('NFC')
-      if (path === '/admin' || path.startsWith('/admin/')) {
+      if (path === '/admin' || path.startsWith('/admin/') || path === '/account' || path.startsWith('/account/')) {
         res.setHeader('Cache-Control','no-store')
         return await admin(req,res,send,path)
       }

@@ -83,3 +83,8 @@ form:not(:has([name=membership][value^="1:"]:checked)) label:has(:is([name=profi
 .bibtex-actions button{padding:7px 12px}
 #bibtex-fill{color:white;background:var(--accent);border-color:var(--accent)}
 #bibtex-status{font-size:14px}
+
+.account,.password{overflow-wrap:anywhere}
+.account p{margin:22px 0}.account .btn{display:block;text-align:center}
+.login [role="alert"]{color:#982d16;margin-bottom:16px}
+.row select[name="role"]{margin:0;width:auto}

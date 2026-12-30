@@ -222,12 +222,15 @@ async function setupLogin(t){
   await start()
   t.after(()=>{stop();rmSync(dir,{recursive:true,force:true})})
   async function request(path,cookie='',fields){
-    const res=await fetch(base+'/admin'+path,{redirect:'manual',headers:{cookie,origin:base},
+    const url=path.startsWith('/account/') || path==='/'?path:'/admin'+path
+    const res=await fetch(base+url,{redirect:'manual',headers:{cookie,origin:base},
       method:fields?'POST':'GET',body:fields?new URLSearchParams(fields):undefined})
     const body=await res.text()
     const header=res.headers.get('set-cookie')||''
     return {body,header,location:res.headers.get('location'),cookie:header.split(';')[0],status:res.status,csrf:body.match(/name="csrf" value="(\w+)"/)?.[1]}
   }
+  assert.equal((await request('/account/register','',{email:'early@example.test',password:'before-setup',confirmPassword:'before-setup'})).status,403)
+  assert.ok(store.needsSetup())
   const account={email:'demo@example.test',password:'test-account-only'}
   const code=readFileSync(store.setupFile,'utf8').trim()
   const normal=await request('/setup','',{...account,code})
@@ -299,4 +302,76 @@ test('remembered login survives restart and ends on logout, expiry or account su
     assert.equal((await request('/accounts',admin.cookie,{csrf:token,toggle:id})).status,303)
     assert.equal((await request('',editorSession.cookie)).csrf,undefined)
   }
+})
+
+test('self-registration, personal password and admin-managed roles',async t=>{
+  const {request,normal,store}=await setupLogin(t)
+  const credentials={email:'member@example.test',password:'original-password'}
+  const signup={...credentials,confirmPassword:credentials.password,role:'admin'}
+  assert.match((await request('/')).body,/href="\/account\/register"/)
+  assert.match((await request('/account/register')).body,/회원가입/)
+  assert.equal((await request('/account/register','',{...signup,confirmPassword:'wrong'})).status,400)
+  const member=await request('/account/register','',signup)
+  assert.equal(member.location,'/account')
+  assert.match(member.header,/Path=\/account;/)
+  const profile=await request('/account/',member.cookie)
+  assert.match(profile.body,/사용자/)
+  assert.doesNotMatch(profile.body,/관리자 페이지/)
+  const row=()=>store.db.prepare('SELECT id,role FROM users WHERE email=?').get(credentials.email)
+  assert.equal(row().role,'user')
+  assert.equal((await request('/account/register','',signup)).status,400)
+  assert.equal((await request('/login','',credentials)).header,'')
+  for(const path of ['','/people','/accounts','/media/test','/settings']){
+    assert.equal((await request(path,member.cookie)).status,403)
+  }
+  const password='replacement-password'
+  const change={currentPassword:credentials.password,newPassword:password,confirmPassword:password}
+  assert.equal((await request('/account/password',member.cookie,change)).status,403)
+  assert.equal((await request('/account/password',member.cookie,{...change,csrf:profile.csrf})).location,'/account/login?changed=1')
+  assert.equal((await request('/account/',member.cookie)).csrf,undefined)
+  credentials.password=password
+  const session=await request('/account/login','',credentials)
+  assert.ok(session.cookie)
+  const admin=await request('/accounts',normal.cookie)
+  assert.match(admin.body,/권한 변경/)
+  const update=(previousRole,role,changeRole=row().id)=>request('/accounts',normal.cookie,{csrf:admin.csrf,changeRole,role,previousRole})
+  assert.equal((await update('admin','user',1)).status,400)
+  assert.equal((await update('user','unknown')).status,400)
+  assert.equal((await update('user','editor')).status,303)
+  assert.equal((await request('/account/',session.cookie)).csrf,undefined)
+  const editor=await request('/login','',{...credentials,remember:'on'})
+  assert.ok((await request('/people',editor.cookie)).csrf)
+  assert.equal((await request('/accounts',editor.cookie)).status,403)
+  assert.equal((await update('user','admin')).status,400)
+  assert.equal((await update('editor','admin')).status,303)
+  assert.equal((await request('',editor.cookie)).csrf,undefined)
+  const promoted=await request('/login','',credentials)
+  assert.ok((await request('/accounts',promoted.cookie)).csrf)
+  assert.equal((await update('admin','user')).status,303)
+  assert.equal((await request('',promoted.cookie)).csrf,undefined)
+  assert.equal(row().role,'user')
+})
+
+test('v4 account migration preserves existing references and remembered sessions',async t=>{
+  const {store,restart,request,account}=await setupLogin(t)
+  const remembered=await request('/login','',{...account,remember:'on'})
+  const {db}=store
+  db.exec(`
+    UPDATE content SET updated_by=1 WHERE id=1;
+    INSERT INTO images(id,mime,bytes,uploaded_by) VALUES ('demo','image/png',X'01',1);
+    PRAGMA foreign_keys=OFF;
+    CREATE TABLE old_users(id INTEGER PRIMARY KEY,email TEXT UNIQUE NOT NULL COLLATE NOCASE,
+      password_hash TEXT NOT NULL,role TEXT NOT NULL CHECK(role IN ('admin','editor')),
+      enabled INTEGER NOT NULL DEFAULT 1 CHECK(enabled IN (0,1))) STRICT;
+    INSERT INTO old_users SELECT * FROM users;
+    DROP TABLE users;
+    ALTER TABLE old_users RENAME TO users;
+    PRAGMA user_version=4;
+  `)
+  const next=await restart()
+  assert.equal(next.db.prepare('PRAGMA user_version').get().user_version,5)
+  assert.equal(next.db.prepare('PRAGMA foreign_keys').get().foreign_keys,1)
+  assert.deepEqual(next.db.prepare('PRAGMA foreign_key_check').all(),[])
+  assert.ok((await request('',remembered.cookie)).csrf)
+  assert.equal((await request('/account/register','',{...account,email:'new@example.test',confirmPassword:account.password})).status,303)
 })

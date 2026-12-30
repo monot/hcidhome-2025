@@ -2,9 +2,9 @@ import { formatBibtex } from './bibtex.js'
 import { memberKinds, saveMemberships, changeGroup, orderGroups } from './groups.js'
 import { reorder } from './order.js'
 import { readFileSync } from 'node:fs'
-import { authentication, createUser } from './auth.js'
+import { authentication, createUser, roles } from './auth.js'
 import { sections, check, text, fieldsFrom, FormError } from './model.js'
-import { screen, login, dashboard, passwordForm, listing, edit, accounts, groupEditor } from './views.js'
+import { screen, login, dashboard, accountLogin, accountHome, passwordForm, listing, edit, accounts, groupEditor } from './views.js'
 
 const bibtexForm = readFileSync(new URL('./bibtex-form.js',import.meta.url))
 const sorting = readFileSync(new URL('./sort.js', import.meta.url))
@@ -74,16 +74,25 @@ export function adminHandler(store) {
     if(post && req.headers.origin!==(secure?'https://':'http://')+req.headers.host) return send(403,'Origin mismatch')
     const query=new URLSearchParams(req.url.split('?')[1])
     const user=auth.current(req)
+    const personal=path==='/account' || path.startsWith('/account/')
+    const base=personal?'/account':'/admin'
+    const register=path==='/account/register'
+    if(!personal && user && !['admin','editor'].includes(user.role)) return send(403,'Staff only')
     try {
       if(!user){
         const first=store.needsSetup()
-        if(!post) return html(login(first,path==='/admin/login' && query.has('changed')))
-        if(path!==(first?'/admin/setup':'/admin/login')) return send(403,'Login required')
+        if(personal && first) return html(accountLogin(false,false,'첫 관리자 설정 후 이용할 수 있습니다.'),403)
+        if(!post) return html(personal?accountLogin(register,query.has('changed')):login(first,path==='/admin/login' && query.has('changed')))
+        if(!register && path!==base+(first?'/setup':'/login')) return send(403,'Login required')
         auth.throttle(req)
         const form=await readForm(req)
-        if(first) await createUser(store,form,true)
-        res.setHeader('Set-Cookie',await auth.login(form,secure))
-        return redirect('/admin')
+        if(first) await createUser(store,form,{first:true})
+        if(register) {
+          check(form.get('password')===form.get('confirmPassword'),'비밀번호가 일치하지 않습니다.')
+          await createUser(store,form)
+        }
+        res.setHeader('Set-Cookie',await auth.login(form,secure,base))
+        return redirect(base)
       }
       if (!post && path.startsWith('/admin/media/')) {
         const image = db.prepare('SELECT mime,bytes FROM images WHERE id=?').get(path.slice('/admin/media/'.length))
@@ -99,16 +108,17 @@ export function adminHandler(store) {
           return send(400,JSON.stringify({error:error.message}),'application/json')
         }
       }
-      if(path==='/admin/password'){
-        if(!post) return html(passwordForm(user))
+      if(path===base+'/password'){
+        if(!post) return html(passwordForm(user,base))
         auth.throttle(req)
-        res.setHeader('Set-Cookie',await auth.changePassword(req,user,form,secure))
-        return redirect('/admin/login?changed=1')
+        res.setHeader('Set-Cookie',await auth.changePassword(req,user,form,secure,base))
+        return redirect(base+'/login?changed=1')
       }
-      if(path==='/admin/logout' && post){
-        res.setHeader('Set-Cookie',auth.logout(user,secure))
-        return redirect('/admin')
+      if(path===base+'/logout' && post){
+        res.setHeader('Set-Cookie',auth.logout(user,secure,base))
+        return redirect(base)
       }
+      if(personal) return post?send(405,'Method not allowed'):html(accountHome(user))
       if(['/admin','/admin/','/admin/dashboard','/admin/login','/admin/setup'].includes(path)) return html(dashboard(db,user))
       if(['/admin/settings','/admin/accounts'].includes(path) && user.role!=='admin') return send(403,'Admin only')
       if(path==='/admin/accounts'){
@@ -118,7 +128,17 @@ export function adminHandler(store) {
           check(id!==user.id)
           db.prepare('UPDATE users SET enabled=1-enabled WHERE id=?').run(id)
           auth.revoke(id)
-        } else await createUser(store,form)
+        } else if(form.has('changeRole')){
+          const id=Number(text(form,'changeRole'))
+          const role=text(form,'role')
+          check(Number.isSafeInteger(id) && id!==user.id && Object.hasOwn(roles,role))
+          store.transaction(()=>{
+            const result=db.prepare('UPDATE users SET role=? WHERE id=? AND role=? AND role<>?')
+              .run(role,id,text(form,'previousRole'),role)
+            check(result.changes===1,'계정의 현재 권한을 확인해 주세요.')
+            auth.revoke(id)
+          })
+        } else await createUser(store,form,{adminId:user.id})
         return redirect(path+'?saved=1')
       }
       if (!post && ['/admin/profiles','/admin/alumni'].includes(path)) {
@@ -165,7 +185,8 @@ export function adminHandler(store) {
       return redirect('/admin/'+kind+'?saved=1')
     } catch(error) {
       if(!(error instanceof FormError)) throw error
-      if(user && path==='/admin/password') return html(passwordForm(user,error.message),400)
+      if(user && path===base+'/password') return html(passwordForm(user,base,error.message),400)
+      if(personal) return html(user?accountHome(user):accountLogin(register,false,error.message),400)
       html(screen(user,'입력을 확인해 주세요',`<p>${error.message}</p><p>브라우저의 뒤로 가기로 돌아가 수정해 주세요.</p><a href="/admin">관리 페이지</a>`),400)
     }
   }

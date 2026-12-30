@@ -5,7 +5,7 @@ CREATE TABLE IF NOT EXISTS users (
   id INTEGER PRIMARY KEY,
   email TEXT UNIQUE NOT NULL COLLATE NOCASE,
   password_hash TEXT NOT NULL,
-  role TEXT NOT NULL CHECK(role IN ('admin','editor')),
+  role TEXT NOT NULL CHECK(role IN ('admin','editor','user')),
   enabled INTEGER NOT NULL DEFAULT 1 CHECK(enabled IN (0,1))
 ) STRICT;
 CREATE TABLE IF NOT EXISTS content (

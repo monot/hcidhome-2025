@@ -2,7 +2,7 @@ function escapeText(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 }
 
-export function footer(address) {
+export function footer(address, accounts) {
   return `<footer id="footer" class="dark">
   <div class="container">
     <div class="footer-widgets-wrap">
@@ -40,6 +40,7 @@ export function footer(address) {
     <div class="container">
       <div class="row col-mb-30">
         <div class="col-md-6 text-center text-md-start">
+          ${accounts?'<a href="/account">My Account</a> &nbsp; · &nbsp; <a href="/account/register">Sign Up</a><br>':''}
           Copyrights &copy; 2025 All Rights Reserved by hci+d lab., Seoul National University.<br>
         </div>
       </div>

@@ -19,6 +19,12 @@ npm run dev
 - /, /people, /research, /publications 경로를 사용합니다. /alumni와 /alumni.html은 /people로 연결됩니다. 기존 .html 주소는 쿼리 문자열을 유지하며 308로 이동합니다.
 - GET /api/health는 SQLite 설정을 읽고 정상일 때 HTTP 200과 {"status":"ok"}를 반환합니다.
 
+## 회원가입과 내 계정
+
+첫 관리자 설정 후 Node 홈페이지 하단의 Sign Up(/account/register)에서 이메일과 비밀번호로 가입합니다. 가입자는 항상 사용자 권한으로 시작합니다. My Account(/account)에서 본인 비밀번호를 변경하거나 로그아웃할 수 있습니다. 정적 사이트에는 계정 기능이 없습니다.
+
+관리자는 /admin/accounts에서 다른 계정의 권한을 사용자, 편집자, 관리자 중 하나로 변경할 수 있습니다. 가입 이메일은 인증되지 않으므로 권한을 부여하기 전에 가입자 본인을 별도로 확인하세요. 권한 변경 시 해당 계정의 모든 세션이 종료됩니다. 편집자와 관리자는 /admin에서 다시 로그인합니다.
+
 ## 관리자 페이지
 
 1. 서버를 실행하고 http://127.0.0.1:4200/admin 을 엽니다.
@@ -37,7 +43,7 @@ npm run dev
 
 ## 데이터 및 운영
 
-기본 데이터베이스는 data/hcid.sqlite입니다. src/schema.sql에 계정(users), 홈페이지 설정(site_settings), 콘텐츠(content), 구성원 그룹(member_groups), 업로드 이미지(images) 구조가 있습니다. SQLite 초기화 시 src/seed.json의 229개 항목을 한 번만 넣습니다. DB 버전 3에서 기존 졸업생 소개 6건을 해당 명단과 합쳐 초기 콘텐츠는 223건이 됩니다. 기존 DB에는 초기 데이터 변경이 자동으로 적용되지 않습니다. 버전 4에서는 소속과 순서를 member_assignments에 저장하고 기존 People 공개 여부만 유지합니다. 신규 설치 시 졸업생은 비공개입니다. 운영 서버는 업데이트 전 DB를 백업하세요. seed_id는 최초 데이터 순번에 대응하므로 기존 순서를 변경하지 마세요. 초기 표시 순서는 position으로 조정합니다. content의 종류별 필드는 src/admin/model.js에서 검증하며, 각 항목에 수정자와 버전을 기록합니다. 동시 수정 시 오래된 저장 요청은 거절합니다.
+기본 데이터베이스는 data/hcid.sqlite입니다. src/schema.sql에 계정(users), 홈페이지 설정(site_settings), 콘텐츠(content), 구성원 그룹(member_groups), 업로드 이미지(images) 구조가 있습니다. SQLite 초기화 시 src/seed.json의 229개 항목을 한 번만 넣습니다. DB 버전 3에서 기존 졸업생 소개 6건을 해당 명단과 합쳐 초기 콘텐츠는 223건이 됩니다. 기존 DB에는 초기 데이터 변경이 자동으로 적용되지 않습니다. 버전 4에서는 소속과 순서를 member_assignments에 저장하고 기존 People 공개 여부만 유지합니다. 버전 5에서는 기존 계정 ID와 연결된 데이터를 유지하며 사용자 권한을 추가합니다. 신규 설치 시 졸업생은 비공개입니다. 운영 서버는 업데이트 전 DB를 백업하세요. seed_id는 최초 데이터 순번에 대응하므로 기존 순서를 변경하지 마세요. 초기 표시 순서는 position으로 조정합니다. content의 종류별 필드는 src/admin/model.js에서 검증하며, 각 항목에 수정자와 버전을 기록합니다. 동시 수정 시 오래된 저장 요청은 거절합니다.
 
 JPEG와 PNG는 파일당 5MB까지 업로드할 수 있습니다. 업로드한 파일은 SQLite에 저장합니다. 공개 참조가 없는 업로드 이미지는 관리 화면에서만 볼 수 있습니다. public/의 원래 파일은 독립적인 공개 파일입니다.
 

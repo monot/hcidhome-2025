@@ -30,7 +30,7 @@ export function render(page, address, rows, settings = {}) {
   <div id="wrapper">
     ${header(page, settings)}
     ${fill(bodies.get(page.id), page.id, rows, settings)}
-    ${footer(address)}
+    ${footer(address, rows !== undefined)}
   </div>
   <div id="gotoTop" class="uil uil-angle-up"></div>
   <script src="js/plugins.min.js"></script>

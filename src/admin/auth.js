@@ -22,16 +22,21 @@ async function matches(password,user) {
   return timingSafeEqual(await key(password,salt),Buffer.from(hash,'hex')) && Boolean(user)
 }
 
-export async function createUser(store,form,first=false) {
+export const roles = {user:'사용자',editor:'편집자',admin:'관리자'}
+
+export async function createUser(store,form,{first=false,adminId}={}) {
+  const role=first?'admin':adminId?(text(form,'role')||'user'):'user'
+  check(Object.hasOwn(roles,role))
   const email=text(form,'email').toLowerCase()
   const password=form.get('password')
   check(validEmail(email),'이메일 주소를 확인해 주세요.')
   validatePassword(password)
   if (first) check(store.needsSetup() && text(form,'code')===readFileSync(store.setupFile,'utf8').trim(),'초기 설정 코드를 확인해 주세요.')
   const hash=await hashPassword(password)
-  const role=first || text(form,'role')==='admin' ? 'admin' : 'editor'
   store.transaction(()=>{
     if(first) check(store.needsSetup())
+    else check(!store.needsSetup())
+    if(adminId) check(store.db.prepare("SELECT 1 FROM users WHERE id=? AND enabled=1 AND role='admin'").get(adminId))
     check(!store.db.prepare('SELECT 1 FROM users WHERE email=?').get(email),'이미 등록한 이메일입니다.')
     store.db.prepare('INSERT INTO users(email,password_hash,role) VALUES (?,?,?)').run(email,hash,role)
   })
@@ -42,7 +47,7 @@ export function authentication(store) {
   const sessions=new Map()
   const attempts=new Map()
   const digest = id => createHash('sha256').update(id).digest('hex')
-  const cookie=(id,secure,lifetime=0)=>`hcid_session=${id}; HttpOnly; SameSite=Strict; Path=/admin; Max-Age=${lifetime}${secure?'; Secure':''}`
+  const cookie=(id,secure,path,lifetime=0)=>`hcid_session=${id}; HttpOnly; SameSite=Strict; Path=${path}; Max-Age=${lifetime}${secure?'; Secure':''}`
   function current(req) {
     const id=req.headers.cookie?.match(/(?:^|; *)hcid_session=([a-f0-9]{64})(?:;|$)/)?.[1]
     if (!id) return null
@@ -63,12 +68,13 @@ export function authentication(store) {
       attempts.set(ip,entry)
       check(++entry.count<=10,'시도가 너무 많습니다. 1분 후 다시 시도해 주세요.')
     },
-    async login(form,secure){
+    async login(form,secure,path){
       const user=store.db.prepare('SELECT * FROM users WHERE email=? AND enabled=1').get(text(form,'email'))
       const valid=await matches(form.get('password'),user)
       // A password change may have completed while scrypt was running.
-      check(valid && store.db.prepare('SELECT 1 FROM users WHERE id=? AND enabled=1 AND password_hash=?')
-        .get(user.id,user.password_hash),'이메일 또는 비밀번호를 확인해 주세요.')
+      check(valid && store.db.prepare('SELECT 1 FROM users WHERE id=? AND enabled=1 AND password_hash=? AND role=?')
+        .get(user.id,user.password_hash,user.role),'이메일 또는 비밀번호를 확인해 주세요.')
+      check(path!=='/admin' || user.role==='editor' || user.role==='admin','사용자 계정은 홈페이지의 My Account에서 로그인해 주세요.')
       for(const [id,s] of sessions) if(s.expires<=Date.now()) sessions.delete(id)
       const id=token()
       const remember=form.get('remember')==='on'
@@ -82,9 +88,9 @@ export function authentication(store) {
       } else {
         sessions.set(id,{user:user.id,csrf,expires})
       }
-      return cookie(id,secure,lifetime)
+      return cookie(id,secure,path,lifetime)
     },
-    async changePassword(req,user,form,secure){
+    async changePassword(req,user,form,secure,path){
       const currentPassword=form.get('currentPassword')
       const password=form.get('newPassword')
       validatePassword(password)
@@ -100,12 +106,12 @@ export function authentication(store) {
         check(result.changes===1,'다시 로그인해 주세요.')
         this.revoke(user.id)
       })
-      return cookie('',secure)
+      return cookie('',secure,path)
     },
-    logout(user,secure){
+    logout(user,secure,path){
       sessions.delete(user.session)
       store.db.prepare('DELETE FROM remembered_sessions WHERE token_hash=?').run(digest(user.session))
-      return cookie('',secure)
+      return cookie('',secure,path)
     },
     revoke(userId){
       store.db.prepare('DELETE FROM remembered_sessions WHERE user_id=?').run(userId)
